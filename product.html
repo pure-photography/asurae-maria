@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product — ASURAE Maria</title>
+<meta name="description" content="Product details at ASURAE Maria. Free shipping on every order.">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="canonical" href="https://pure-photography.github.io/asurae-maria/product.html">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="sr-only" aria-live="polite" id="sr-live"></div>
+
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html">ASURAE <span>Maria</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Shop</a></li>
+        <li><a href="bundles.html">Bundles</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="btn btn-peri cart-btn" id="cart-btn" aria-label="Open your shopping cart">Cart <span class="cart-count" id="cart-count">0</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Christmas order-by dates (Mary, Nov 27 2026): remove Dec 24 2026. -->
+  <p class="christmas-order-by" id="christmas-order-by" role="note"><strong>Order by Christmas:</strong> order by Wednesday, December 9 for Christmas delivery in the US (December 3 for Canada). Ornaments won't arrive until after Christmas.</p>
+  <section class="section" aria-labelledby="pd-heading">
+    <p><a href="products.html">← Back to all products</a></p>
+    <div class="detail" id="pd-wrap">
+      <!-- No placeholder image here: the photo src is set by the detail script
+           (Mary, Nov 16 2026 — no gradient square behind the photo). -->
+      <div><img id="pd-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt=""></div>
+      <div class="detail-info">
+        <h1 id="pd-heading"></h1>
+        <div id="pd-status"></div>
+        <div class="price-row" style="margin:0.8rem 0">
+          <span class="price" id="pd-price"></span>
+          <span class="price-was" id="pd-regular"></span>
+        </div>
+        <p id="pd-blurb" style="font-size:1.15rem;font-weight:600"></p>
+        <p id="pd-desc"></p>
+        <ul class="spec-list" id="pd-specs"></ul>
+        <div class="qty-row" id="pd-buy">
+          <label for="pd-qty">Quantity</label>
+          <input type="number" id="pd-qty" value="1" min="1" max="99">
+          <button class="btn btn-pink" id="pd-add">Add to cart</button>
+        </div>
+        <div id="pd-soon" hidden>
+          <p><strong>This item is coming soon.</strong> It's being quality-checked now — join the list and we'll email you the moment it drops.</p>
+          <a class="btn btn-peri" href="products.html#notify">Notify me</a>
+        </div>
+        <p class="printify-note" id="pd-printify" hidden><small>Custom-made item, made to order just for you.</small></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" aria-labelledby="pairs-heading" id="pairs-section" hidden>
+    <h2 id="pairs-heading">Pairs well with</h2>
+    <p class="sub">Complete the look.</p>
+    <ul class="product-grid" id="pairs-grid"></ul>
+  </section>
+
+  <section class="section" aria-labelledby="reviews-heading" id="reviews-section" hidden>
+    <h2 id="reviews-heading">Customer reviews</h2>
+    <p class="sub" id="reviews-summary">No reviews yet — be the first to review this item.</p>
+    <div id="reviews-list"></div>
+    <div class="review-form-wrap">
+      <h3>Write a review</h3>
+      <p>Your review goes to Mary first. She reads every review, and only reviews she approves appear on this page.</p>
+      <form id="review-form">
+        <div class="review-field">
+          <label for="rv-name">Your name</label>
+          <input id="rv-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="review-field">
+          <label for="rv-stars">Your star rating</label>
+          <select id="rv-stars" name="stars" required>
+            <option value="">Choose a star rating</option>
+            <option value="5">5 stars — I love it</option>
+            <option value="4">4 stars — I like it</option>
+            <option value="3">3 stars — It's okay</option>
+            <option value="2">2 stars — I don't like it much</option>
+            <option value="1">1 star — I don't like it</option>
+          </select>
+        </div>
+        <div class="review-field">
+          <label for="rv-text">Your review</label>
+          <textarea id="rv-text" name="review" rows="4" required></textarea>
+        </div>
+        <button class="btn btn-pink" type="submit">Send my review to Mary</button>
+        <p class="form-msg" id="rv-msg" role="status"></p>
+      </form>
+      <noscript><p>To leave a review, email fabmazingtutorials@gmail.com with the product name, your star rating, and your review.</p></noscript>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>ASURAE Maria</h3>
+      <p>Affordable sparkle, delivered. Custom photo gifts made with Mary's own photography.</p>
+    </div>
+    <div>
+      <h3>Shop</h3>
+      <p><a href="products.html">All products</a><br><a href="bundles.html">Bundles</a><br><a href="products.html?cat=custom">Custom made</a></p>
+    </div>
+    <div>
+      <h3>Help</h3>
+      <p><a href="faq.html">Shipping &amp; returns</a><br><a href="faq.html">Payment options</a><br><a href="about.html">Our story</a><br><a href="influencer.html">Want to be an influencer? Apply here.</a></p>
+    </div>
+  </div>
+  <div class="footer-inner footer-bottom">
+    <p>© 2026 ASURAE Maria. All rights reserved. Custom photo products are made to order just for you.</p>
+  </div>
+</footer>
+
+<div class="cart-overlay" id="cart-overlay" hidden></div>
+<aside class="cart-drawer" id="cart-drawer" hidden aria-label="Shopping cart" role="dialog" aria-modal="true">
+  <div class="cart-head">
+    <h2 style="margin:0">Your cart</h2>
+    <button class="btn btn-outline" id="cart-close" aria-label="Close cart">Close</button>
+  </div>
+  <ul class="cart-items" id="cart-items"></ul>
+  <div class="cart-foot">
+    <div class="cart-total"><span>Total</span><span id="cart-total-amount">$0.00</span></div>
+    <p class="cart-note">Shipping is FREE — already included in every price.</p>
+    <button class="btn btn-pink" id="checkout-btn" style="width:100%">Checkout</button>
+  </div>
+</aside>
+
+<div class="modal-overlay" id="modal-overlay" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="checkout-heading">
+    <h2 id="checkout-heading">Checkout</h2>
+    <p>Order <strong id="order-num"></strong></p>
+    <ul class="order-lines" id="order-lines"></ul>
+    <div class="cart-total"><span>Total (free shipping)</span><span id="order-total"></span></div>
+    <div class="pay-buttons">
+      <a class="btn btn-pink" href="https://cash.app/$maryrobinson1998" target="_blank" rel="noopener">Pay with Cash App</a>
+      <p class="pay-note">Tap above to open Cash App and send <strong id="order-total-2"></strong> to <strong>$maryrobinson1998</strong>. Please put your order number in the payment note so we can match it.</p>
+      <!-- PayPal checkout: the href is set dynamically in openCheckout() to the
+           PayPal "buy now" endpoint for Mary's PayPal account (her personal
+           email), with the cart total and order number. Guest card checkout
+           (no PayPal account needed) is a real PayPal feature. PayPal payments
+           land in HER PayPal account (~2.99% + $0.49 fee); she transfers funds
+           to her Cash App/bank herself afterward. No Stripe anywhere. -->
+      <a class="btn btn-peri" id="paypal-pay-btn" href="#" target="_blank" rel="noopener">Pay with PayPal</a>
+      <p class="pay-note"><strong>You don't need a PayPal account to use this option — you can pay with any debit or credit card as a guest.</strong> PayPal payments go to Mary's PayPal account (a small PayPal fee applies); she transfers the funds to her Cash App or bank herself afterward.</p>
+      <button class="btn btn-outline" id="modal-close">Back to cart</button>
+    </div>
+  </div>
+</div>
+
+<!-- Ornament Christmas-shipping pop-up (Mary, Nov 24 2026): shown by the
+     detail script on ornament pages only; disappears on its own. -->
+<div class="ornament-toast" id="ornament-toast" role="status" hidden>
+  <p>Heads up: ornaments ordered now won't arrive until after Christmas.</p>
+  <button type="button" id="ornament-toast-close" aria-label="Dismiss this notice">&times;</button>
+</div>
+
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+<script src="js/reviews.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const id = new URLSearchParams(window.location.search).get("id");
+  const p = id ? getProduct(id) : null;
+  if (!p) {
+    document.getElementById("pd-heading").textContent = "Product not found";
+    document.getElementById("pd-desc").textContent = "Sorry — that product doesn't exist. Try browsing the full catalog.";
+    document.getElementById("pd-buy").hidden = true;
+    return;
+  }
+  /* Hidden listings (coming soon with no verified supplier yet) are not
+   * shown in the shop. A direct link shows this honest notice instead of
+   * the product details. The listing's data stays in products.js. */
+  if (!isVisibleProduct(p)) {
+    document.getElementById("pd-img").remove();
+    document.getElementById("pd-heading").textContent = "This product isn't available right now";
+    document.getElementById("pd-desc").textContent = "We're still finding the right supplier for this one, so it isn't listed in the shop right now. Check back soon — or browse the products that are ready.";
+    document.getElementById("pd-buy").hidden = true;
+    return;
+  }
+  const cat = getCategory(p.category);
+  document.title = p.name + " — ASURAE Maria";
+  const img = document.getElementById("pd-img");
+  if (p.img) { img.src = p.img; img.alt = p.alt; } else { img.remove(); }
+  document.getElementById("pd-heading").textContent = p.name;
+  document.getElementById("pd-status").innerHTML = statusPill(p);
+  document.getElementById("pd-price").textContent = (typeof p.price === "number") ? money(p.price) : "Price coming soon";
+  document.getElementById("pd-regular").textContent = (typeof p.regular === "number") ? money(p.regular) : "";
+  document.getElementById("pd-blurb").textContent = p.blurb;
+  document.getElementById("pd-desc").textContent = p.description;
+  document.getElementById("pd-specs").innerHTML = p.specs.map(s => "<li>" + s + "</li>").join("");
+  if (p.status === "available") {
+    document.getElementById("pd-add").addEventListener("click", () => {
+      const q = Math.max(1, parseInt(document.getElementById("pd-qty").value, 10) || 1);
+      addToCart(p.id, q);
+    });
+    if (p.printify) document.getElementById("pd-printify").hidden = false;
+  } else {
+    document.getElementById("pd-buy").hidden = true;
+    document.getElementById("pd-soon").hidden = false;
+  }
+  if (p.pairs && p.pairs.length) {
+    document.getElementById("pairs-section").hidden = false;
+    renderGrid("pairs-grid", p.pairs.map(getProduct).filter(Boolean));
+  }
+  /* Christmas-shipping pop-up on ornament pages only (Mary, Nov 24 2026).
+   * Runs before initReviews so a reviews failure can never block it. */
+  var hay = [p.name, p.category, cat ? cat.name : "", p.description || "", p.blurb || ""].join(" ");
+  if (/ornament/i.test(hay)) showOrnamentToast();
+  initReviews(p.id, p.name);
+});
+
+/* Ornament Christmas-shipping notice (Mary, Nov 24 2026): ornaments ordered
+ * now ship from overseas and won't arrive until after Christmas. A small
+ * pop-up that disappears on its own after 8 seconds (or when dismissed). */
+function showOrnamentToast() {
+  var toast = document.getElementById("ornament-toast");
+  if (!toast) return;
+  toast.hidden = false;
+  announce("Heads up: ornaments ordered now won't arrive until after Christmas.");
+  var hide = function () { toast.hidden = true; };
+  document.getElementById("ornament-toast-close").addEventListener("click", hide);
+  setTimeout(hide, 8000);
+}
+</script>
+</body>
+</html>

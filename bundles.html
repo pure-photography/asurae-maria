@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bundles — ASURAE Maria</title>
+<meta name="description" content="ASURAE Maria bundles: curated product sets at one bundle price. Free shipping on every order.">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="canonical" href="https://pure-photography.github.io/asurae-maria/bundles.html">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="sr-only" aria-live="polite" id="sr-live"></div>
+
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html">ASURAE <span>Maria</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Shop</a></li>
+        <li><a href="bundles.html">Bundles</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="btn btn-peri cart-btn" id="cart-btn" aria-label="Open your shopping cart">Cart <span class="cart-count" id="cart-count">0</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section" aria-labelledby="bundles-heading">
+    <h2 id="bundles-heading">Bundle &amp; save</h2>
+    <p class="sub">Curated sets at one bundle price. Add the whole bundle to your cart with one tap — or grab the pieces individually.</p>
+    <div id="bundle-list" style="display:flex;flex-direction:column;gap:1.5rem"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>ASURAE Maria</h3>
+      <p>Affordable sparkle, delivered. Custom photo gifts made with Mary's own photography.</p>
+    </div>
+    <div>
+      <h3>Shop</h3>
+      <p><a href="products.html">All products</a><br><a href="bundles.html">Bundles</a><br><a href="products.html?cat=custom">Custom made</a></p>
+    </div>
+    <div>
+      <h3>Help</h3>
+      <p><a href="faq.html">Shipping &amp; returns</a><br><a href="faq.html">Payment options</a><br><a href="about.html">Our story</a><br><a href="influencer.html">Want to be an influencer? Apply here.</a></p>
+    </div>
+  </div>
+  <div class="footer-inner footer-bottom">
+    <p>© 2026 ASURAE Maria. All rights reserved. Custom photo products are made to order just for you.</p>
+  </div>
+</footer>
+
+<div class="cart-overlay" id="cart-overlay" hidden></div>
+<aside class="cart-drawer" id="cart-drawer" hidden aria-label="Shopping cart" role="dialog" aria-modal="true">
+  <div class="cart-head">
+    <h2 style="margin:0">Your cart</h2>
+    <button class="btn btn-outline" id="cart-close" aria-label="Close cart">Close</button>
+  </div>
+  <ul class="cart-items" id="cart-items"></ul>
+  <div class="cart-foot">
+    <div class="cart-total"><span>Total</span><span id="cart-total-amount">$0.00</span></div>
+    <p class="cart-note">Shipping is FREE — already included in every price.</p>
+    <button class="btn btn-pink" id="checkout-btn" style="width:100%">Checkout</button>
+  </div>
+</aside>
+
+<div class="modal-overlay" id="modal-overlay" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="checkout-heading">
+    <h2 id="checkout-heading">Checkout</h2>
+    <p>Order <strong id="order-num"></strong></p>
+    <ul class="order-lines" id="order-lines"></ul>
+    <div class="cart-total"><span>Total (free shipping)</span><span id="order-total"></span></div>
+    <div class="pay-buttons">
+      <a class="btn btn-pink" href="https://cash.app/$maryrobinson1998" target="_blank" rel="noopener">Pay with Cash App</a>
+      <p class="pay-note">Tap above to open Cash App and send <strong id="order-total-2"></strong> to <strong>$maryrobinson1998</strong>. Please put your order number in the payment note so we can match it.</p>
+      <!-- PayPal checkout: the href is set dynamically in openCheckout() to the
+           PayPal "buy now" endpoint for Mary's PayPal account (her personal
+           email), with the cart total and order number. Guest card checkout
+           (no PayPal account needed) is a real PayPal feature. PayPal payments
+           land in HER PayPal account (~2.99% + $0.49 fee); she transfers funds
+           to her Cash App/bank herself afterward. No Stripe anywhere. -->
+      <a class="btn btn-peri" id="paypal-pay-btn" href="#" target="_blank" rel="noopener">Pay with PayPal</a>
+      <p class="pay-note"><strong>You don't need a PayPal account to use this option — you can pay with any debit or credit card as a guest.</strong> PayPal payments go to Mary's PayPal account (a small PayPal fee applies); she transfers the funds to her Cash App or bank herself afterward.</p>
+      <button class="btn btn-outline" id="modal-close">Back to cart</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const wrap = document.getElementById("bundle-list");
+  wrap.innerHTML = BUNDLES.filter(isVisibleBundle).map(b => {
+    const items = b.items.map(getProduct).filter(Boolean);
+    const itemRows = items.map(p => {
+      const btn = p.status === "available"
+        ? '<button class="btn btn-outline" data-add="' + p.id + '">Add</button>'
+        : '<a class="btn btn-outline" href="product.html?id=' + p.id + '">View</a>';
+      return '<li style="display:flex;justify-content:space-between;align-items:center;gap:0.8rem;padding:0.5rem 0;border-bottom:1px dashed #444">' +
+        "<span>" + p.name + " — <strong>" + money(p.price) + "</strong></span>" + btn + "</li>";
+    }).join("");
+    /* Savings math is always computed from the items' real regular prices —
+     * never a hand-set number — so the saving shown is the saving charged. */
+    const reg = items.reduce((s, p) => s + p.regular, 0);
+    const save = reg - b.price;
+    const allAvail = items.length === b.items.length && items.every(p => p.status === "available");
+    const bundleBtn = allAvail
+      ? '<button class="btn btn-gold" data-bundle="' + b.id + '">Add whole bundle to cart</button>'
+      : '<button class="btn btn-outline" disabled>Full bundle coming soon</button><p>This bundle will be ready to add whole once every item in it launches. You can still add the available pieces individually above.</p>';
+    return '<article class="bundle-card" id="' + b.id + '" aria-labelledby="bh-' + b.id + '">' +
+      "<h3 id=\"bh-" + b.id + "\">" + b.name + "</h3>" +
+      "<p>" + b.blurb + "</p>" +
+      '<ul style="list-style:none;margin:0;padding:0">' + itemRows + "</ul>" +
+      '<div class="price-row"><span class="price">' + money(b.price) + '</span><span class="price-was">' + money(reg) + "</span></div>" +
+      "<p>You save " + money(save) + " versus regular prices.</p>" +
+      bundleBtn +
+      "</article>";
+  }).join("");
+
+  wrap.addEventListener("click", function (e) {
+    const btn = e.target.closest("[data-bundle]");
+    if (!btn) return;
+    addBundleToCart(btn.getAttribute("data-bundle"));
+  });
+});
+</script>
+</body>
+</html>

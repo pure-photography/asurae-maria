@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — ASURAE Maria</title>
+<meta name="description" content="ASURAE Maria story: affordable, quality-checked finds from Mary, photographer and small-business owner in York, South Carolina.">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="canonical" href="https://pure-photography.github.io/asurae-maria/about.html">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="sr-only" aria-live="polite" id="sr-live"></div>
+
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html">ASURAE <span>Maria</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Shop</a></li>
+        <li><a href="bundles.html">Bundles</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="btn btn-peri cart-btn" id="cart-btn" aria-label="Open your shopping cart">Cart <span class="cart-count" id="cart-count">0</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section" aria-labelledby="about-heading">
+    <h2 id="about-heading">Our story</h2>
+    <div style="max-width:44rem;margin:0 auto">
+      <p>Hi, I'm <strong>Mary</strong> — photographer, small-business owner, and lifelong lover of all things that sparkle. I run <strong>ASURAE Maria</strong> from York, South Carolina, and every product here is something I picked with care.</p>
+      <p>My rule is simple: <strong>if I wouldn't buy it myself, it doesn't go in the shop.</strong> Every item is checked for quality, honest sizing, and real value before it earns a place on these shelves. If something is still being verified — like a size fit or a safety certification — I'll tell you that right up front with a "Coming soon" label, and you can join the list to hear the moment it's ready.</p>
+      <p>Prices here are kept affordable on purpose, and shipping is always free — it's already baked into every price, so the number you see is the number you pay. No surprises at checkout.</p>
+      <p>My custom line is extra special to me: phone cases and more, printed with my own photography. One-of-a-kind pieces made just for you.</p>
+      <p>Thank you for shopping small. It truly means the world.</p>
+      <p><a class="btn btn-pink" href="products.html">Start shopping</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>ASURAE Maria</h3>
+      <p>Affordable sparkle, delivered. Custom photo gifts made with Mary's own photography.</p>
+    </div>
+    <div>
+      <h3>Shop</h3>
+      <p><a href="products.html">All products</a><br><a href="bundles.html">Bundles</a><br><a href="products.html?cat=custom">Custom made</a></p>
+    </div>
+    <div>
+      <h3>Help</h3>
+      <p><a href="faq.html">Shipping &amp; returns</a><br><a href="faq.html">Payment options</a><br><a href="about.html">Our story</a><br><a href="influencer.html">Want to be an influencer? Apply here.</a></p>
+    </div>
+  </div>
+  <div class="footer-inner footer-bottom">
+    <p>© 2026 ASURAE Maria. All rights reserved. Custom photo products are made to order just for you.</p>
+  </div>
+</footer>
+
+<div class="cart-overlay" id="cart-overlay" hidden></div>
+<aside class="cart-drawer" id="cart-drawer" hidden aria-label="Shopping cart" role="dialog" aria-modal="true">
+  <div class="cart-head">
+    <h2 style="margin:0">Your cart</h2>
+    <button class="btn btn-outline" id="cart-close" aria-label="Close cart">Close</button>
+  </div>
+  <ul class="cart-items" id="cart-items"></ul>
+  <div class="cart-foot">
+    <div class="cart-total"><span>Total</span><span id="cart-total-amount">$0.00</span></div>
+    <p class="cart-note">Shipping is FREE — already included in every price.</p>
+    <button class="btn btn-pink" id="checkout-btn" style="width:100%">Checkout</button>
+  </div>
+</aside>
+
+<div class="modal-overlay" id="modal-overlay" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="checkout-heading">
+    <h2 id="checkout-heading">Checkout</h2>
+    <p>Order <strong id="order-num"></strong></p>
+    <ul class="order-lines" id="order-lines"></ul>
+    <div class="cart-total"><span>Total (free shipping)</span><span id="order-total"></span></div>
+    <div class="pay-buttons">
+      <a class="btn btn-pink" href="https://cash.app/$maryrobinson1998" target="_blank" rel="noopener">Pay with Cash App</a>
+      <p class="pay-note">Tap above to open Cash App and send <strong id="order-total-2"></strong> to <strong>$maryrobinson1998</strong>. Please put your order number in the payment note so we can match it.</p>
+      <!-- PayPal checkout: the href is set dynamically in openCheckout() to the
+           PayPal "buy now" endpoint for Mary's PayPal account (her personal
+           email), with the cart total and order number. Guest card checkout
+           (no PayPal account needed) is a real PayPal feature. PayPal payments
+           land in HER PayPal account (~2.99% + $0.49 fee); she transfers funds
+           to her Cash App/bank herself afterward. No Stripe anywhere. -->
+      <a class="btn btn-peri" id="paypal-pay-btn" href="#" target="_blank" rel="noopener">Pay with PayPal</a>
+      <p class="pay-note"><strong>You don't need a PayPal account to use this option — you can pay with any debit or credit card as a guest.</strong> PayPal payments go to Mary's PayPal account (a small PayPal fee applies); she transfers the funds to her Cash App or bank herself afterward.</p>
+      <button class="btn btn-outline" id="modal-close">Back to cart</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

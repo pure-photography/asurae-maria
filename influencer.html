@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Be an Influencer — ASURAE Maria</title>
+<meta name="description" content="Apply to be an influencer for ASURAE Maria at the ASURAE Maria. Tell us about your social medias and get 10% off sitewide with promo code GLOW.">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="canonical" href="https://pure-photography.github.io/asurae-maria/influencer.html">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="sr-only" aria-live="polite" id="sr-live"></div>
+
+<div class="shipbar" role="note"><strong>FREE SHIPPING</strong> on every order — no minimum, no code, always.</div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html">ASURAE <span>Maria</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Shop</a></li>
+        <li><a href="bundles.html">Bundles</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="btn btn-peri cart-btn" id="cart-btn" aria-label="Open your shopping cart">Cart <span class="cart-count" id="cart-count">0</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section" aria-labelledby="influencer-heading">
+    <h2 id="influencer-heading">Want to be an influencer? Apply here.</h2>
+    <p class="sub">We'd love to have you share ASURAE Maria with your followers. Tell us a little about yourself below — Mary reads every application herself. No matter your following, every influencer is accepted. We're looking for genuine excitement about the brand, not just free things — Mary decides what feels like a good fit. When you apply, you'll get <strong>10% off sitewide</strong> with promo code <strong>GLOW</strong>.</p>
+
+    <div class="review-form-wrap influencer-form-wrap">
+      <form id="influencer-form" novalidate>
+        <div class="review-field">
+          <label for="inf-name">Your name</label>
+          <input id="inf-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="review-field">
+          <label for="inf-email">Your email</label>
+          <input id="inf-email" name="email" type="email" autocomplete="email" required aria-describedby="inf-email-hint">
+          <p class="field-hint" id="inf-email-hint">So Mary can reply to your application.</p>
+        </div>
+        <div class="review-field">
+          <label for="inf-socials">Your social medias</label>
+          <textarea id="inf-socials" name="socials" rows="3" required aria-describedby="inf-socials-hint"></textarea>
+          <p class="field-hint" id="inf-socials-hint">List each platform and your handle or link — for example, Instagram @yourname, TikTok @yourname, YouTube your channel name.</p>
+        </div>
+        <div class="review-field">
+          <label for="inf-how-long">How long have you been an influencer?</label>
+          <input id="inf-how-long" name="how-long" type="text" required placeholder="For example: 2 years">
+        </div>
+        <div class="review-field">
+          <label for="inf-why">Why do you want to be an influencer for ASURAE Maria?</label>
+          <textarea id="inf-why" name="why" rows="4" required></textarea>
+        </div>
+        <button class="btn btn-pink" type="submit">Send my application to Mary</button>
+        <p class="form-msg" id="inf-msg" role="status" aria-live="polite"></p>
+      </form>
+      <noscript><p>To apply, email fabmazingtutorials@gmail.com with your name, your social medias, how long you've been an influencer, and why you want to be an influencer for ASURAE Maria. Then use promo code GLOW for 10% off sitewide.</p></noscript>
+    </div>
+
+    <p class="sub" style="margin-top:1.5rem">One small favor: if you shop with us, we'd love it if you'd post a review and tell people what you think. There's no penalty at all if you don't — the 10% is yours either way.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>ASURAE Maria</h3>
+      <p>Affordable sparkle, delivered. Custom photo gifts made with Mary's own photography.</p>
+    </div>
+    <div>
+      <h3>Shop</h3>
+      <p><a href="products.html">All products</a><br><a href="bundles.html">Bundles</a><br><a href="products.html?cat=custom">Custom made</a></p>
+    </div>
+    <div>
+      <h3>Help</h3>
+      <p><a href="faq.html">Shipping &amp; returns</a><br><a href="faq.html">Payment options</a><br><a href="about.html">Our story</a><br><a href="influencer.html">Want to be an influencer? Apply here.</a></p>
+    </div>
+  </div>
+  <div class="footer-inner footer-bottom">
+    <p>© 2026 ASURAE Maria. All rights reserved. Custom photo products are made to order just for you.</p>
+  </div>
+</footer>
+
+<div class="cart-overlay" id="cart-overlay" hidden></div>
+<aside class="cart-drawer" id="cart-drawer" hidden aria-label="Shopping cart" role="dialog" aria-modal="true">
+  <div class="cart-head">
+    <h2 style="margin:0">Your cart</h2>
+    <button class="btn btn-outline" id="cart-close" aria-label="Close cart">Close</button>
+  </div>
+  <ul class="cart-items" id="cart-items"></ul>
+  <div class="cart-foot">
+    <div class="cart-total"><span>Total</span><span id="cart-total-amount">$0.00</span></div>
+    <p class="cart-note">Shipping is FREE — already included in every price.</p>
+    <button class="btn btn-pink" id="checkout-btn" style="width:100%">Checkout</button>
+  </div>
+</aside>
+
+<div class="modal-overlay" id="modal-overlay" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="checkout-heading">
+    <h2 id="checkout-heading">Checkout</h2>
+    <p>Order <strong id="order-num"></strong></p>
+    <ul class="order-lines" id="order-lines"></ul>
+    <div class="cart-total"><span>Total (free shipping)</span><span id="order-total"></span></div>
+    <div class="pay-buttons">
+      <a class="btn btn-pink" href="https://cash.app/$maryrobinson1998" target="_blank" rel="noopener">Pay with Cash App</a>
+      <p class="pay-note">Tap above to open Cash App and send <strong id="order-total-2"></strong> to <strong>$maryrobinson1998</strong>. Please put your order number in the payment note so we can match it.</p>
+      <a class="btn btn-peri" id="paypal-pay-btn" href="#" target="_blank" rel="noopener">Pay with PayPal</a>
+      <p class="pay-note"><strong>You don't need a PayPal account to use this option — you can pay with any debit or credit card as a guest.</strong> PayPal payments go to Mary's PayPal account (a small PayPal fee applies); she transfers the funds to her Cash App or bank herself afterward.</p>
+      <button class="btn btn-outline" id="modal-close">Back to cart</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+<script src="js/influencer.js"></script>
+</body>
+</html>

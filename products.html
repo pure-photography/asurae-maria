@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop All — ASURAE Maria</title>
+<meta name="description" content="Shop the full ASURAE Maria catalog: phone accessories, camera gear, handbags, beauty, custom photo gifts and more. Free shipping on everything.">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="canonical" href="https://pure-photography.github.io/asurae-maria/products.html">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="sr-only" aria-live="polite" id="sr-live"></div>
+
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html">ASURAE <span>Maria</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Shop</a></li>
+        <li><a href="bundles.html">Bundles</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="btn btn-peri cart-btn" id="cart-btn" aria-label="Open your shopping cart">Cart <span class="cart-count" id="cart-count">0</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section" aria-labelledby="shop-heading">
+    <h2 id="shop-heading">Shop all products</h2>
+    <p class="sub">Launch prices are live now. Items marked <strong>Coming soon</strong> are being quality-checked — tap Notify me and we'll email you the moment they drop.</p>
+
+    <div class="filters" role="group" aria-label="Filter by category" id="cat-filters">
+      <button class="filter-chip" data-cat="all" aria-pressed="true">Everything</button>
+      <button class="filter-chip" data-cat="custom" aria-pressed="false">Custom Made</button>
+      <button class="filter-chip" data-cat="phone" aria-pressed="false">Phone Accessories</button>
+      <button class="filter-chip" data-cat="phones" aria-pressed="false">Phones</button>
+      <button class="filter-chip" data-cat="chargers" aria-pressed="false">Chargers &amp; Cables</button>
+      <button class="filter-chip" data-cat="watch" aria-pressed="false">Watches &amp; Wearables</button>
+      <button class="filter-chip" data-cat="camera" aria-pressed="false">Camera Gear</button>
+      <button class="filter-chip" data-cat="bags" aria-pressed="false">Bags &amp; Handbags</button>
+      <button class="filter-chip" data-cat="beauty" aria-pressed="false">Beauty</button>
+      <button class="filter-chip" data-cat="home" aria-pressed="false">Home &amp; Tech</button>
+      <button class="filter-chip" data-cat="comfort" aria-pressed="false">Comfort &amp; Plush</button>
+      <button class="filter-chip" data-cat="keychain" aria-pressed="false">Keychains &amp; NFC</button>
+      <button class="filter-chip" data-cat="jewelry" aria-pressed="false">Jewelry</button>
+      <button class="filter-chip" data-cat="pet" aria-pressed="false">Pet — Princess's Picks</button>
+      <button class="filter-chip" data-cat="baby" aria-pressed="false">Gianna Good Start</button>
+      <button class="filter-chip" data-cat="apparel" aria-pressed="false">Clothing &amp; Shoes</button>
+    </div>
+
+    <div class="sort-row">
+      <div class="search-wrap">
+        <label class="sr-only" for="shop-search">Search products</label>
+        <input id="shop-search" type="search" placeholder="Search products…" autocomplete="off">
+      </div>
+      <label for="sort-select">Sort:</label>
+      <select id="sort-select">
+        <option value="featured">Featured</option>
+        <option value="low">Price: low to high</option>
+        <option value="high">Price: high to low</option>
+        <option value="name">Name A–Z</option>
+      </select>
+    </div>
+
+    <p id="result-count" role="status" style="text-align:center;color:var(--ink-soft)"></p>
+    <ul class="product-grid" id="product-grid"></ul>
+  </section>
+
+  <section class="section" id="notify" aria-labelledby="notify-heading">
+    <div class="signup">
+      <h2 id="notify-heading">Want first dibs on coming-soon items?</h2>
+      <p>Join the list and we'll email you the moment each new product launches. No spam, ever.</p>
+      <form action="#" method="post" novalidate>
+        <label class="sr-only" for="email-shop">Email address</label>
+        <input type="email" id="email-shop" name="email" placeholder="you@example.com" required autocomplete="email">
+        <button class="btn btn-gold" type="submit">Notify me</button>
+        <p class="form-msg" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>ASURAE Maria</h3>
+      <p>Affordable sparkle, delivered. Custom photo gifts made with Mary's own photography.</p>
+    </div>
+    <div>
+      <h3>Shop</h3>
+      <p><a href="products.html">All products</a><br><a href="bundles.html">Bundles</a><br><a href="products.html?cat=custom">Custom made</a></p>
+    </div>
+    <div>
+      <h3>Help</h3>
+      <p><a href="faq.html">Shipping &amp; returns</a><br><a href="faq.html">Payment options</a><br><a href="about.html">Our story</a><br><a href="influencer.html">Want to be an influencer? Apply here.</a></p>
+    </div>
+  </div>
+  <div class="footer-inner footer-bottom">
+    <p>© 2026 ASURAE Maria. All rights reserved. Custom photo products are made to order just for you.</p>
+  </div>
+</footer>
+
+<div class="cart-overlay" id="cart-overlay" hidden></div>
+<aside class="cart-drawer" id="cart-drawer" hidden aria-label="Shopping cart" role="dialog" aria-modal="true">
+  <div class="cart-head">
+    <h2 style="margin:0">Your cart</h2>
+    <button class="btn btn-outline" id="cart-close" aria-label="Close cart">Close</button>
+  </div>
+  <ul class="cart-items" id="cart-items"></ul>
+  <div class="cart-foot">
+    <div class="cart-total"><span>Total</span><span id="cart-total-amount">$0.00</span></div>
+    <p class="cart-note">Shipping is FREE — already included in every price.</p>
+    <button class="btn btn-pink" id="checkout-btn" style="width:100%">Checkout</button>
+  </div>
+</aside>
+
+<div class="modal-overlay" id="modal-overlay" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="checkout-heading">
+    <h2 id="checkout-heading">Checkout</h2>
+    <p>Order <strong id="order-num"></strong></p>
+    <ul class="order-lines" id="order-lines"></ul>
+    <div class="cart-total"><span>Total (free shipping)</span><span id="order-total"></span></div>
+    <div class="pay-buttons">
+      <a class="btn btn-pink" href="https://cash.app/$maryrobinson1998" target="_blank" rel="noopener">Pay with Cash App</a>
+      <p class="pay-note">Tap above to open Cash App and send <strong id="order-total-2"></strong> to <strong>$maryrobinson1998</strong>. Please put your order number in the payment note so we can match it.</p>
+      <!-- PayPal checkout: the href is set dynamically in openCheckout() to the
+           PayPal "buy now" endpoint for Mary's PayPal account (her personal
+           email), with the cart total and order number. Guest card checkout
+           (no PayPal account needed) is a real PayPal feature. PayPal payments
+           land in HER PayPal account (~2.99% + $0.49 fee); she transfers funds
+           to her Cash App/bank herself afterward. No Stripe anywhere. -->
+      <a class="btn btn-peri" id="paypal-pay-btn" href="#" target="_blank" rel="noopener">Pay with PayPal</a>
+      <p class="pay-note"><strong>You don't need a PayPal account to use this option — you can pay with any debit or credit card as a guest.</strong> PayPal payments go to Mary's PayPal account (a small PayPal fee applies); she transfers the funds to her Cash App or bank herself afterward.</p>
+      <button class="btn btn-outline" id="modal-close">Back to cart</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-label="Bedazzled Shop placeholder product image">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#23232b"/>
+      <stop offset="1" stop-color="#6d6d7a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#g)"/>
+  <circle cx="70" cy="700" r="5.7" fill="#ffffff" opacity="0.62"/>
+    <circle cx="750" cy="295" r="6.2" fill="#ffffff" opacity="0.51"/>
+    <path d="M750,277 L754,291 L768,295 L754,300 L750,314 L745,300 L731,295 L745,291 Z" fill="#ffffff" opacity="0.36"/>
+    <circle cx="124" cy="182" r="4.3" fill="#ffffff" opacity="0.78"/>
+    <path d="M124,169 L127,179 L137,182 L127,185 L124,195 L121,185 L111,182 L121,179 Z" fill="#ffffff" opacity="0.54"/>
+    <circle cx="204" cy="120" r="2.9" fill="#ffffff" opacity="0.59"/>
+    <circle cx="544" cy="418" r="4.5" fill="#ffffff" opacity="0.44"/>
+    <path d="M544,405 L547,415 L558,418 L547,422 L544,432 L541,422 L531,418 L541,415 Z" fill="#ffffff" opacity="0.31"/>
+    <circle cx="757" cy="649" r="5.6" fill="#ffffff" opacity="0.71"/>
+    <circle cx="213" cy="314" r="2.8" fill="#ffffff" opacity="0.72"/>
+    <path d="M213,306 L215,312 L221,314 L215,317 L213,323 L211,317 L204,314 L211,312 Z" fill="#ffffff" opacity="0.51"/>
+    <circle cx="107" cy="757" r="2.7" fill="#ffffff" opacity="0.38"/>
+    <circle cx="712" cy="721" r="6.3" fill="#ffffff" opacity="0.79"/>
+    <path d="M712,702 L717,717 L731,721 L717,726 L712,740 L708,726 L694,721 L708,717 Z" fill="#ffffff" opacity="0.55"/>
+    <circle cx="512" cy="715" r="2.6" fill="#ffffff" opacity="0.53"/>
+    <circle cx="490" cy="779" r="4.6" fill="#ffffff" opacity="0.37"/>
+    <circle cx="716" cy="710" r="3.0" fill="#ffffff" opacity="0.34"/>
+    <circle cx="179" cy="418" r="2.4" fill="#ffffff" opacity="0.40"/>
+    <circle cx="713" cy="252" r="4.9" fill="#ffffff" opacity="0.30"/>
+    <circle cx="469" cy="502" r="4.6" fill="#ffffff" opacity="0.59"/>
+    <circle cx="70" cy="705" r="2.4" fill="#ffffff" opacity="0.54"/>
+    <circle cx="32" cy="608" r="6.4" fill="#ffffff" opacity="0.59"/>
+    <circle cx="737" cy="707" r="6.0" fill="#ffffff" opacity="0.57"/>
+    <circle cx="226" cy="299" r="6.0" fill="#ffffff" opacity="0.26"/>
+    <circle cx="153" cy="650" r="6.0" fill="#ffffff" opacity="0.72"/>
+    <circle cx="468" cy="379" r="2.1" fill="#ffffff" opacity="0.70"/>
+    <circle cx="186" cy="379" r="5.1" fill="#ffffff" opacity="0.42"/>
+    <circle cx="297" cy="603" r="5.7" fill="#ffffff" opacity="0.60"/>
+    <path d="M297,585 L301,598 L314,603 L301,607 L297,620 L292,607 L280,603 L292,598 Z" fill="#ffffff" opacity="0.42"/>
+    <circle cx="25" cy="682" r="5.4" fill="#ffffff" opacity="0.73"/>
+    <circle cx="249" cy="121" r="5.5" fill="#ffffff" opacity="0.28"/>
+    <path d="M249,104 L253,117 L266,121 L253,125 L249,137 L245,125 L233,121 L245,117 Z" fill="#ffffff" opacity="0.20"/>
+    <circle cx="776" cy="587" r="3.3" fill="#ffffff" opacity="0.71"/>
+    <path d="M776,577 L779,585 L786,587 L779,589 L776,597 L774,589 L767,587 L774,585 Z" fill="#ffffff" opacity="0.49"/>
+    <circle cx="238" cy="703" r="4.8" fill="#ffffff" opacity="0.30"/>
+    <circle cx="95" cy="316" r="6.2" fill="#ffffff" opacity="0.48"/>
+    <circle cx="442" cy="559" r="3.8" fill="#ffffff" opacity="0.60"/>
+    <circle cx="161" cy="613" r="2.8" fill="#ffffff" opacity="0.75"/>
+    <circle cx="384" cy="683" r="2.9" fill="#ffffff" opacity="0.51"/>
+    <circle cx="539" cy="123" r="2.0" fill="#ffffff" opacity="0.73"/>
+    <path d="M539,117 L540,122 L545,123 L540,125 L539,129 L537,125 L533,123 L537,122 Z" fill="#ffffff" opacity="0.51"/>
+    <circle cx="755" cy="438" r="4.0" fill="#ffffff" opacity="0.31"/>
+    <circle cx="160" cy="32" r="3.2" fill="#ffffff" opacity="0.39"/>
+    <path d="M160,22 L162,29 L169,32 L162,34 L160,41 L157,34 L150,32 L157,29 Z" fill="#ffffff" opacity="0.27"/>
+    <circle cx="58" cy="775" r="3.6" fill="#ffffff" opacity="0.63"/>
+    <circle cx="702" cy="113" r="4.6" fill="#ffffff" opacity="0.64"/>
+    <circle cx="445" cy="712" r="6.5" fill="#ffffff" opacity="0.43"/>
+    <circle cx="603" cy="92" r="6.2" fill="#ffffff" opacity="0.64"/>
+    <circle cx="205" cy="728" r="2.1" fill="#ffffff" opacity="0.71"/>
+    <circle cx="761" cy="133" r="4.7" fill="#ffffff" opacity="0.51"/>
+    <circle cx="437" cy="302" r="2.6" fill="#ffffff" opacity="0.60"/>
+    <circle cx="708" cy="96" r="3.1" fill="#ffffff" opacity="0.57"/>
+    <path d="M708,87 L710,94 L717,96 L710,98 L708,105 L706,98 L699,96 L706,94 Z" fill="#ffffff" opacity="0.40"/>
+    <circle cx="66" cy="196" r="4.4" fill="#ffffff" opacity="0.75"/>
+    <circle cx="447" cy="402" r="4.5" fill="#ffffff" opacity="0.73"/>
+    <circle cx="272" cy="596" r="5.8" fill="#ffffff" opacity="0.68"/>
+    <path d="M272,579 L276,592 L289,596 L276,601 L272,614 L267,601 L254,596 L267,592 Z" fill="#ffffff" opacity="0.48"/>
+    <circle cx="650" cy="296" r="2.7" fill="#ffffff" opacity="0.68"/>
+    <circle cx="643" cy="511" r="2.2" fill="#ffffff" opacity="0.29"/>
+    <path d="M643,504 L644,509 L649,511 L644,513 L643,518 L641,513 L636,511 L641,509 Z" fill="#ffffff" opacity="0.20"/>
+    <circle cx="474" cy="360" r="5.8" fill="#ffffff" opacity="0.32"/>
+    <circle cx="409" cy="243" r="6.9" fill="#ffffff" opacity="0.37"/>
+    <circle cx="702" cy="421" r="4.9" fill="#ffffff" opacity="0.58"/>
+    <path d="M702,406 L706,417 L717,421 L706,424 L702,435 L698,424 L687,421 L698,417 Z" fill="#ffffff" opacity="0.41"/>
+    <circle cx="378" cy="408" r="3.1" fill="#ffffff" opacity="0.49"/>
+    <path d="M378,399 L381,406 L387,408 L381,411 L378,417 L376,411 L369,408 L376,406 Z" fill="#ffffff" opacity="0.34"/>
+    <circle cx="373" cy="317" r="2.5" fill="#ffffff" opacity="0.52"/>
+    <path d="M373,309 L375,315 L381,317 L375,319 L373,324 L371,319 L366,317 L371,315 Z" fill="#ffffff" opacity="0.36"/>
+    <circle cx="659" cy="321" r="4.8" fill="#ffffff" opacity="0.79"/>
+    <circle cx="610" cy="179" r="4.4" fill="#ffffff" opacity="0.38"/>
+    <circle cx="683" cy="509" r="4.2" fill="#ffffff" opacity="0.63"/>
+    <circle cx="202" cy="381" r="6.8" fill="#ffffff" opacity="0.39"/>
+    <circle cx="138" cy="272" r="3.9" fill="#ffffff" opacity="0.50"/>
+    <path d="M138,261 L141,270 L150,272 L141,275 L138,284 L135,275 L126,272 L135,270 Z" fill="#ffffff" opacity="0.35"/>
+    <circle cx="167" cy="361" r="6.7" fill="#ffffff" opacity="0.79"/>
+    <circle cx="235" cy="235" r="6.5" fill="#ffffff" opacity="0.38"/>
+    <circle cx="704" cy="645" r="6.4" fill="#ffffff" opacity="0.32"/>
+    <path d="M704,626 L709,640 L724,645 L709,650 L704,664 L700,650 L685,645 L700,640 Z" fill="#ffffff" opacity="0.23"/>
+  <text x="400" y="470" text-anchor="middle" font-family="Georgia, serif" font-size="220" fill="#ffffff" opacity="0.92">◉</text>
+</svg>

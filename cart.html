@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Cart — ASURAE Maria</title>
+<meta name="description" content="Review your ASURAE Maria cart and check out with PayPal or Cash App. Free shipping on every order.">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="canonical" href="https://pure-photography.github.io/asurae-maria/cart.html">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="sr-only" aria-live="polite" id="sr-live"></div>
+
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html">ASURAE <span>Maria</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Shop</a></li>
+        <li><a href="bundles.html">Bundles</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <a class="btn btn-peri cart-btn" href="cart.html" aria-label="Your shopping cart">Cart <span class="cart-count" id="cart-count">0</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section" aria-labelledby="cart-heading">
+    <h2 id="cart-heading">Your cart</h2>
+
+    <div id="cart-empty-wrap" hidden>
+      <div class="cart-summary">
+        <p style="text-align:center;margin:0"><strong>Your cart is empty.</strong><br>The launch sale is on — let's fix that!</p>
+        <p style="text-align:center"><a class="btn btn-pink" href="products.html">Shop all products</a></p>
+      </div>
+    </div>
+
+    <div id="cart-body-wrap">
+      <div class="cart-summary" aria-label="Cart items">
+        <ul class="cart-items" id="cart-page-items"></ul>
+      </div>
+
+      <div class="cart-summary" aria-label="Order summary">
+        <div class="sum-row"><span>Subtotal</span><span id="cart-subtotal">$0.00</span></div>
+        <div class="sum-row" id="promo-row" hidden><span id="promo-row-label">Promo code</span><span id="promo-discount">−$0.00</span></div>
+        <div class="sum-row"><span>Shipping</span><span>Free shipping</span></div>
+        <div class="sum-row sum-total"><span>Order total</span><span id="cart-page-total">$0.00</span></div>
+      </div>
+
+      <div class="cart-summary" aria-label="Checkout">
+        <h2 id="checkout-heading" style="margin-top:0">Checkout</h2>
+        <p>Order <strong id="cart-order-num"></strong></p>
+
+        <!-- Promo code: the field lives on the checkout screen, with the
+             "Use promo code" button underneath it. Once applied, the
+             discount applies automatically to the totals above and to both
+             PayPal and Cash App checkout (see promo logic in js/app.js). -->
+        <div class="promo-code" aria-label="Promo code">
+          <label for="promo-code-input">Promo code</label>
+          <input id="promo-code-input" type="text" placeholder="Enter promo code" autocomplete="off" autocapitalize="characters" spellcheck="false">
+          <button class="btn btn-outline" id="promo-apply-btn" type="button">Use promo code</button>
+          <p class="promo-msg" id="promo-message" aria-live="polite"></p>
+          <p class="promo-applied" id="promo-applied" hidden>Promo code <strong id="promo-applied-code"></strong> applied — 10% off your order. <button class="link-btn" id="promo-remove-btn" type="button">Remove</button></p>
+        </div>
+
+        <!-- PayPal cart-upload checkout: the hidden fields are injected by
+             buildPaypalCartForm() in js/app.js from the live cart data
+             (cmd=_cart&upload=1, item_name_N / amount_N / quantity_N,
+             currency_code=USD, invoice=order number). Amounts come ONLY from
+             the site's cart — the guest never types a total and cannot pay
+             anything less (or more). Do NOT add editable amount fields. -->
+        <form id="paypal-cart-form" action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank" rel="noopener">
+          <div id="paypal-fields"></div>
+          <button class="btn btn-peri" id="paypal-submit-btn" type="submit" style="width:100%">Pay with PayPal</button>
+        </form>
+        <p class="pay-note"><strong>You don't need a PayPal account to use this option — you can pay with any debit or credit card as a guest.</strong></p>
+        <p class="pay-note">PayPal payments go to Mary's PayPal account (a small PayPal fee applies); she transfers the funds to her Cash App or bank herself afterward. Your total is charged exactly as shown — nothing less.</p>
+
+        <div class="pay-buttons">
+          <a class="btn btn-pink" href="https://cash.app/$maryrobinson1998" target="_blank" rel="noopener">Pay with Cash App</a>
+          <p class="pay-note">Tap above to open Cash App and send exactly <strong id="cashapp-order-total"></strong> to <strong>$maryrobinson1998</strong>. Please put your order number in the payment note so we can match it.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="cart-summary" id="impulse-wrap" hidden>
+      <h2 id="impulse-heading">Before you check out — add one more</h2>
+      <p>Small extras, big sparkle. Tap to add one to your order.</p>
+      <ul class="product-grid" id="impulse-grid"></ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>ASURAE Maria</h3>
+      <p>Affordable sparkle, delivered. Custom photo gifts made with Mary's own photography.</p>
+    </div>
+    <div>
+      <h3>Shop</h3>
+      <p><a href="products.html">All products</a><br><a href="bundles.html">Bundles</a><br><a href="products.html?cat=custom">Custom made</a></p>
+    </div>
+    <div>
+      <h3>Help</h3>
+      <p><a href="faq.html">Shipping &amp; returns</a><br><a href="faq.html">Payment options</a><br><a href="about.html">Our story</a><br><a href="influencer.html">Want to be an influencer? Apply here.</a></p>
+    </div>
+  </div>
+  <div class="footer-inner footer-bottom">
+    <p>© 2026 ASURAE Maria. All rights reserved. Custom photo products are made to order just for you.</p>
+  </div>
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  renderCartPage();
+});
+</script>
+</body>
+</html>

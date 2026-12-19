@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pure-photography.github.io/asurae-maria/sitemap.xml
