@@ -135546,92 +135546,6 @@ const PRODUCTS = [
       "magnetic-grip-magsafe"
     ]
   }
-
-];
-
-const BUNDLES = [
-  {
-    id: "custom-duo",
-    name: "Custom Photo Duo",
-    img: "images/printify/mockups/bundle-custom-duo.jpg",
-    alt: "Custom photo duo sample: a glossy phone case and a round pet tag, both with sample photos printed on them.",
-    price: 33.74, regular: 44.98,
-    items: ["custom-photo-case", "custom-pet-tag"],
-    blurb: "Your photos on both: a glossy phone case and a glossy pet tag — the custom set, one bundle price.",
-  },
-  {
-    id: "creator-bundle",
-    name: "Creator's Starter Bundle",
-    price: 76.49, regular: 101.99,
-    items: ["puluz-lav-mic", "mic-boom-arm", "puluz-ring-light"],
-    blurb: "Mic, arm, and light — everything a new creator needs to look and sound great.",
-  },
-  {
-    id: "sparkle-bundle",
-    name: "Sparkle Phone Bundle",
-    price: 30.74, regular: 40.99,
-    items: ["rhinestone-iphone-case", "metal-phone-chain", "phone-chain-charms"],
-    blurb: "Case, chain, and charms — the full bedazzled phone look in one bundle.",
-  },
-  {
-    id: "bag-bundle",
-    name: "Bag Lover's Bundle",
-    price: 59.99, regular: 79.99,
-    items: ["wristlet", "puffy-handbag", "trunk-purse"],
-    blurb: "Three bags for every mood: wristlet, puffy slouch, and trunk crossbody.",
-  },
-
-  // ---------- OCT 2026 OVERNIGHT — keyboards, flip phones, MagSafe bank (coming soon) ----------
-  {
-    id: "bluetooth-keyboards",
-    name: "Bluetooth Keyboards – Wireless",
-    category: "home",
-    status: "coming-soon",
-    alt: "Placeholder image: a slim wireless Bluetooth keyboard on a periwinkle gradient background.",
-    blurb: "Bluetooth keyboards for work and play.",
-    description: "Bluetooth keyboards for the shop, priced a little less than retail. Models, sizes, and exact specs are confirmed at sourcing — nothing lists until its details are verified.",
-    specs: ["Bluetooth connection", "Priced a little less than retail", "Exact specs confirmed at sourcing"],
-  },
-  {
-    id: "ipad-keyboard-cases",
-    name: "iPad Keyboard Cases – Auto-Connect",
-    category: "home",
-    status: "coming-soon",
-    alt: "Placeholder image: an iPad in a keyboard case on a periwinkle gradient background.",
-    blurb: "Keyboard cases that connect your iPad automatically.",
-    description: "Keyboard cases for iPad that auto-connect to the iPad when it is in the case. Fit by iPad model and size, and the auto-connect mechanism (smart connector or auto-reconnect Bluetooth) is verified for each unit before listing.",
-    specs: ["Auto-connects to the iPad when it is in the case", "Fit by iPad model and size", "Auto-connect mechanism verified per unit"],
-  },
-  {
-    id: "heart-flip-phones",
-    name: "Heart-Shaped Flip Phones – Cute, 4G LTE",
-    category: "phones",
-    status: "coming-soon",
-    alt: "Placeholder image: a small cute heart-shaped flip phone on a periwinkle gradient background.",
-    blurb: "Little cute heart-shaped flip phones.",
-    description: "Little cute heart-shaped flip phones. Only modern US connectivity counts: 4G LTE and VoLTE on US carrier bands. 2G/3G-only units are excluded, and bands, carrier compatibility, unlocked status, and warranty are verified for each unit before listing.",
-    specs: ["Heart-shaped flip phone", "4G LTE and VoLTE on US carrier bands only", "2G/3G-only units excluded", "Bands, carrier compatibility, and warranty verified per unit"],
-  },
-  {
-    id: "connective-snap-phones",
-    name: "Connective Snap Flip Phones – Number Pad + Full Keyboard",
-    category: "phones",
-    status: "coming-soon",
-    alt: "Placeholder image: a flip phone that snaps shut, with a number pad and a full keyboard, on a periwinkle gradient background.",
-    blurb: "A flip phone that snaps shut, with a number pad and a full keyboard.",
-    description: "A connected flip phone that snaps shut, with both a number pad and a full keyboard in one phone. Unlocked and carrier-locked versions, in every color. 4G LTE and VoLTE on US carrier bands only; bands, carrier compatibility, and warranty verified per unit before listing.",
-    specs: ["Snaps shut", "Number pad plus full keyboard in one phone", "Unlocked and carrier-locked versions", "Every color", "4G LTE and VoLTE on US carrier bands only"],
-  },
-  {
-    id: "magsafe-power-banks",
-    name: "MagSafe Power Banks – Magnetic, iPhone",
-    category: "home",
-    status: "coming-soon",
-    alt: "Placeholder image: a slim magnetic MagSafe power bank on a periwinkle gradient background.",
-    blurb: "Magnetic power banks that snap onto iPhone.",
-    description: "MagSafe magnetic power banks for iPhone. Capacity and wattage are confirmed at sourcing — no capacity is assumed. Android compatibility via a magnetic ring is confirmed at sourcing, and safety certificates are verified before listing.",
-    specs: ["MagSafe magnetic charging for iPhone", "Capacity and wattage confirmed at sourcing", "Android compatibility via magnetic ring to confirm", "Safety certificates verified before listing"],
-  },
 ,
 {
   "id": "snap-phone-case-black-hydrangea-snowball",
@@ -135643,7 +135557,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Snap Phone Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "Snap Phone Case in Mary's Black Hydrangea Snowball design.",
-  "description": "A snap phone case printed with Mary's Black Hydrangea Snowball design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A snap phone case printed with Mary's Black Hydrangea Snowball design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Slim single-piece snap-on shell, matte or glossy finish",
     "Every supported model, current and older",
@@ -135666,7 +135580,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Snap Phone Case \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "Snap Phone Case in Mary's Black Marigolds design.",
-  "description": "A snap phone case printed with Mary's Black Marigolds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A snap phone case printed with Mary's Black Marigolds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Slim single-piece snap-on shell, matte or glossy finish",
     "Every supported model, current and older",
@@ -135689,7 +135603,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Snap Phone Case \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "Snap Phone Case in Mary's Appaloosa Logo design.",
-  "description": "A snap phone case printed with Mary's Appaloosa Logo design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A snap phone case printed with Mary's Appaloosa Logo design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Slim single-piece snap-on shell, matte or glossy finish",
     "Every supported model, current and older",
@@ -135712,7 +135626,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Snap Phone Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "Snap Phone Case in Mary's Appaloosa Logo White design.",
-  "description": "A snap phone case printed with Mary's Appaloosa Logo White design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A snap phone case printed with Mary's Appaloosa Logo White design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Slim single-piece snap-on shell, matte or glossy finish",
     "Every supported model, current and older",
@@ -135735,7 +135649,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Snap Phone Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "Snap Phone Case in Mary's My Life Coffee My Heart Lattes design.",
-  "description": "A snap phone case printed with Mary's My Life Coffee My Heart Lattes design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A snap phone case printed with Mary's My Life Coffee My Heart Lattes design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Slim single-piece snap-on shell, matte or glossy finish",
     "Every supported model, current and older",
@@ -135758,7 +135672,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Daffodil Field. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Daffodil Field design.",
-  "description": "A tough phone case printed with Mary's Daffodil Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A tough phone case printed with Mary's Daffodil Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
@@ -135781,7 +135695,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Rose Garden. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Rose Garden design.",
-  "description": "A tough phone case printed with Mary's Rose Garden design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A tough phone case printed with Mary's Rose Garden design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
@@ -135804,7 +135718,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Sunflower Garden. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Sunflower Garden design.",
-  "description": "A tough phone case printed with Mary's Sunflower Garden design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A tough phone case printed with Mary's Sunflower Garden design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
@@ -135827,7 +135741,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Tulip Field. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Tulip Field design.",
-  "description": "A tough phone case printed with Mary's Tulip Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A tough phone case printed with Mary's Tulip Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
@@ -135850,7 +135764,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Lavender Field. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Lavender Field design.",
-  "description": "A tough phone case printed with Mary's Lavender Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A tough phone case printed with Mary's Lavender Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
@@ -135873,7 +135787,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Appaloosa Meadow Golden Hour design.",
-  "description": "A tough phone case printed with Mary's Appaloosa Meadow Golden Hour design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A tough phone case printed with Mary's Appaloosa Meadow Golden Hour design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
@@ -135896,7 +135810,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Appaloosa Field Blue Sky design.",
-  "description": "A tough phone case printed with Mary's Appaloosa Field Blue Sky design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A tough phone case printed with Mary's Appaloosa Field Blue Sky design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
@@ -135919,7 +135833,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Appaloosa Field Sunset design.",
-  "description": "A tough phone case printed with Mary's Appaloosa Field Sunset design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A tough phone case printed with Mary's Appaloosa Field Sunset design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
@@ -135942,7 +135856,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Kittens. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Kittens design.",
-  "description": "A tough phone case printed with Mary's Kittens design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A tough phone case printed with Mary's Kittens design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
@@ -135965,7 +135879,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Princess. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Princess design.",
-  "description": "A tough phone case printed with Mary's Princess design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A tough phone case printed with Mary's Princess design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
@@ -135988,7 +135902,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Clouds. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Clouds design.",
-  "description": "A tough phone case printed with Mary's Clouds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A tough phone case printed with Mary's Clouds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
@@ -136011,7 +135925,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Snowy Owl. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Snowy Owl design.",
-  "description": "A tough phone case printed with Mary's Snowy Owl design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A tough phone case printed with Mary's Snowy Owl design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
@@ -136034,7 +135948,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Winter Dream. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Winter Dream design.",
-  "description": "A tough phone case printed with Mary's Winter Dream design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A tough phone case printed with Mary's Winter Dream design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
@@ -136057,7 +135971,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Midnight Dream. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Midnight Dream design.",
-  "description": "A tough phone case printed with Mary's Midnight Dream design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A tough phone case printed with Mary's Midnight Dream design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
@@ -136080,7 +135994,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Black Hydrangea Snowball design.",
-  "description": "A tough phone case printed with Mary's Black Hydrangea Snowball design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A tough phone case printed with Mary's Black Hydrangea Snowball design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
@@ -136103,7 +136017,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Black Marigolds design.",
-  "description": "A tough phone case printed with Mary's Black Marigolds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A tough phone case printed with Mary's Black Marigolds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
@@ -136126,7 +136040,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Appaloosa Logo design.",
-  "description": "A tough phone case printed with Mary's Appaloosa Logo design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A tough phone case printed with Mary's Appaloosa Logo design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
@@ -136149,7 +136063,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Appaloosa Logo White design.",
-  "description": "A tough phone case printed with Mary's Appaloosa Logo White design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A tough phone case printed with Mary's Appaloosa Logo White design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
@@ -136172,7 +136086,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's My Life Coffee My Heart Lattes design.",
-  "description": "A tough phone case printed with Mary's My Life Coffee My Heart Lattes design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A tough phone case printed with Mary's My Life Coffee My Heart Lattes design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
@@ -136195,7 +136109,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Daffodil Field. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Daffodil Field design.",
-  "description": "A clear phone case printed with Mary's Daffodil Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A clear phone case printed with Mary's Daffodil Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
@@ -136218,7 +136132,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Rose Garden. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Rose Garden design.",
-  "description": "A clear phone case printed with Mary's Rose Garden design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A clear phone case printed with Mary's Rose Garden design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
@@ -136241,7 +136155,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Sunflower Garden. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Sunflower Garden design.",
-  "description": "A clear phone case printed with Mary's Sunflower Garden design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A clear phone case printed with Mary's Sunflower Garden design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
@@ -136264,7 +136178,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Tulip Field. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Tulip Field design.",
-  "description": "A clear phone case printed with Mary's Tulip Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A clear phone case printed with Mary's Tulip Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
@@ -136287,7 +136201,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Lavender Field. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Lavender Field design.",
-  "description": "A clear phone case printed with Mary's Lavender Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A clear phone case printed with Mary's Lavender Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
@@ -136310,7 +136224,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Appaloosa Meadow Golden Hour design.",
-  "description": "A clear phone case printed with Mary's Appaloosa Meadow Golden Hour design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A clear phone case printed with Mary's Appaloosa Meadow Golden Hour design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
@@ -136333,7 +136247,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Appaloosa Field Blue Sky design.",
-  "description": "A clear phone case printed with Mary's Appaloosa Field Blue Sky design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A clear phone case printed with Mary's Appaloosa Field Blue Sky design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
@@ -136356,7 +136270,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Appaloosa Field Sunset design.",
-  "description": "A clear phone case printed with Mary's Appaloosa Field Sunset design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A clear phone case printed with Mary's Appaloosa Field Sunset design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
@@ -136379,7 +136293,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Kittens. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Kittens design.",
-  "description": "A clear phone case printed with Mary's Kittens design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A clear phone case printed with Mary's Kittens design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
@@ -136402,7 +136316,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Princess. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Princess design.",
-  "description": "A clear phone case printed with Mary's Princess design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A clear phone case printed with Mary's Princess design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
@@ -136425,7 +136339,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Clouds. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Clouds design.",
-  "description": "A clear phone case printed with Mary's Clouds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A clear phone case printed with Mary's Clouds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
@@ -136448,7 +136362,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Snowy Owl. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Snowy Owl design.",
-  "description": "A clear phone case printed with Mary's Snowy Owl design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A clear phone case printed with Mary's Snowy Owl design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
@@ -136471,7 +136385,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Winter Dream. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Winter Dream design.",
-  "description": "A clear phone case printed with Mary's Winter Dream design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A clear phone case printed with Mary's Winter Dream design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
@@ -136494,7 +136408,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Midnight Dream. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Midnight Dream design.",
-  "description": "A clear phone case printed with Mary's Midnight Dream design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A clear phone case printed with Mary's Midnight Dream design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
@@ -136517,7 +136431,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Black Hydrangea Snowball design.",
-  "description": "A clear phone case printed with Mary's Black Hydrangea Snowball design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A clear phone case printed with Mary's Black Hydrangea Snowball design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
@@ -136540,7 +136454,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Black Marigolds design.",
-  "description": "A clear phone case printed with Mary's Black Marigolds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A clear phone case printed with Mary's Black Marigolds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
@@ -136563,7 +136477,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Appaloosa Logo design.",
-  "description": "A clear phone case printed with Mary's Appaloosa Logo design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A clear phone case printed with Mary's Appaloosa Logo design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
@@ -136586,7 +136500,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Appaloosa Logo White design.",
-  "description": "A clear phone case printed with Mary's Appaloosa Logo White design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A clear phone case printed with Mary's Appaloosa Logo White design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
@@ -136609,7 +136523,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's My Life Coffee My Heart Lattes design.",
-  "description": "A clear phone case printed with Mary's My Life Coffee My Heart Lattes design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A clear phone case printed with Mary's My Life Coffee My Heart Lattes design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
@@ -136632,7 +136546,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Daffodil Field. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Daffodil Field design.",
-  "description": "A magsafe tough phone case printed with Mary's Daffodil Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe tough phone case printed with Mary's Daffodil Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -136655,7 +136569,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Rose Garden. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Rose Garden design.",
-  "description": "A magsafe tough phone case printed with Mary's Rose Garden design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe tough phone case printed with Mary's Rose Garden design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -136678,7 +136592,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Sunflower Garden. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Sunflower Garden design.",
-  "description": "A magsafe tough phone case printed with Mary's Sunflower Garden design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe tough phone case printed with Mary's Sunflower Garden design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -136701,7 +136615,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Tulip Field. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Tulip Field design.",
-  "description": "A magsafe tough phone case printed with Mary's Tulip Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe tough phone case printed with Mary's Tulip Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -136724,7 +136638,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Lavender Field. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Lavender Field design.",
-  "description": "A magsafe tough phone case printed with Mary's Lavender Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe tough phone case printed with Mary's Lavender Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -136747,7 +136661,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Appaloosa Meadow Golden Hour design.",
-  "description": "A magsafe tough phone case printed with Mary's Appaloosa Meadow Golden Hour design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe tough phone case printed with Mary's Appaloosa Meadow Golden Hour design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -136770,7 +136684,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Appaloosa Field Blue Sky design.",
-  "description": "A magsafe tough phone case printed with Mary's Appaloosa Field Blue Sky design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe tough phone case printed with Mary's Appaloosa Field Blue Sky design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -136793,7 +136707,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Appaloosa Field Sunset design.",
-  "description": "A magsafe tough phone case printed with Mary's Appaloosa Field Sunset design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe tough phone case printed with Mary's Appaloosa Field Sunset design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -136816,7 +136730,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Kittens. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Kittens design.",
-  "description": "A magsafe tough phone case printed with Mary's Kittens design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe tough phone case printed with Mary's Kittens design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -136839,7 +136753,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Princess. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Princess design.",
-  "description": "A magsafe tough phone case printed with Mary's Princess design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe tough phone case printed with Mary's Princess design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -136862,7 +136776,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Clouds. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Clouds design.",
-  "description": "A magsafe tough phone case printed with Mary's Clouds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe tough phone case printed with Mary's Clouds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -136885,7 +136799,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Snowy Owl. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Snowy Owl design.",
-  "description": "A magsafe tough phone case printed with Mary's Snowy Owl design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe tough phone case printed with Mary's Snowy Owl design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -136908,7 +136822,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Winter Dream. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Winter Dream design.",
-  "description": "A magsafe tough phone case printed with Mary's Winter Dream design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe tough phone case printed with Mary's Winter Dream design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -136931,7 +136845,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Midnight Dream. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Midnight Dream design.",
-  "description": "A magsafe tough phone case printed with Mary's Midnight Dream design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe tough phone case printed with Mary's Midnight Dream design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -136954,7 +136868,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Black Hydrangea Snowball design.",
-  "description": "A magsafe tough phone case printed with Mary's Black Hydrangea Snowball design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe tough phone case printed with Mary's Black Hydrangea Snowball design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -136977,7 +136891,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Black Marigolds design.",
-  "description": "A magsafe tough phone case printed with Mary's Black Marigolds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe tough phone case printed with Mary's Black Marigolds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -137000,7 +136914,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Appaloosa Logo design.",
-  "description": "A magsafe tough phone case printed with Mary's Appaloosa Logo design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe tough phone case printed with Mary's Appaloosa Logo design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -137023,7 +136937,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Appaloosa Logo White design.",
-  "description": "A magsafe tough phone case printed with Mary's Appaloosa Logo White design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe tough phone case printed with Mary's Appaloosa Logo White design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -137046,7 +136960,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's My Life Coffee My Heart Lattes design.",
-  "description": "A magsafe tough phone case printed with Mary's My Life Coffee My Heart Lattes design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe tough phone case printed with Mary's My Life Coffee My Heart Lattes design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -137069,7 +136983,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Daffodil Field. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Daffodil Field design.",
-  "description": "A magsafe clear phone case printed with Mary's Daffodil Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe clear phone case printed with Mary's Daffodil Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -137092,7 +137006,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Rose Garden. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Rose Garden design.",
-  "description": "A magsafe clear phone case printed with Mary's Rose Garden design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe clear phone case printed with Mary's Rose Garden design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -137115,7 +137029,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Sunflower Garden. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Sunflower Garden design.",
-  "description": "A magsafe clear phone case printed with Mary's Sunflower Garden design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe clear phone case printed with Mary's Sunflower Garden design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -137138,7 +137052,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Tulip Field. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Tulip Field design.",
-  "description": "A magsafe clear phone case printed with Mary's Tulip Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe clear phone case printed with Mary's Tulip Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -137161,7 +137075,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Lavender Field. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Lavender Field design.",
-  "description": "A magsafe clear phone case printed with Mary's Lavender Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe clear phone case printed with Mary's Lavender Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -137184,7 +137098,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Appaloosa Meadow Golden Hour design.",
-  "description": "A magsafe clear phone case printed with Mary's Appaloosa Meadow Golden Hour design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe clear phone case printed with Mary's Appaloosa Meadow Golden Hour design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -137207,7 +137121,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Appaloosa Field Blue Sky design.",
-  "description": "A magsafe clear phone case printed with Mary's Appaloosa Field Blue Sky design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe clear phone case printed with Mary's Appaloosa Field Blue Sky design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -137230,7 +137144,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Appaloosa Field Sunset design.",
-  "description": "A magsafe clear phone case printed with Mary's Appaloosa Field Sunset design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe clear phone case printed with Mary's Appaloosa Field Sunset design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -137253,7 +137167,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Kittens. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Kittens design.",
-  "description": "A magsafe clear phone case printed with Mary's Kittens design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe clear phone case printed with Mary's Kittens design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -137276,7 +137190,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Princess. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Princess design.",
-  "description": "A magsafe clear phone case printed with Mary's Princess design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe clear phone case printed with Mary's Princess design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -137299,7 +137213,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Clouds. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Clouds design.",
-  "description": "A magsafe clear phone case printed with Mary's Clouds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe clear phone case printed with Mary's Clouds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -137322,7 +137236,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Snowy Owl. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Snowy Owl design.",
-  "description": "A magsafe clear phone case printed with Mary's Snowy Owl design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe clear phone case printed with Mary's Snowy Owl design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -137345,7 +137259,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Winter Dream. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Winter Dream design.",
-  "description": "A magsafe clear phone case printed with Mary's Winter Dream design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe clear phone case printed with Mary's Winter Dream design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -137368,7 +137282,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Midnight Dream. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Midnight Dream design.",
-  "description": "A magsafe clear phone case printed with Mary's Midnight Dream design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe clear phone case printed with Mary's Midnight Dream design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -137391,7 +137305,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Black Hydrangea Snowball design.",
-  "description": "A magsafe clear phone case printed with Mary's Black Hydrangea Snowball design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe clear phone case printed with Mary's Black Hydrangea Snowball design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -137414,7 +137328,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Black Marigolds design.",
-  "description": "A magsafe clear phone case printed with Mary's Black Marigolds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe clear phone case printed with Mary's Black Marigolds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -137437,7 +137351,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Appaloosa Logo design.",
-  "description": "A magsafe clear phone case printed with Mary's Appaloosa Logo design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe clear phone case printed with Mary's Appaloosa Logo design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -137460,7 +137374,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Appaloosa Logo White design.",
-  "description": "A magsafe clear phone case printed with Mary's Appaloosa Logo White design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe clear phone case printed with Mary's Appaloosa Logo White design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -137483,7 +137397,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's My Life Coffee My Heart Lattes design.",
-  "description": "A magsafe clear phone case printed with Mary's My Life Coffee My Heart Lattes design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magsafe clear phone case printed with Mary's My Life Coffee My Heart Lattes design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
@@ -137506,7 +137420,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Daffodil Field. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Daffodil Field design.",
-  "description": "A magnetic tough phone case printed with Mary's Daffodil Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic tough phone case printed with Mary's Daffodil Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
@@ -137529,7 +137443,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Rose Garden. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Rose Garden design.",
-  "description": "A magnetic tough phone case printed with Mary's Rose Garden design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic tough phone case printed with Mary's Rose Garden design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
@@ -137552,7 +137466,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Sunflower Garden. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Sunflower Garden design.",
-  "description": "A magnetic tough phone case printed with Mary's Sunflower Garden design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic tough phone case printed with Mary's Sunflower Garden design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
@@ -137575,7 +137489,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Tulip Field. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Tulip Field design.",
-  "description": "A magnetic tough phone case printed with Mary's Tulip Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic tough phone case printed with Mary's Tulip Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
@@ -137598,7 +137512,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Lavender Field. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Lavender Field design.",
-  "description": "A magnetic tough phone case printed with Mary's Lavender Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic tough phone case printed with Mary's Lavender Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
@@ -137621,7 +137535,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Appaloosa Meadow Golden Hour design.",
-  "description": "A magnetic tough phone case printed with Mary's Appaloosa Meadow Golden Hour design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic tough phone case printed with Mary's Appaloosa Meadow Golden Hour design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
@@ -137644,7 +137558,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Appaloosa Field Blue Sky design.",
-  "description": "A magnetic tough phone case printed with Mary's Appaloosa Field Blue Sky design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic tough phone case printed with Mary's Appaloosa Field Blue Sky design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
@@ -137667,7 +137581,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Appaloosa Field Sunset design.",
-  "description": "A magnetic tough phone case printed with Mary's Appaloosa Field Sunset design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic tough phone case printed with Mary's Appaloosa Field Sunset design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
@@ -137690,7 +137604,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Kittens. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Kittens design.",
-  "description": "A magnetic tough phone case printed with Mary's Kittens design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic tough phone case printed with Mary's Kittens design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
@@ -137713,7 +137627,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Princess. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Princess design.",
-  "description": "A magnetic tough phone case printed with Mary's Princess design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic tough phone case printed with Mary's Princess design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
@@ -137736,7 +137650,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Clouds. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Clouds design.",
-  "description": "A magnetic tough phone case printed with Mary's Clouds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic tough phone case printed with Mary's Clouds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
@@ -137759,7 +137673,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Snowy Owl. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Snowy Owl design.",
-  "description": "A magnetic tough phone case printed with Mary's Snowy Owl design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic tough phone case printed with Mary's Snowy Owl design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
@@ -137782,7 +137696,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Winter Dream. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Winter Dream design.",
-  "description": "A magnetic tough phone case printed with Mary's Winter Dream design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic tough phone case printed with Mary's Winter Dream design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
@@ -137805,7 +137719,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Midnight Dream. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Midnight Dream design.",
-  "description": "A magnetic tough phone case printed with Mary's Midnight Dream design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic tough phone case printed with Mary's Midnight Dream design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
@@ -137828,7 +137742,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Black Hydrangea Snowball design.",
-  "description": "A magnetic tough phone case printed with Mary's Black Hydrangea Snowball design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic tough phone case printed with Mary's Black Hydrangea Snowball design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
@@ -137851,7 +137765,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Black Marigolds design.",
-  "description": "A magnetic tough phone case printed with Mary's Black Marigolds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic tough phone case printed with Mary's Black Marigolds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
@@ -137874,7 +137788,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Appaloosa Logo design.",
-  "description": "A magnetic tough phone case printed with Mary's Appaloosa Logo design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic tough phone case printed with Mary's Appaloosa Logo design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
@@ -137897,7 +137811,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Appaloosa Logo White design.",
-  "description": "A magnetic tough phone case printed with Mary's Appaloosa Logo White design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic tough phone case printed with Mary's Appaloosa Logo White design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
@@ -137920,7 +137834,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's My Life Coffee My Heart Lattes design.",
-  "description": "A magnetic tough phone case printed with Mary's My Life Coffee My Heart Lattes design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic tough phone case printed with Mary's My Life Coffee My Heart Lattes design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order.",
   "specs": [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
@@ -137943,7 +137857,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Daffodil Field. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
-  "description": "A magnetic wallet printed with Mary's Daffodil Field design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic wallet printed with Mary's Daffodil Field design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case.",
   "specs": [
     "Holds 2\u20133 cards",
     "Folds into a stand",
@@ -137966,7 +137880,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Daffodil Field. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
-  "description": "A magnetic phone grip printed with Mary's Daffodil Field design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic phone grip printed with Mary's Daffodil Field design, for magnetic-compatible phones and cases.",
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
@@ -138023,14 +137937,15 @@ const BUNDLES = [
   "name": "ASURAE Maria White Glossy Mug \u2013 Daffodil Field",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 20,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Daffodil Field. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
-  "description": "A white glossy mug printed with Mary's Daffodil Field design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A white glossy mug printed with Mary's Daffodil Field design.",
   "specs": [
     "White glossy finish",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138108,7 +138023,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Rose Garden. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
-  "description": "A magnetic wallet printed with Mary's Rose Garden design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic wallet printed with Mary's Rose Garden design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case.",
   "specs": [
     "Holds 2\u20133 cards",
     "Folds into a stand",
@@ -138131,7 +138046,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Rose Garden. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
-  "description": "A magnetic phone grip printed with Mary's Rose Garden design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic phone grip printed with Mary's Rose Garden design, for magnetic-compatible phones and cases.",
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
@@ -138188,14 +138103,15 @@ const BUNDLES = [
   "name": "ASURAE Maria White Glossy Mug \u2013 Rose Garden",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 20,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Rose Garden. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
-  "description": "A white glossy mug printed with Mary's Rose Garden design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A white glossy mug printed with Mary's Rose Garden design.",
   "specs": [
     "White glossy finish",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138273,7 +138189,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Sunflower Garden. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
-  "description": "A magnetic wallet printed with Mary's Sunflower Garden design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic wallet printed with Mary's Sunflower Garden design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case.",
   "specs": [
     "Holds 2\u20133 cards",
     "Folds into a stand",
@@ -138296,7 +138212,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Sunflower Garden. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
-  "description": "A magnetic phone grip printed with Mary's Sunflower Garden design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic phone grip printed with Mary's Sunflower Garden design, for magnetic-compatible phones and cases.",
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
@@ -138353,14 +138269,15 @@ const BUNDLES = [
   "name": "ASURAE Maria White Glossy Mug \u2013 Sunflower Garden",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 20,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Sunflower Garden. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
-  "description": "A white glossy mug printed with Mary's Sunflower Garden design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A white glossy mug printed with Mary's Sunflower Garden design.",
   "specs": [
     "White glossy finish",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138438,7 +138355,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Tulip Field. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
-  "description": "A magnetic wallet printed with Mary's Tulip Field design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic wallet printed with Mary's Tulip Field design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case.",
   "specs": [
     "Holds 2\u20133 cards",
     "Folds into a stand",
@@ -138461,7 +138378,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Tulip Field. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
-  "description": "A magnetic phone grip printed with Mary's Tulip Field design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic phone grip printed with Mary's Tulip Field design, for magnetic-compatible phones and cases.",
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
@@ -138518,14 +138435,15 @@ const BUNDLES = [
   "name": "ASURAE Maria White Glossy Mug \u2013 Tulip Field",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 20,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Tulip Field. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
-  "description": "A white glossy mug printed with Mary's Tulip Field design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A white glossy mug printed with Mary's Tulip Field design.",
   "specs": [
     "White glossy finish",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138603,7 +138521,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Lavender Field. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
-  "description": "A magnetic wallet printed with Mary's Lavender Field design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic wallet printed with Mary's Lavender Field design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case.",
   "specs": [
     "Holds 2\u20133 cards",
     "Folds into a stand",
@@ -138626,7 +138544,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Lavender Field. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
-  "description": "A magnetic phone grip printed with Mary's Lavender Field design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic phone grip printed with Mary's Lavender Field design, for magnetic-compatible phones and cases.",
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
@@ -138683,14 +138601,15 @@ const BUNDLES = [
   "name": "ASURAE Maria White Glossy Mug \u2013 Lavender Field",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 20,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Lavender Field. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
-  "description": "A white glossy mug printed with Mary's Lavender Field design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A white glossy mug printed with Mary's Lavender Field design.",
   "specs": [
     "White glossy finish",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138768,7 +138687,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
-  "description": "A magnetic wallet printed with Mary's Appaloosa Meadow Golden Hour design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic wallet printed with Mary's Appaloosa Meadow Golden Hour design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case.",
   "specs": [
     "Holds 2\u20133 cards",
     "Folds into a stand",
@@ -138791,7 +138710,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
-  "description": "A magnetic phone grip printed with Mary's Appaloosa Meadow Golden Hour design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic phone grip printed with Mary's Appaloosa Meadow Golden Hour design, for magnetic-compatible phones and cases.",
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
@@ -138848,14 +138767,15 @@ const BUNDLES = [
   "name": "ASURAE Maria White Glossy Mug \u2013 Appaloosa Meadow Golden Hour",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 20,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
-  "description": "A white glossy mug printed with Mary's Appaloosa Meadow Golden Hour design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A white glossy mug printed with Mary's Appaloosa Meadow Golden Hour design.",
   "specs": [
     "White glossy finish",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138933,7 +138853,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
-  "description": "A magnetic wallet printed with Mary's Appaloosa Field Blue Sky design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic wallet printed with Mary's Appaloosa Field Blue Sky design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case.",
   "specs": [
     "Holds 2\u20133 cards",
     "Folds into a stand",
@@ -138956,7 +138876,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
-  "description": "A magnetic phone grip printed with Mary's Appaloosa Field Blue Sky design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic phone grip printed with Mary's Appaloosa Field Blue Sky design, for magnetic-compatible phones and cases.",
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
@@ -139013,14 +138933,15 @@ const BUNDLES = [
   "name": "ASURAE Maria White Glossy Mug \u2013 Appaloosa Field Blue Sky",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 20,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
-  "description": "A white glossy mug printed with Mary's Appaloosa Field Blue Sky design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A white glossy mug printed with Mary's Appaloosa Field Blue Sky design.",
   "specs": [
     "White glossy finish",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139098,7 +139019,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
-  "description": "A magnetic wallet printed with Mary's Appaloosa Field Sunset design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic wallet printed with Mary's Appaloosa Field Sunset design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case.",
   "specs": [
     "Holds 2\u20133 cards",
     "Folds into a stand",
@@ -139121,7 +139042,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
-  "description": "A magnetic phone grip printed with Mary's Appaloosa Field Sunset design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic phone grip printed with Mary's Appaloosa Field Sunset design, for magnetic-compatible phones and cases.",
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
@@ -139178,14 +139099,15 @@ const BUNDLES = [
   "name": "ASURAE Maria White Glossy Mug \u2013 Appaloosa Field Sunset",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 20,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
-  "description": "A white glossy mug printed with Mary's Appaloosa Field Sunset design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A white glossy mug printed with Mary's Appaloosa Field Sunset design.",
   "specs": [
     "White glossy finish",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139263,7 +139185,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Kittens. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
-  "description": "A magnetic wallet printed with Mary's Kittens design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic wallet printed with Mary's Kittens design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case.",
   "specs": [
     "Holds 2\u20133 cards",
     "Folds into a stand",
@@ -139286,7 +139208,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Kittens. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
-  "description": "A magnetic phone grip printed with Mary's Kittens design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic phone grip printed with Mary's Kittens design, for magnetic-compatible phones and cases.",
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
@@ -139343,14 +139265,15 @@ const BUNDLES = [
   "name": "ASURAE Maria White Glossy Mug \u2013 Kittens",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 20,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Kittens. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
-  "description": "A white glossy mug printed with Mary's Kittens design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A white glossy mug printed with Mary's Kittens design.",
   "specs": [
     "White glossy finish",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139428,7 +139351,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Princess. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
-  "description": "A magnetic wallet printed with Mary's Princess design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic wallet printed with Mary's Princess design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case.",
   "specs": [
     "Holds 2\u20133 cards",
     "Folds into a stand",
@@ -139451,7 +139374,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Princess. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
-  "description": "A magnetic phone grip printed with Mary's Princess design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic phone grip printed with Mary's Princess design, for magnetic-compatible phones and cases.",
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
@@ -139508,14 +139431,15 @@ const BUNDLES = [
   "name": "ASURAE Maria White Glossy Mug \u2013 Princess",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 20,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Princess. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
-  "description": "A white glossy mug printed with Mary's Princess design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A white glossy mug printed with Mary's Princess design.",
   "specs": [
     "White glossy finish",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139593,7 +139517,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Clouds. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
-  "description": "A magnetic wallet printed with Mary's Clouds design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic wallet printed with Mary's Clouds design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case.",
   "specs": [
     "Holds 2\u20133 cards",
     "Folds into a stand",
@@ -139616,7 +139540,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Clouds. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
-  "description": "A magnetic phone grip printed with Mary's Clouds design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic phone grip printed with Mary's Clouds design, for magnetic-compatible phones and cases.",
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
@@ -139673,14 +139597,15 @@ const BUNDLES = [
   "name": "ASURAE Maria White Glossy Mug \u2013 Clouds",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 20,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Clouds. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
-  "description": "A white glossy mug printed with Mary's Clouds design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A white glossy mug printed with Mary's Clouds design.",
   "specs": [
     "White glossy finish",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139758,7 +139683,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Snowy Owl. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
-  "description": "A magnetic wallet printed with Mary's Snowy Owl design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic wallet printed with Mary's Snowy Owl design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case.",
   "specs": [
     "Holds 2\u20133 cards",
     "Folds into a stand",
@@ -139781,7 +139706,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Snowy Owl. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
-  "description": "A magnetic phone grip printed with Mary's Snowy Owl design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic phone grip printed with Mary's Snowy Owl design, for magnetic-compatible phones and cases.",
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
@@ -139838,14 +139763,15 @@ const BUNDLES = [
   "name": "ASURAE Maria White Glossy Mug \u2013 Snowy Owl",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 20,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Snowy Owl. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
-  "description": "A white glossy mug printed with Mary's Snowy Owl design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A white glossy mug printed with Mary's Snowy Owl design.",
   "specs": [
     "White glossy finish",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139923,7 +139849,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Winter Dream. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
-  "description": "A magnetic wallet printed with Mary's Winter Dream design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic wallet printed with Mary's Winter Dream design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case.",
   "specs": [
     "Holds 2\u20133 cards",
     "Folds into a stand",
@@ -139946,7 +139872,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Winter Dream. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
-  "description": "A magnetic phone grip printed with Mary's Winter Dream design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic phone grip printed with Mary's Winter Dream design, for magnetic-compatible phones and cases.",
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
@@ -140003,14 +139929,15 @@ const BUNDLES = [
   "name": "ASURAE Maria White Glossy Mug \u2013 Winter Dream",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 20,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Winter Dream. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
-  "description": "A white glossy mug printed with Mary's Winter Dream design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A white glossy mug printed with Mary's Winter Dream design.",
   "specs": [
     "White glossy finish",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140088,7 +140015,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Midnight Dream. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
-  "description": "A magnetic wallet printed with Mary's Midnight Dream design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic wallet printed with Mary's Midnight Dream design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case.",
   "specs": [
     "Holds 2\u20133 cards",
     "Folds into a stand",
@@ -140111,7 +140038,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Midnight Dream. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
-  "description": "A magnetic phone grip printed with Mary's Midnight Dream design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic phone grip printed with Mary's Midnight Dream design, for magnetic-compatible phones and cases.",
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
@@ -140168,14 +140095,15 @@ const BUNDLES = [
   "name": "ASURAE Maria White Glossy Mug \u2013 Midnight Dream",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 20,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Midnight Dream. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
-  "description": "A white glossy mug printed with Mary's Midnight Dream design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A white glossy mug printed with Mary's Midnight Dream design.",
   "specs": [
     "White glossy finish",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140253,7 +140181,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
-  "description": "A magnetic wallet printed with Mary's Black Hydrangea Snowball design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic wallet printed with Mary's Black Hydrangea Snowball design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case.",
   "specs": [
     "Holds 2\u20133 cards",
     "Folds into a stand",
@@ -140276,7 +140204,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
-  "description": "A magnetic phone grip printed with Mary's Black Hydrangea Snowball design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic phone grip printed with Mary's Black Hydrangea Snowball design, for magnetic-compatible phones and cases.",
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
@@ -140333,14 +140261,15 @@ const BUNDLES = [
   "name": "ASURAE Maria White Glossy Mug \u2013 Black Hydrangea Snowball",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 20,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
-  "description": "A white glossy mug printed with Mary's Black Hydrangea Snowball design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A white glossy mug printed with Mary's Black Hydrangea Snowball design.",
   "specs": [
     "White glossy finish",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140418,7 +140347,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
-  "description": "A magnetic wallet printed with Mary's Black Marigolds design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic wallet printed with Mary's Black Marigolds design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case.",
   "specs": [
     "Holds 2\u20133 cards",
     "Folds into a stand",
@@ -140441,7 +140370,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
-  "description": "A magnetic phone grip printed with Mary's Black Marigolds design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic phone grip printed with Mary's Black Marigolds design, for magnetic-compatible phones and cases.",
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
@@ -140498,14 +140427,15 @@ const BUNDLES = [
   "name": "ASURAE Maria White Glossy Mug \u2013 Black Marigolds",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 20,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
-  "description": "A white glossy mug printed with Mary's Black Marigolds design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A white glossy mug printed with Mary's Black Marigolds design.",
   "specs": [
     "White glossy finish",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140583,7 +140513,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
-  "description": "A magnetic wallet printed with Mary's Appaloosa Logo design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic wallet printed with Mary's Appaloosa Logo design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case.",
   "specs": [
     "Holds 2\u20133 cards",
     "Folds into a stand",
@@ -140606,7 +140536,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
-  "description": "A magnetic phone grip printed with Mary's Appaloosa Logo design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic phone grip printed with Mary's Appaloosa Logo design, for magnetic-compatible phones and cases.",
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
@@ -140663,14 +140593,15 @@ const BUNDLES = [
   "name": "ASURAE Maria White Glossy Mug \u2013 Appaloosa Logo",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 20,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
-  "description": "A white glossy mug printed with Mary's Appaloosa Logo design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A white glossy mug printed with Mary's Appaloosa Logo design.",
   "specs": [
     "White glossy finish",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140748,7 +140679,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
-  "description": "A magnetic wallet printed with Mary's Appaloosa Logo White design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic wallet printed with Mary's Appaloosa Logo White design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case.",
   "specs": [
     "Holds 2\u20133 cards",
     "Folds into a stand",
@@ -140771,7 +140702,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
-  "description": "A magnetic phone grip printed with Mary's Appaloosa Logo White design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic phone grip printed with Mary's Appaloosa Logo White design, for magnetic-compatible phones and cases.",
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
@@ -140828,14 +140759,15 @@ const BUNDLES = [
   "name": "ASURAE Maria White Glossy Mug \u2013 Appaloosa Logo White",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 20,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
-  "description": "A white glossy mug printed with Mary's Appaloosa Logo White design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A white glossy mug printed with Mary's Appaloosa Logo White design.",
   "specs": [
     "White glossy finish",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140913,7 +140845,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
-  "description": "A magnetic wallet printed with Mary's My Life Coffee My Heart Lattes design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic wallet printed with Mary's My Life Coffee My Heart Lattes design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case.",
   "specs": [
     "Holds 2\u20133 cards",
     "Folds into a stand",
@@ -140936,7 +140868,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
-  "description": "A magnetic phone grip printed with Mary's My Life Coffee My Heart Lattes design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic phone grip printed with Mary's My Life Coffee My Heart Lattes design, for magnetic-compatible phones and cases.",
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
@@ -140993,14 +140925,15 @@ const BUNDLES = [
   "name": "ASURAE Maria White Glossy Mug \u2013 My Life Coffee My Heart Lattes",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 20,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
-  "description": "A white glossy mug printed with Mary's My Life Coffee My Heart Lattes design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A white glossy mug printed with Mary's My Life Coffee My Heart Lattes design.",
   "specs": [
     "White glossy finish",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144270,7 +144203,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Classic Phone Strap \u2013 Crossbody, Beige. Final product photo coming soon.",
   "blurb": "Beige crossbody phone strap.",
-  "description": "A beige crossbody phone strap in durable nylon. Works with all phone models and cases, charging port stays open. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A beige crossbody phone strap in durable nylon. Works with all phone models and cases, charging port stays open.",
   "specs": [
     "Beige",
     "Crossbody length",
@@ -144293,7 +144226,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Classic Phone Strap \u2013 Wrist, Beige. Final product photo coming soon.",
   "blurb": "Beige wrist phone strap.",
-  "description": "A beige wrist phone strap in durable nylon. Works with all phone models and cases, charging port stays open. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A beige wrist phone strap in durable nylon. Works with all phone models and cases, charging port stays open.",
   "specs": [
     "Beige",
     "Wrist length",
@@ -144316,7 +144249,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Classic Phone Strap \u2013 Crossbody, Black. Final product photo coming soon.",
   "blurb": "Black crossbody phone strap.",
-  "description": "A black crossbody phone strap in durable nylon. Works with all phone models and cases, charging port stays open. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A black crossbody phone strap in durable nylon. Works with all phone models and cases, charging port stays open.",
   "specs": [
     "Black",
     "Crossbody length",
@@ -144339,7 +144272,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Classic Phone Strap \u2013 Wrist, Black. Final product photo coming soon.",
   "blurb": "Black wrist phone strap.",
-  "description": "A black wrist phone strap in durable nylon. Works with all phone models and cases, charging port stays open. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A black wrist phone strap in durable nylon. Works with all phone models and cases, charging port stays open.",
   "specs": [
     "Black",
     "Wrist length",
@@ -144381,7 +144314,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Ring Holder \u2013 White. Final product photo coming soon.",
   "blurb": "White magnetic ring holder with metal mount ring.",
-  "description": "A white magnetic ring holder with metal mount ring, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A white magnetic ring holder with metal mount ring, for magnetic-compatible phones and cases.",
   "specs": [
     "White",
     "Metal mount ring included",
@@ -144402,7 +144335,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Ring Holder \u2013 Black. Final product photo coming soon.",
   "blurb": "Black magnetic ring holder with metal mount ring.",
-  "description": "A black magnetic ring holder with metal mount ring, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A black magnetic ring holder with metal mount ring, for magnetic-compatible phones and cases.",
   "specs": [
     "Black",
     "Metal mount ring included",
@@ -144423,7 +144356,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 11, single.",
-  "description": "Premium full-cover screen protector for iPhone 11, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 11, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 11",
     "Single",
@@ -144446,7 +144379,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 11, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 11, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 11, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 11",
     "2-Pack",
@@ -144469,7 +144402,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 11, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 11, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 11, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 11",
     "3-Pack",
@@ -144492,7 +144425,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 11, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 11, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 11, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 11",
     "5-Pack",
@@ -144537,7 +144470,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 11 Pro, single.",
-  "description": "Premium full-cover screen protector for iPhone 11 Pro, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 11 Pro, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 11 Pro",
     "Single",
@@ -144560,7 +144493,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 11 Pro, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 11 Pro, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 11 Pro, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 11 Pro",
     "2-Pack",
@@ -144583,7 +144516,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 11 Pro, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 11 Pro, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 11 Pro, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 11 Pro",
     "3-Pack",
@@ -144606,7 +144539,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 11 Pro, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 11 Pro, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 11 Pro, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 11 Pro",
     "5-Pack",
@@ -144651,7 +144584,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro Max, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 11 Pro Max, single.",
-  "description": "Premium full-cover screen protector for iPhone 11 Pro Max, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 11 Pro Max, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 11 Pro Max",
     "Single",
@@ -144674,7 +144607,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro Max, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 11 Pro Max, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 11 Pro Max, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 11 Pro Max, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 11 Pro Max",
     "2-Pack",
@@ -144697,7 +144630,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro Max, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 11 Pro Max, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 11 Pro Max, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 11 Pro Max, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 11 Pro Max",
     "3-Pack",
@@ -144720,7 +144653,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro Max, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 11 Pro Max, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 11 Pro Max, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 11 Pro Max, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 11 Pro Max",
     "5-Pack",
@@ -144765,7 +144698,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12, single.",
-  "description": "Premium full-cover screen protector for iPhone 12, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 12, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 12",
     "Single",
@@ -144788,7 +144721,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 12, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 12, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 12",
     "2-Pack",
@@ -144811,7 +144744,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 12, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 12, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 12",
     "3-Pack",
@@ -144834,7 +144767,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 12, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 12, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 12",
     "5-Pack",
@@ -144879,7 +144812,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 mini, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12 mini, single.",
-  "description": "Premium full-cover screen protector for iPhone 12 mini, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 12 mini, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 12 mini",
     "Single",
@@ -144902,7 +144835,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 mini, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12 mini, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 12 mini, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 12 mini, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 12 mini",
     "2-Pack",
@@ -144925,7 +144858,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 mini, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12 mini, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 12 mini, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 12 mini, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 12 mini",
     "3-Pack",
@@ -144948,7 +144881,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 mini, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12 mini, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 12 mini, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 12 mini, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 12 mini",
     "5-Pack",
@@ -144993,7 +144926,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12 Pro, single.",
-  "description": "Premium full-cover screen protector for iPhone 12 Pro, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 12 Pro, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 12 Pro",
     "Single",
@@ -145016,7 +144949,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12 Pro, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 12 Pro, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 12 Pro, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 12 Pro",
     "2-Pack",
@@ -145039,7 +144972,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12 Pro, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 12 Pro, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 12 Pro, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 12 Pro",
     "3-Pack",
@@ -145062,7 +144995,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12 Pro, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 12 Pro, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 12 Pro, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 12 Pro",
     "5-Pack",
@@ -145107,7 +145040,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro Max, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12 Pro Max, single.",
-  "description": "Premium full-cover screen protector for iPhone 12 Pro Max, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 12 Pro Max, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 12 Pro Max",
     "Single",
@@ -145130,7 +145063,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro Max, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12 Pro Max, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 12 Pro Max, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 12 Pro Max, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 12 Pro Max",
     "2-Pack",
@@ -145153,7 +145086,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro Max, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12 Pro Max, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 12 Pro Max, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 12 Pro Max, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 12 Pro Max",
     "3-Pack",
@@ -145176,7 +145109,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro Max, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12 Pro Max, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 12 Pro Max, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 12 Pro Max, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 12 Pro Max",
     "5-Pack",
@@ -145221,7 +145154,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13, single.",
-  "description": "Premium full-cover screen protector for iPhone 13, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 13, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 13",
     "Single",
@@ -145244,7 +145177,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 13, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 13, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 13",
     "2-Pack",
@@ -145267,7 +145200,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 13, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 13, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 13",
     "3-Pack",
@@ -145290,7 +145223,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 13, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 13, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 13",
     "5-Pack",
@@ -145335,7 +145268,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 mini, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13 mini, single.",
-  "description": "Premium full-cover screen protector for iPhone 13 mini, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 13 mini, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 13 mini",
     "Single",
@@ -145358,7 +145291,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 mini, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13 mini, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 13 mini, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 13 mini, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 13 mini",
     "2-Pack",
@@ -145381,7 +145314,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 mini, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13 mini, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 13 mini, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 13 mini, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 13 mini",
     "3-Pack",
@@ -145404,7 +145337,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 mini, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13 mini, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 13 mini, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 13 mini, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 13 mini",
     "5-Pack",
@@ -145449,7 +145382,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13 Pro, single.",
-  "description": "Premium full-cover screen protector for iPhone 13 Pro, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 13 Pro, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 13 Pro",
     "Single",
@@ -145472,7 +145405,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13 Pro, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 13 Pro, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 13 Pro, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 13 Pro",
     "2-Pack",
@@ -145495,7 +145428,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13 Pro, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 13 Pro, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 13 Pro, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 13 Pro",
     "3-Pack",
@@ -145518,7 +145451,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13 Pro, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 13 Pro, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 13 Pro, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 13 Pro",
     "5-Pack",
@@ -145563,7 +145496,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro Max, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13 Pro Max, single.",
-  "description": "Premium full-cover screen protector for iPhone 13 Pro Max, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 13 Pro Max, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 13 Pro Max",
     "Single",
@@ -145586,7 +145519,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro Max, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13 Pro Max, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 13 Pro Max, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 13 Pro Max, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 13 Pro Max",
     "2-Pack",
@@ -145609,7 +145542,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro Max, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13 Pro Max, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 13 Pro Max, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 13 Pro Max, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 13 Pro Max",
     "3-Pack",
@@ -145632,7 +145565,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro Max, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13 Pro Max, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 13 Pro Max, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 13 Pro Max, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 13 Pro Max",
     "5-Pack",
@@ -145677,7 +145610,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14, single.",
-  "description": "Premium full-cover screen protector for iPhone 14, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 14, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 14",
     "Single",
@@ -145700,7 +145633,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 14, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 14, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 14",
     "2-Pack",
@@ -145723,7 +145656,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 14, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 14, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 14",
     "3-Pack",
@@ -145746,7 +145679,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 14, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 14, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 14",
     "5-Pack",
@@ -145791,7 +145724,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Plus, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14 Plus, single.",
-  "description": "Premium full-cover screen protector for iPhone 14 Plus, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 14 Plus, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 14 Plus",
     "Single",
@@ -145814,7 +145747,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Plus, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14 Plus, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 14 Plus, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 14 Plus, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 14 Plus",
     "2-Pack",
@@ -145837,7 +145770,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Plus, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14 Plus, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 14 Plus, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 14 Plus, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 14 Plus",
     "3-Pack",
@@ -145860,7 +145793,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Plus, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14 Plus, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 14 Plus, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 14 Plus, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 14 Plus",
     "5-Pack",
@@ -145905,7 +145838,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14 Pro, single.",
-  "description": "Premium full-cover screen protector for iPhone 14 Pro, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 14 Pro, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 14 Pro",
     "Single",
@@ -145928,7 +145861,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14 Pro, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 14 Pro, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 14 Pro, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 14 Pro",
     "2-Pack",
@@ -145951,7 +145884,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14 Pro, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 14 Pro, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 14 Pro, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 14 Pro",
     "3-Pack",
@@ -145974,7 +145907,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14 Pro, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 14 Pro, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 14 Pro, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 14 Pro",
     "5-Pack",
@@ -146019,7 +145952,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro Max, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14 Pro Max, single.",
-  "description": "Premium full-cover screen protector for iPhone 14 Pro Max, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 14 Pro Max, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 14 Pro Max",
     "Single",
@@ -146042,7 +145975,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro Max, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14 Pro Max, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 14 Pro Max, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 14 Pro Max, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 14 Pro Max",
     "2-Pack",
@@ -146065,7 +145998,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro Max, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14 Pro Max, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 14 Pro Max, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 14 Pro Max, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 14 Pro Max",
     "3-Pack",
@@ -146088,7 +146021,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro Max, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14 Pro Max, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 14 Pro Max, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 14 Pro Max, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 14 Pro Max",
     "5-Pack",
@@ -146133,7 +146066,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15, single.",
-  "description": "Premium full-cover screen protector for iPhone 15, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 15, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 15",
     "Single",
@@ -146156,7 +146089,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 15, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 15, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 15",
     "2-Pack",
@@ -146179,7 +146112,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 15, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 15, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 15",
     "3-Pack",
@@ -146202,7 +146135,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 15, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 15, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 15",
     "5-Pack",
@@ -146247,7 +146180,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Plus, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15 Plus, single.",
-  "description": "Premium full-cover screen protector for iPhone 15 Plus, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 15 Plus, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 15 Plus",
     "Single",
@@ -146270,7 +146203,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Plus, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15 Plus, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 15 Plus, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 15 Plus, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 15 Plus",
     "2-Pack",
@@ -146293,7 +146226,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Plus, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15 Plus, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 15 Plus, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 15 Plus, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 15 Plus",
     "3-Pack",
@@ -146316,7 +146249,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Plus, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15 Plus, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 15 Plus, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 15 Plus, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 15 Plus",
     "5-Pack",
@@ -146361,7 +146294,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15 Pro, single.",
-  "description": "Premium full-cover screen protector for iPhone 15 Pro, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 15 Pro, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 15 Pro",
     "Single",
@@ -146384,7 +146317,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15 Pro, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 15 Pro, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 15 Pro, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 15 Pro",
     "2-Pack",
@@ -146407,7 +146340,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15 Pro, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 15 Pro, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 15 Pro, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 15 Pro",
     "3-Pack",
@@ -146430,7 +146363,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15 Pro, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 15 Pro, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 15 Pro, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 15 Pro",
     "5-Pack",
@@ -146475,7 +146408,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro Max, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15 Pro Max, single.",
-  "description": "Premium full-cover screen protector for iPhone 15 Pro Max, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 15 Pro Max, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 15 Pro Max",
     "Single",
@@ -146498,7 +146431,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro Max, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15 Pro Max, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 15 Pro Max, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 15 Pro Max, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 15 Pro Max",
     "2-Pack",
@@ -146521,7 +146454,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro Max, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15 Pro Max, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 15 Pro Max, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 15 Pro Max, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 15 Pro Max",
     "3-Pack",
@@ -146544,7 +146477,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro Max, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15 Pro Max, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 15 Pro Max, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 15 Pro Max, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 15 Pro Max",
     "5-Pack",
@@ -146589,7 +146522,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16, single.",
-  "description": "Premium full-cover screen protector for iPhone 16, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 16, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 16",
     "Single",
@@ -146612,7 +146545,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 16, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 16, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 16",
     "2-Pack",
@@ -146635,7 +146568,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 16, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 16, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 16",
     "3-Pack",
@@ -146658,7 +146591,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 16, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 16, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 16",
     "5-Pack",
@@ -146703,7 +146636,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Plus, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16 Plus, single.",
-  "description": "Premium full-cover screen protector for iPhone 16 Plus, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 16 Plus, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 16 Plus",
     "Single",
@@ -146726,7 +146659,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Plus, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16 Plus, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 16 Plus, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 16 Plus, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 16 Plus",
     "2-Pack",
@@ -146749,7 +146682,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Plus, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16 Plus, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 16 Plus, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 16 Plus, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 16 Plus",
     "3-Pack",
@@ -146772,7 +146705,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Plus, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16 Plus, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 16 Plus, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 16 Plus, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 16 Plus",
     "5-Pack",
@@ -146817,7 +146750,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16 Pro, single.",
-  "description": "Premium full-cover screen protector for iPhone 16 Pro, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 16 Pro, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 16 Pro",
     "Single",
@@ -146840,7 +146773,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16 Pro, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 16 Pro, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 16 Pro, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 16 Pro",
     "2-Pack",
@@ -146863,7 +146796,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16 Pro, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 16 Pro, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 16 Pro, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 16 Pro",
     "3-Pack",
@@ -146886,7 +146819,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16 Pro, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 16 Pro, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 16 Pro, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 16 Pro",
     "5-Pack",
@@ -146931,7 +146864,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro Max, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16 Pro Max, single.",
-  "description": "Premium full-cover screen protector for iPhone 16 Pro Max, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 16 Pro Max, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 16 Pro Max",
     "Single",
@@ -146954,7 +146887,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro Max, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16 Pro Max, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 16 Pro Max, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 16 Pro Max, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 16 Pro Max",
     "2-Pack",
@@ -146977,7 +146910,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro Max, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16 Pro Max, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 16 Pro Max, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 16 Pro Max, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 16 Pro Max",
     "3-Pack",
@@ -147000,7 +146933,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro Max, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16 Pro Max, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 16 Pro Max, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 16 Pro Max, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 16 Pro Max",
     "5-Pack",
@@ -147045,7 +146978,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16e, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16e, single.",
-  "description": "Premium full-cover screen protector for iPhone 16e, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 16e, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 16e",
     "Single",
@@ -147068,7 +147001,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16e, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16e, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 16e, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 16e, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 16e",
     "2-Pack",
@@ -147091,7 +147024,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16e, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16e, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 16e, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 16e, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 16e",
     "3-Pack",
@@ -147114,7 +147047,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16e, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16e, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 16e, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 16e, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 16e",
     "5-Pack",
@@ -147159,7 +147092,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17, single.",
-  "description": "Premium full-cover screen protector for iPhone 17, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 17, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 17",
     "Single",
@@ -147182,7 +147115,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 17, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 17, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 17",
     "2-Pack",
@@ -147205,7 +147138,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 17, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 17, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 17",
     "3-Pack",
@@ -147228,7 +147161,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 17, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 17, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 17",
     "5-Pack",
@@ -147273,7 +147206,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Air, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17 Air, single.",
-  "description": "Premium full-cover screen protector for iPhone 17 Air, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 17 Air, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 17 Air",
     "Single",
@@ -147296,7 +147229,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Air, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17 Air, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 17 Air, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 17 Air, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 17 Air",
     "2-Pack",
@@ -147319,7 +147252,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Air, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17 Air, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 17 Air, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 17 Air, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 17 Air",
     "3-Pack",
@@ -147342,7 +147275,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Air, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17 Air, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 17 Air, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 17 Air, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 17 Air",
     "5-Pack",
@@ -147387,7 +147320,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17 Pro, single.",
-  "description": "Premium full-cover screen protector for iPhone 17 Pro, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 17 Pro, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 17 Pro",
     "Single",
@@ -147410,7 +147343,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17 Pro, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 17 Pro, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 17 Pro, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 17 Pro",
     "2-Pack",
@@ -147433,7 +147366,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17 Pro, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 17 Pro, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 17 Pro, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 17 Pro",
     "3-Pack",
@@ -147456,7 +147389,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17 Pro, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 17 Pro, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 17 Pro, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 17 Pro",
     "5-Pack",
@@ -147501,7 +147434,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro Max, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17 Pro Max, single.",
-  "description": "Premium full-cover screen protector for iPhone 17 Pro Max, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 17 Pro Max, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 17 Pro Max",
     "Single",
@@ -147524,7 +147457,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro Max, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17 Pro Max, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 17 Pro Max, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 17 Pro Max, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 17 Pro Max",
     "2-Pack",
@@ -147547,7 +147480,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro Max, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17 Pro Max, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 17 Pro Max, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 17 Pro Max, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 17 Pro Max",
     "3-Pack",
@@ -147570,7 +147503,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro Max, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17 Pro Max, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 17 Pro Max, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 17 Pro Max, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 17 Pro Max",
     "5-Pack",
@@ -147615,7 +147548,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17e, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17e, single.",
-  "description": "Premium full-cover screen protector for iPhone 17e, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 17e, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 17e",
     "Single",
@@ -147638,7 +147571,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17e, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17e, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 17e, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 17e, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 17e",
     "2-Pack",
@@ -147661,7 +147594,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17e, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17e, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 17e, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 17e, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 17e",
     "3-Pack",
@@ -147684,7 +147617,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17e, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17e, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 17e, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 17e, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 17e",
     "5-Pack",
@@ -147729,7 +147662,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 18 Pro, single.",
-  "description": "Premium full-cover screen protector for iPhone 18 Pro, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 18 Pro, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 18 Pro",
     "Single",
@@ -147752,7 +147685,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 18 Pro, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 18 Pro, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 18 Pro, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 18 Pro",
     "2-Pack",
@@ -147775,7 +147708,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 18 Pro, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 18 Pro, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 18 Pro, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 18 Pro",
     "3-Pack",
@@ -147798,7 +147731,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 18 Pro, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 18 Pro, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 18 Pro, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 18 Pro",
     "5-Pack",
@@ -147843,7 +147776,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro Max, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 18 Pro Max, single.",
-  "description": "Premium full-cover screen protector for iPhone 18 Pro Max, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 18 Pro Max, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 18 Pro Max",
     "Single",
@@ -147866,7 +147799,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro Max, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 18 Pro Max, 2-pack.",
-  "description": "Premium full-cover screen protector for iPhone 18 Pro Max, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 18 Pro Max, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 18 Pro Max",
     "2-Pack",
@@ -147889,7 +147822,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro Max, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 18 Pro Max, 3-pack.",
-  "description": "Premium full-cover screen protector for iPhone 18 Pro Max, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 18 Pro Max, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 18 Pro Max",
     "3-Pack",
@@ -147912,7 +147845,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro Max, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 18 Pro Max, 5-pack.",
-  "description": "Premium full-cover screen protector for iPhone 18 Pro Max, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 18 Pro Max, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 18 Pro Max",
     "5-Pack",
@@ -147957,7 +147890,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S20, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S20, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S20, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S20",
     "Single",
@@ -147980,7 +147913,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S20, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S20, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S20, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S20",
     "2-Pack",
@@ -148003,7 +147936,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S20, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S20, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S20, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S20",
     "3-Pack",
@@ -148026,7 +147959,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S20, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S20, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S20, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S20",
     "5-Pack",
@@ -148071,7 +148004,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Plus, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S20 Plus, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S20 Plus, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S20 Plus, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S20 Plus",
     "Single",
@@ -148094,7 +148027,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Plus, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S20 Plus, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S20 Plus, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S20 Plus, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S20 Plus",
     "2-Pack",
@@ -148117,7 +148050,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Plus, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S20 Plus, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S20 Plus, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S20 Plus, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S20 Plus",
     "3-Pack",
@@ -148140,7 +148073,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Plus, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S20 Plus, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S20 Plus, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S20 Plus, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S20 Plus",
     "5-Pack",
@@ -148185,7 +148118,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Ultra, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S20 Ultra, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S20 Ultra, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S20 Ultra, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S20 Ultra",
     "Single",
@@ -148208,7 +148141,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Ultra, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S20 Ultra, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S20 Ultra, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S20 Ultra, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S20 Ultra",
     "2-Pack",
@@ -148231,7 +148164,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Ultra, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S20 Ultra, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S20 Ultra, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S20 Ultra, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S20 Ultra",
     "3-Pack",
@@ -148254,7 +148187,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Ultra, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S20 Ultra, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S20 Ultra, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S20 Ultra, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S20 Ultra",
     "5-Pack",
@@ -148299,7 +148232,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S21, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S21, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S21, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S21",
     "Single",
@@ -148322,7 +148255,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S21, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S21, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S21, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S21",
     "2-Pack",
@@ -148345,7 +148278,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S21, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S21, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S21, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S21",
     "3-Pack",
@@ -148368,7 +148301,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S21, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S21, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S21, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S21",
     "5-Pack",
@@ -148413,7 +148346,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Plus, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S21 Plus, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S21 Plus, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S21 Plus, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S21 Plus",
     "Single",
@@ -148436,7 +148369,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Plus, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S21 Plus, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S21 Plus, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S21 Plus, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S21 Plus",
     "2-Pack",
@@ -148459,7 +148392,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Plus, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S21 Plus, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S21 Plus, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S21 Plus, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S21 Plus",
     "3-Pack",
@@ -148482,7 +148415,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Plus, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S21 Plus, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S21 Plus, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S21 Plus, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S21 Plus",
     "5-Pack",
@@ -148527,7 +148460,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Ultra, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S21 Ultra, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S21 Ultra, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S21 Ultra, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S21 Ultra",
     "Single",
@@ -148550,7 +148483,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Ultra, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S21 Ultra, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S21 Ultra, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S21 Ultra, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S21 Ultra",
     "2-Pack",
@@ -148573,7 +148506,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Ultra, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S21 Ultra, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S21 Ultra, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S21 Ultra, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S21 Ultra",
     "3-Pack",
@@ -148596,7 +148529,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Ultra, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S21 Ultra, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S21 Ultra, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S21 Ultra, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S21 Ultra",
     "5-Pack",
@@ -148641,7 +148574,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S22, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S22, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S22, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S22",
     "Single",
@@ -148664,7 +148597,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S22, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S22, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S22, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S22",
     "2-Pack",
@@ -148687,7 +148620,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S22, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S22, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S22, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S22",
     "3-Pack",
@@ -148710,7 +148643,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S22, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S22, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S22, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S22",
     "5-Pack",
@@ -148755,7 +148688,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Plus, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S22 Plus, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S22 Plus, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S22 Plus, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S22 Plus",
     "Single",
@@ -148778,7 +148711,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Plus, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S22 Plus, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S22 Plus, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S22 Plus, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S22 Plus",
     "2-Pack",
@@ -148801,7 +148734,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Plus, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S22 Plus, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S22 Plus, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S22 Plus, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S22 Plus",
     "3-Pack",
@@ -148824,7 +148757,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Plus, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S22 Plus, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S22 Plus, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S22 Plus, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S22 Plus",
     "5-Pack",
@@ -148869,7 +148802,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Ultra, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S22 Ultra, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S22 Ultra, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S22 Ultra, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S22 Ultra",
     "Single",
@@ -148892,7 +148825,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Ultra, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S22 Ultra, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S22 Ultra, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S22 Ultra, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S22 Ultra",
     "2-Pack",
@@ -148915,7 +148848,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Ultra, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S22 Ultra, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S22 Ultra, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S22 Ultra, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S22 Ultra",
     "3-Pack",
@@ -148938,7 +148871,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Ultra, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S22 Ultra, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S22 Ultra, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S22 Ultra, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S22 Ultra",
     "5-Pack",
@@ -148983,7 +148916,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S23, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S23, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S23, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S23",
     "Single",
@@ -149006,7 +148939,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S23, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S23, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S23, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S23",
     "2-Pack",
@@ -149029,7 +148962,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S23, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S23, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S23, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S23",
     "3-Pack",
@@ -149052,7 +148985,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S23, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S23, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S23, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S23",
     "5-Pack",
@@ -149097,7 +149030,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Plus, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S23 Plus, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S23 Plus, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S23 Plus, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S23 Plus",
     "Single",
@@ -149120,7 +149053,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Plus, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S23 Plus, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S23 Plus, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S23 Plus, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S23 Plus",
     "2-Pack",
@@ -149143,7 +149076,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Plus, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S23 Plus, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S23 Plus, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S23 Plus, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S23 Plus",
     "3-Pack",
@@ -149166,7 +149099,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Plus, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S23 Plus, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S23 Plus, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S23 Plus, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S23 Plus",
     "5-Pack",
@@ -149211,7 +149144,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Ultra, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S23 Ultra, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S23 Ultra, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S23 Ultra, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S23 Ultra",
     "Single",
@@ -149234,7 +149167,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Ultra, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S23 Ultra, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S23 Ultra, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S23 Ultra, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S23 Ultra",
     "2-Pack",
@@ -149257,7 +149190,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Ultra, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S23 Ultra, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S23 Ultra, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S23 Ultra, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S23 Ultra",
     "3-Pack",
@@ -149280,7 +149213,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Ultra, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S23 Ultra, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S23 Ultra, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S23 Ultra, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S23 Ultra",
     "5-Pack",
@@ -149325,7 +149258,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S24, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S24, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S24, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S24",
     "Single",
@@ -149348,7 +149281,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S24, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S24, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S24, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S24",
     "2-Pack",
@@ -149371,7 +149304,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S24, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S24, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S24, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S24",
     "3-Pack",
@@ -149394,7 +149327,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S24, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S24, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S24, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S24",
     "5-Pack",
@@ -149439,7 +149372,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Plus, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S24 Plus, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S24 Plus, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S24 Plus, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S24 Plus",
     "Single",
@@ -149462,7 +149395,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Plus, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S24 Plus, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S24 Plus, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S24 Plus, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S24 Plus",
     "2-Pack",
@@ -149485,7 +149418,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Plus, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S24 Plus, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S24 Plus, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S24 Plus, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S24 Plus",
     "3-Pack",
@@ -149508,7 +149441,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Plus, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S24 Plus, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S24 Plus, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S24 Plus, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S24 Plus",
     "5-Pack",
@@ -149553,7 +149486,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Ultra, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S24 Ultra, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S24 Ultra, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S24 Ultra, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S24 Ultra",
     "Single",
@@ -149576,7 +149509,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Ultra, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S24 Ultra, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S24 Ultra, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S24 Ultra, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S24 Ultra",
     "2-Pack",
@@ -149599,7 +149532,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Ultra, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S24 Ultra, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S24 Ultra, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S24 Ultra, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S24 Ultra",
     "3-Pack",
@@ -149622,7 +149555,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Ultra, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S24 Ultra, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S24 Ultra, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S24 Ultra, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S24 Ultra",
     "5-Pack",
@@ -149667,7 +149600,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S25, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S25",
     "Single",
@@ -149690,7 +149623,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S25, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S25",
     "2-Pack",
@@ -149713,7 +149646,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S25, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S25",
     "3-Pack",
@@ -149736,7 +149669,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S25, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S25",
     "5-Pack",
@@ -149781,7 +149714,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Plus, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25 Plus, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Plus, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Plus, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S25 Plus",
     "Single",
@@ -149804,7 +149737,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Plus, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25 Plus, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Plus, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Plus, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S25 Plus",
     "2-Pack",
@@ -149827,7 +149760,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Plus, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25 Plus, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Plus, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Plus, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S25 Plus",
     "3-Pack",
@@ -149850,7 +149783,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Plus, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25 Plus, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Plus, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Plus, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S25 Plus",
     "5-Pack",
@@ -149895,7 +149828,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Ultra, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25 Ultra, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Ultra, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Ultra, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S25 Ultra",
     "Single",
@@ -149918,7 +149851,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Ultra, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25 Ultra, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Ultra, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Ultra, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S25 Ultra",
     "2-Pack",
@@ -149941,7 +149874,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Ultra, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25 Ultra, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Ultra, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Ultra, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S25 Ultra",
     "3-Pack",
@@ -149964,7 +149897,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Ultra, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25 Ultra, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Ultra, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Ultra, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S25 Ultra",
     "5-Pack",
@@ -150009,7 +149942,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Edge, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25 Edge, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Edge, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Edge, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S25 Edge",
     "Single",
@@ -150032,7 +149965,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Edge, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25 Edge, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Edge, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Edge, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S25 Edge",
     "2-Pack",
@@ -150055,7 +149988,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Edge, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25 Edge, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Edge, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Edge, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S25 Edge",
     "3-Pack",
@@ -150078,7 +150011,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Edge, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25 Edge, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Edge, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Edge, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S25 Edge",
     "5-Pack",
@@ -150123,7 +150056,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S26, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S26",
     "Single",
@@ -150146,7 +150079,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S26, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S26",
     "2-Pack",
@@ -150169,7 +150102,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S26, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S26",
     "3-Pack",
@@ -150192,7 +150125,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S26, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S26",
     "5-Pack",
@@ -150237,7 +150170,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Plus, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26 Plus, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S26 Plus, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26 Plus, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S26 Plus",
     "Single",
@@ -150260,7 +150193,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Plus, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26 Plus, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S26 Plus, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26 Plus, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S26 Plus",
     "2-Pack",
@@ -150283,7 +150216,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Plus, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26 Plus, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S26 Plus, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26 Plus, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S26 Plus",
     "3-Pack",
@@ -150306,7 +150239,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Plus, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26 Plus, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S26 Plus, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26 Plus, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S26 Plus",
     "5-Pack",
@@ -150351,7 +150284,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Ultra, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26 Ultra, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S26 Ultra, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26 Ultra, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S26 Ultra",
     "Single",
@@ -150374,7 +150307,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Ultra, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26 Ultra, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S26 Ultra, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26 Ultra, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S26 Ultra",
     "2-Pack",
@@ -150397,7 +150330,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Ultra, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26 Ultra, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S26 Ultra, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26 Ultra, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S26 Ultra",
     "3-Pack",
@@ -150420,7 +150353,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Ultra, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26 Ultra, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S26 Ultra, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26 Ultra, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S26 Ultra",
     "5-Pack",
@@ -150465,7 +150398,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 FE, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26 FE, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S26 FE, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26 FE, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S26 FE",
     "Single",
@@ -150488,7 +150421,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 FE, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26 FE, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S26 FE, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26 FE, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S26 FE",
     "2-Pack",
@@ -150511,7 +150444,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 FE, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26 FE, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S26 FE, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26 FE, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S26 FE",
     "3-Pack",
@@ -150534,7 +150467,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 FE, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26 FE, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S26 FE, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26 FE, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S26 FE",
     "5-Pack",
@@ -150579,7 +150512,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A15, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A15, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy A15, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A15, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy A15",
     "Single",
@@ -150602,7 +150535,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A15, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A15, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy A15, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A15, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy A15",
     "2-Pack",
@@ -150625,7 +150558,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A15, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A15, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy A15, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A15, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy A15",
     "3-Pack",
@@ -150648,7 +150581,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A15, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A15, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy A15, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A15, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy A15",
     "5-Pack",
@@ -150693,7 +150626,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A17, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A17, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy A17, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A17, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy A17",
     "Single",
@@ -150716,7 +150649,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A17, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A17, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy A17, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A17, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy A17",
     "2-Pack",
@@ -150739,7 +150672,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A17, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A17, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy A17, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A17, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy A17",
     "3-Pack",
@@ -150762,7 +150695,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A17, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A17, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy A17, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A17, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy A17",
     "5-Pack",
@@ -150807,7 +150740,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A25, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A25, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy A25, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A25, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy A25",
     "Single",
@@ -150830,7 +150763,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A25, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A25, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy A25, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A25, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy A25",
     "2-Pack",
@@ -150853,7 +150786,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A25, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A25, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy A25, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A25, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy A25",
     "3-Pack",
@@ -150876,7 +150809,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A25, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A25, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy A25, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A25, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy A25",
     "5-Pack",
@@ -150921,7 +150854,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A26, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A26, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy A26, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A26, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy A26",
     "Single",
@@ -150944,7 +150877,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A26, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A26, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy A26, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A26, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy A26",
     "2-Pack",
@@ -150967,7 +150900,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A26, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A26, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy A26, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A26, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy A26",
     "3-Pack",
@@ -150990,7 +150923,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A26, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A26, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy A26, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A26, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy A26",
     "5-Pack",
@@ -151035,7 +150968,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A35, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A35, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy A35, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A35, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy A35",
     "Single",
@@ -151058,7 +150991,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A35, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A35, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy A35, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A35, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy A35",
     "2-Pack",
@@ -151081,7 +151014,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A35, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A35, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy A35, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A35, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy A35",
     "3-Pack",
@@ -151104,7 +151037,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A35, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A35, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy A35, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A35, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy A35",
     "5-Pack",
@@ -151149,7 +151082,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A56, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A56, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy A56, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A56, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy A56",
     "Single",
@@ -151172,7 +151105,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A56, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A56, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy A56, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A56, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy A56",
     "2-Pack",
@@ -151195,7 +151128,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A56, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A56, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy A56, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A56, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy A56",
     "3-Pack",
@@ -151218,7 +151151,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A56, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A56, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy A56, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A56, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy A56",
     "5-Pack",
@@ -151263,7 +151196,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 5, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 5, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 5, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 5, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Flip 5",
     "Single",
@@ -151286,7 +151219,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 5, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 5, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 5, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 5, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Flip 5",
     "2-Pack",
@@ -151309,7 +151242,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 5, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 5, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 5, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 5, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Flip 5",
     "3-Pack",
@@ -151332,7 +151265,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 5, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 5, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 5, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 5, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Flip 5",
     "5-Pack",
@@ -151377,7 +151310,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 6, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 6, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 6, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 6, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Flip 6",
     "Single",
@@ -151400,7 +151333,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 6, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 6, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 6, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 6, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Flip 6",
     "2-Pack",
@@ -151423,7 +151356,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 6, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 6, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 6, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 6, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Flip 6",
     "3-Pack",
@@ -151446,7 +151379,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 6, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 6, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 6, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 6, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Flip 6",
     "5-Pack",
@@ -151491,7 +151424,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 7, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 7, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 7, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 7, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Flip 7",
     "Single",
@@ -151514,7 +151447,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 7, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 7, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 7, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 7, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Flip 7",
     "2-Pack",
@@ -151537,7 +151470,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 7, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 7, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 7, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 7, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Flip 7",
     "3-Pack",
@@ -151560,7 +151493,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 7, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 7, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 7, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 7, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Flip 7",
     "5-Pack",
@@ -151605,7 +151538,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 8, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 8, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 8, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 8, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Flip 8",
     "Single",
@@ -151628,7 +151561,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 8, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 8, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 8, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 8, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Flip 8",
     "2-Pack",
@@ -151651,7 +151584,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 8, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 8, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 8, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 8, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Flip 8",
     "3-Pack",
@@ -151674,7 +151607,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 8, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 8, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 8, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 8, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Flip 8",
     "5-Pack",
@@ -151719,7 +151652,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 5, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 5, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 5, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 5, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Fold 5",
     "Single",
@@ -151742,7 +151675,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 5, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 5, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 5, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 5, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Fold 5",
     "2-Pack",
@@ -151765,7 +151698,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 5, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 5, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 5, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 5, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Fold 5",
     "3-Pack",
@@ -151788,7 +151721,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 5, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 5, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 5, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 5, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Fold 5",
     "5-Pack",
@@ -151833,7 +151766,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 6, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 6, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 6, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 6, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Fold 6",
     "Single",
@@ -151856,7 +151789,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 6, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 6, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 6, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 6, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Fold 6",
     "2-Pack",
@@ -151879,7 +151812,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 6, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 6, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 6, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 6, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Fold 6",
     "3-Pack",
@@ -151902,7 +151835,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 6, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 6, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 6, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 6, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Fold 6",
     "5-Pack",
@@ -151947,7 +151880,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 7, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 7, single.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 7, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 7, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Fold 7",
     "Single",
@@ -151970,7 +151903,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 7, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 7, 2-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 7, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 7, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Fold 7",
     "2-Pack",
@@ -151993,7 +151926,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 7, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 7, 3-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 7, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 7, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Fold 7",
     "3-Pack",
@@ -152016,7 +151949,7 @@ const BUNDLES = [
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 7, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 7, 5-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 7, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 7, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Fold 7",
     "5-Pack",
@@ -152051,6 +151984,92 @@ const BUNDLES = [
     "classic-phone-strap-crossbody"
   ]
 }
+];
+
+const BUNDLES = [
+  {
+    id: "custom-duo",
+    name: "Custom Photo Duo",
+    img: "images/printify/mockups/bundle-custom-duo.jpg",
+    alt: "Custom photo duo sample: a glossy phone case and a round pet tag, both with sample photos printed on them.",
+    price: 33.74, regular: 44.98,
+    items: ["custom-photo-case", "custom-pet-tag"],
+    blurb: "Your photos on both: a glossy phone case and a glossy pet tag — the custom set, one bundle price.",
+  },
+  {
+    id: "creator-bundle",
+    name: "Creator's Starter Bundle",
+    price: 76.49, regular: 101.99,
+    items: ["puluz-lav-mic", "mic-boom-arm", "puluz-ring-light"],
+    blurb: "Mic, arm, and light — everything a new creator needs to look and sound great.",
+  },
+  {
+    id: "sparkle-bundle",
+    name: "Sparkle Phone Bundle",
+    price: 30.74, regular: 40.99,
+    items: ["rhinestone-iphone-case", "metal-phone-chain", "phone-chain-charms"],
+    blurb: "Case, chain, and charms — the full bedazzled phone look in one bundle.",
+  },
+  {
+    id: "bag-bundle",
+    name: "Bag Lover's Bundle",
+    price: 59.99, regular: 79.99,
+    items: ["wristlet", "puffy-handbag", "trunk-purse"],
+    blurb: "Three bags for every mood: wristlet, puffy slouch, and trunk crossbody.",
+  },
+
+  // ---------- OCT 2026 OVERNIGHT — keyboards, flip phones, MagSafe bank (coming soon) ----------
+  {
+    id: "bluetooth-keyboards",
+    name: "Bluetooth Keyboards – Wireless",
+    category: "home",
+    status: "coming-soon",
+    alt: "Placeholder image: a slim wireless Bluetooth keyboard on a periwinkle gradient background.",
+    blurb: "Bluetooth keyboards for work and play.",
+    description: "Bluetooth keyboards for the shop, priced a little less than retail. Models, sizes, and exact specs are confirmed at sourcing — nothing lists until its details are verified.",
+    specs: ["Bluetooth connection", "Priced a little less than retail", "Exact specs confirmed at sourcing"],
+  },
+  {
+    id: "ipad-keyboard-cases",
+    name: "iPad Keyboard Cases – Auto-Connect",
+    category: "home",
+    status: "coming-soon",
+    alt: "Placeholder image: an iPad in a keyboard case on a periwinkle gradient background.",
+    blurb: "Keyboard cases that connect your iPad automatically.",
+    description: "Keyboard cases for iPad that auto-connect to the iPad when it is in the case. Fit by iPad model and size, and the auto-connect mechanism (smart connector or auto-reconnect Bluetooth) is verified for each unit before listing.",
+    specs: ["Auto-connects to the iPad when it is in the case", "Fit by iPad model and size", "Auto-connect mechanism verified per unit"],
+  },
+  {
+    id: "heart-flip-phones",
+    name: "Heart-Shaped Flip Phones – Cute, 4G LTE",
+    category: "phones",
+    status: "coming-soon",
+    alt: "Placeholder image: a small cute heart-shaped flip phone on a periwinkle gradient background.",
+    blurb: "Little cute heart-shaped flip phones.",
+    description: "Little cute heart-shaped flip phones. Only modern US connectivity counts: 4G LTE and VoLTE on US carrier bands. 2G/3G-only units are excluded, and bands, carrier compatibility, unlocked status, and warranty are verified for each unit before listing.",
+    specs: ["Heart-shaped flip phone", "4G LTE and VoLTE on US carrier bands only", "2G/3G-only units excluded", "Bands, carrier compatibility, and warranty verified per unit"],
+  },
+  {
+    id: "connective-snap-phones",
+    name: "Connective Snap Flip Phones – Number Pad + Full Keyboard",
+    category: "phones",
+    status: "coming-soon",
+    alt: "Placeholder image: a flip phone that snaps shut, with a number pad and a full keyboard, on a periwinkle gradient background.",
+    blurb: "A flip phone that snaps shut, with a number pad and a full keyboard.",
+    description: "A connected flip phone that snaps shut, with both a number pad and a full keyboard in one phone. Unlocked and carrier-locked versions, in every color. 4G LTE and VoLTE on US carrier bands only; bands, carrier compatibility, and warranty verified per unit before listing.",
+    specs: ["Snaps shut", "Number pad plus full keyboard in one phone", "Unlocked and carrier-locked versions", "Every color", "4G LTE and VoLTE on US carrier bands only"],
+  },
+  {
+    id: "magsafe-power-banks",
+    name: "MagSafe Power Banks – Magnetic, iPhone",
+    category: "home",
+    status: "coming-soon",
+    alt: "Placeholder image: a slim magnetic MagSafe power bank on a periwinkle gradient background.",
+    blurb: "Magnetic power banks that snap onto iPhone.",
+    description: "MagSafe magnetic power banks for iPhone. Capacity and wattage are confirmed at sourcing — no capacity is assumed. Android compatibility via a magnetic ring is confirmed at sourcing, and safety certificates are verified before listing.",
+    specs: ["MagSafe magnetic charging for iPhone", "Capacity and wattage confirmed at sourcing", "Android compatibility via magnetic ring to confirm", "Safety certificates verified before listing"],
+  },
+
 ];
 
 function getProduct(id) { return PRODUCTS.find(p => p.id === id); }
