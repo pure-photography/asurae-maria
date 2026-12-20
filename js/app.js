@@ -165,13 +165,13 @@ function clearCart() { saveCart([]); updateCartBadge(); renderCart(); }
 /* ---------- listing visibility (Mary, Nov 14 2026) ----------
  * Coming-soon listings with NO verified supplier are hidden from the shop
  * until a supplier is found. A listing counts as supplier-verified when it
- * carries the Printify flag (printify: true). Available listings, and
+ * carries printify: true or supplierVerified: true. Available listings, and
  * coming-soon listings WITH a supplier, stay visible.
  * REVERSIBLE: delete isVisibleProduct / isVisibleBundle and their uses to
  * un-hide. Nothing is deleted from products.js — every listing's data
  * stays intact, so un-hiding is a one-line revert. */
 function isVisibleProduct(p) {
-  return !(p.status === "coming-soon" && !p.printify);
+  return !(p.status === "coming-soon" && !p.printify && !p.supplierVerified);
 }
 function isVisibleBundle(b) {
   if (!b.items) return false; // line entries stored in BUNDLES are not bundles

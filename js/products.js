@@ -135036,7 +135036,498 @@ const PRODUCTS = [
     description: "Any 20 Apple Watch bands you pick — mix and match designs, sizes, and finishes within your pack. Faux-leather bands printed all over with Mary's patterns. Stainless steel buckle in a Black, Silver, Gold, or Rose Gold matte finish. Fits Apple Watch 38 to 41mm and 42 to 45mm. Made to order, one at a time — no stock, no minimum. Write your 20 picks in the payment note at checkout, with your order number.",
     specs: ["20 Apple Watch bands — mix and match designs, sizes, and finishes", "Faux leather strap with all-over print", "Stainless steel buckle — Black, Silver, Gold, or Rose Gold matte finish", "Fits Apple Watch 38\u201341mm and 42\u201345mm", "Made to order — no stock, no minimum", "Price: $600 ($30 a band)", "Write your 20 picks in the payment note at checkout, with your order number."],
     pairs: ["apple-watch-band-5-pack", "apple-watch-band-7-pack"]
+  },
+  // ---------- PHONE RANGE — new supplier-verified listings (Dec 20, 2026) ----------
+  {
+    "id": "snap-phone-case-daffodil-field",
+    "name": "ASURAE Maria Snap Phone Case – Daffodil Field",
+    "category": "phone",
+    "line": "ASURAE Maria",
+    "status": "coming-soon",
+    "supplierVerified": true,
+    "img": "images/cases/daffodil-field-case.png",
+    "alt": "Design preview: Daffodil Field artwork for this slim snap phone case. Final product photo coming soon.",
+    "blurb": "A slim, lightweight case in Mary's design.",
+    "description": "A slim snap-on phone case printed with Mary's Daffodil Field design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Exact phone models are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "specs": [
+      "Slim single-piece snap-on shell",
+      "Raised bezel screen protection",
+      "Responsive button coverage and open ports",
+      "Supports wireless charging on phones that offer it",
+      "Made to order — no stock held",
+      "Exact phone models confirmed before launch"
+    ],
+    "pairs": [
+      "premium-screen-protector-full-cover",
+      "classic-phone-strap-crossbody",
+      "magnetic-wallet-magsafe"
+    ]
+  },
+  {
+    "id": "snap-phone-case-rose-garden",
+    "name": "ASURAE Maria Snap Phone Case – Rose Garden",
+    "category": "phone",
+    "line": "ASURAE Maria",
+    "status": "coming-soon",
+    "supplierVerified": true,
+    "img": "images/cases/rose-garden-case.png",
+    "alt": "Design preview: Rose Garden artwork for this slim snap phone case. Final product photo coming soon.",
+    "blurb": "A slim, lightweight case in Mary's design.",
+    "description": "A slim snap-on phone case printed with Mary's Rose Garden design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Exact phone models are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "specs": [
+      "Slim single-piece snap-on shell",
+      "Raised bezel screen protection",
+      "Responsive button coverage and open ports",
+      "Supports wireless charging on phones that offer it",
+      "Made to order — no stock held",
+      "Exact phone models confirmed before launch"
+    ],
+    "pairs": [
+      "premium-screen-protector-full-cover",
+      "classic-phone-strap-crossbody",
+      "magnetic-wallet-magsafe"
+    ]
+  },
+  {
+    "id": "snap-phone-case-sunflower-garden",
+    "name": "ASURAE Maria Snap Phone Case – Sunflower Garden",
+    "category": "phone",
+    "line": "ASURAE Maria",
+    "status": "coming-soon",
+    "supplierVerified": true,
+    "img": "images/cases/sunflower-garden-case.png",
+    "alt": "Design preview: Sunflower Garden artwork for this slim snap phone case. Final product photo coming soon.",
+    "blurb": "A slim, lightweight case in Mary's design.",
+    "description": "A slim snap-on phone case printed with Mary's Sunflower Garden design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Exact phone models are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "specs": [
+      "Slim single-piece snap-on shell",
+      "Raised bezel screen protection",
+      "Responsive button coverage and open ports",
+      "Supports wireless charging on phones that offer it",
+      "Made to order — no stock held",
+      "Exact phone models confirmed before launch"
+    ],
+    "pairs": [
+      "premium-screen-protector-full-cover",
+      "classic-phone-strap-crossbody",
+      "magnetic-wallet-magsafe"
+    ]
+  },
+  {
+    "id": "snap-phone-case-tulip-field",
+    "name": "ASURAE Maria Snap Phone Case – Tulip Field",
+    "category": "phone",
+    "line": "ASURAE Maria",
+    "status": "coming-soon",
+    "supplierVerified": true,
+    "img": "images/cases/tulip-field-case.png",
+    "alt": "Design preview: Tulip Field artwork for this slim snap phone case. Final product photo coming soon.",
+    "blurb": "A slim, lightweight case in Mary's design.",
+    "description": "A slim snap-on phone case printed with Mary's Tulip Field design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Exact phone models are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "specs": [
+      "Slim single-piece snap-on shell",
+      "Raised bezel screen protection",
+      "Responsive button coverage and open ports",
+      "Supports wireless charging on phones that offer it",
+      "Made to order — no stock held",
+      "Exact phone models confirmed before launch"
+    ],
+    "pairs": [
+      "premium-screen-protector-full-cover",
+      "classic-phone-strap-crossbody",
+      "magnetic-wallet-magsafe"
+    ]
+  },
+  {
+    "id": "snap-phone-case-lavender-field",
+    "name": "ASURAE Maria Snap Phone Case – Lavender Field",
+    "category": "phone",
+    "line": "ASURAE Maria",
+    "status": "coming-soon",
+    "supplierVerified": true,
+    "img": "images/cases/lavender-field-case.png",
+    "alt": "Design preview: Lavender Field artwork for this slim snap phone case. Final product photo coming soon.",
+    "blurb": "A slim, lightweight case in Mary's design.",
+    "description": "A slim snap-on phone case printed with Mary's Lavender Field design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Exact phone models are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "specs": [
+      "Slim single-piece snap-on shell",
+      "Raised bezel screen protection",
+      "Responsive button coverage and open ports",
+      "Supports wireless charging on phones that offer it",
+      "Made to order — no stock held",
+      "Exact phone models confirmed before launch"
+    ],
+    "pairs": [
+      "premium-screen-protector-full-cover",
+      "classic-phone-strap-crossbody",
+      "magnetic-wallet-magsafe"
+    ]
+  },
+  {
+    "id": "snap-phone-case-appaloosa-meadow-golden-hour",
+    "name": "ASURAE Maria Snap Phone Case – Appaloosa Meadow Golden Hour",
+    "category": "phone",
+    "line": "ASURAE Maria",
+    "status": "coming-soon",
+    "supplierVerified": true,
+    "img": "images/cases/appaloosa-meadow-golden-hour-case.png",
+    "alt": "Design preview: Appaloosa Meadow Golden Hour artwork for this slim snap phone case. Final product photo coming soon.",
+    "blurb": "A slim, lightweight case in Mary's design.",
+    "description": "A slim snap-on phone case printed with Mary's Appaloosa Meadow Golden Hour design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Exact phone models are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "specs": [
+      "Slim single-piece snap-on shell",
+      "Raised bezel screen protection",
+      "Responsive button coverage and open ports",
+      "Supports wireless charging on phones that offer it",
+      "Made to order — no stock held",
+      "Exact phone models confirmed before launch"
+    ],
+    "pairs": [
+      "premium-screen-protector-full-cover",
+      "classic-phone-strap-crossbody",
+      "magnetic-wallet-magsafe"
+    ]
+  },
+  {
+    "id": "snap-phone-case-appaloosa-field-blue-sky",
+    "name": "ASURAE Maria Snap Phone Case – Appaloosa Field Blue Sky",
+    "category": "phone",
+    "line": "ASURAE Maria",
+    "status": "coming-soon",
+    "supplierVerified": true,
+    "img": "images/cases/appaloosa-field-blue-sky-case.png",
+    "alt": "Design preview: Appaloosa Field Blue Sky artwork for this slim snap phone case. Final product photo coming soon.",
+    "blurb": "A slim, lightweight case in Mary's design.",
+    "description": "A slim snap-on phone case printed with Mary's Appaloosa Field Blue Sky design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Exact phone models are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "specs": [
+      "Slim single-piece snap-on shell",
+      "Raised bezel screen protection",
+      "Responsive button coverage and open ports",
+      "Supports wireless charging on phones that offer it",
+      "Made to order — no stock held",
+      "Exact phone models confirmed before launch"
+    ],
+    "pairs": [
+      "premium-screen-protector-full-cover",
+      "classic-phone-strap-crossbody",
+      "magnetic-wallet-magsafe"
+    ]
+  },
+  {
+    "id": "snap-phone-case-appaloosa-field-sunset",
+    "name": "ASURAE Maria Snap Phone Case – Appaloosa Field Sunset",
+    "category": "phone",
+    "line": "ASURAE Maria",
+    "status": "coming-soon",
+    "supplierVerified": true,
+    "img": "images/cases/appaloosa-field-sunset-case.png",
+    "alt": "Design preview: Appaloosa Field Sunset artwork for this slim snap phone case. Final product photo coming soon.",
+    "blurb": "A slim, lightweight case in Mary's design.",
+    "description": "A slim snap-on phone case printed with Mary's Appaloosa Field Sunset design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Exact phone models are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "specs": [
+      "Slim single-piece snap-on shell",
+      "Raised bezel screen protection",
+      "Responsive button coverage and open ports",
+      "Supports wireless charging on phones that offer it",
+      "Made to order — no stock held",
+      "Exact phone models confirmed before launch"
+    ],
+    "pairs": [
+      "premium-screen-protector-full-cover",
+      "classic-phone-strap-crossbody",
+      "magnetic-wallet-magsafe"
+    ]
+  },
+  {
+    "id": "snap-phone-case-kittens",
+    "name": "ASURAE Maria Snap Phone Case – Kittens",
+    "category": "phone",
+    "line": "ASURAE Maria",
+    "status": "coming-soon",
+    "supplierVerified": true,
+    "img": "images/cases/kittens-case.png",
+    "alt": "Design preview: Kittens artwork for this slim snap phone case. Final product photo coming soon.",
+    "blurb": "A slim, lightweight case in Mary's design.",
+    "description": "A slim snap-on phone case printed with Mary's Kittens design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Exact phone models are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "specs": [
+      "Slim single-piece snap-on shell",
+      "Raised bezel screen protection",
+      "Responsive button coverage and open ports",
+      "Supports wireless charging on phones that offer it",
+      "Made to order — no stock held",
+      "Exact phone models confirmed before launch"
+    ],
+    "pairs": [
+      "premium-screen-protector-full-cover",
+      "classic-phone-strap-crossbody",
+      "magnetic-wallet-magsafe"
+    ]
+  },
+  {
+    "id": "snap-phone-case-princess",
+    "name": "ASURAE Maria Snap Phone Case – Princess",
+    "category": "phone",
+    "line": "ASURAE Maria",
+    "status": "coming-soon",
+    "supplierVerified": true,
+    "img": "images/cases/princess-case.png",
+    "alt": "Design preview: Princess artwork for this slim snap phone case. Final product photo coming soon.",
+    "blurb": "A slim, lightweight case in Mary's design.",
+    "description": "A slim snap-on phone case printed with Mary's Princess design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Exact phone models are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "specs": [
+      "Slim single-piece snap-on shell",
+      "Raised bezel screen protection",
+      "Responsive button coverage and open ports",
+      "Supports wireless charging on phones that offer it",
+      "Made to order — no stock held",
+      "Exact phone models confirmed before launch"
+    ],
+    "pairs": [
+      "premium-screen-protector-full-cover",
+      "classic-phone-strap-crossbody",
+      "magnetic-wallet-magsafe"
+    ]
+  },
+  {
+    "id": "snap-phone-case-clouds",
+    "name": "ASURAE Maria Snap Phone Case – Clouds",
+    "category": "phone",
+    "line": "ASURAE Maria",
+    "status": "coming-soon",
+    "supplierVerified": true,
+    "img": "images/cases/clouds-case.png",
+    "alt": "Design preview: Clouds artwork for this slim snap phone case. Final product photo coming soon.",
+    "blurb": "A slim, lightweight case in Mary's design.",
+    "description": "A slim snap-on phone case printed with Mary's Clouds design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Exact phone models are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "specs": [
+      "Slim single-piece snap-on shell",
+      "Raised bezel screen protection",
+      "Responsive button coverage and open ports",
+      "Supports wireless charging on phones that offer it",
+      "Made to order — no stock held",
+      "Exact phone models confirmed before launch"
+    ],
+    "pairs": [
+      "premium-screen-protector-full-cover",
+      "classic-phone-strap-crossbody",
+      "magnetic-wallet-magsafe"
+    ]
+  },
+  {
+    "id": "snap-phone-case-snowy-owl",
+    "name": "ASURAE Maria Snap Phone Case – Snowy Owl",
+    "category": "phone",
+    "line": "ASURAE Maria",
+    "status": "coming-soon",
+    "supplierVerified": true,
+    "img": "images/cases/snowy-owl.png",
+    "alt": "Design preview: Snowy Owl artwork for this slim snap phone case. Final product photo coming soon.",
+    "blurb": "A slim, lightweight case in Mary's design.",
+    "description": "A slim snap-on phone case printed with Mary's Snowy Owl design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Exact phone models are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "specs": [
+      "Slim single-piece snap-on shell",
+      "Raised bezel screen protection",
+      "Responsive button coverage and open ports",
+      "Supports wireless charging on phones that offer it",
+      "Made to order — no stock held",
+      "Exact phone models confirmed before launch"
+    ],
+    "pairs": [
+      "premium-screen-protector-full-cover",
+      "classic-phone-strap-crossbody",
+      "magnetic-wallet-magsafe"
+    ]
+  },
+  {
+    "id": "snap-phone-case-winter-dream",
+    "name": "ASURAE Maria Snap Phone Case – Winter Dream",
+    "category": "phone",
+    "line": "ASURAE Maria",
+    "status": "coming-soon",
+    "supplierVerified": true,
+    "img": "images/cases/winter-dream-case.png",
+    "alt": "Design preview: Winter Dream artwork for this slim snap phone case. Final product photo coming soon.",
+    "blurb": "A slim, lightweight case in Mary's design.",
+    "description": "A slim snap-on phone case printed with Mary's Winter Dream design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Exact phone models are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "specs": [
+      "Slim single-piece snap-on shell",
+      "Raised bezel screen protection",
+      "Responsive button coverage and open ports",
+      "Supports wireless charging on phones that offer it",
+      "Made to order — no stock held",
+      "Exact phone models confirmed before launch"
+    ],
+    "pairs": [
+      "premium-screen-protector-full-cover",
+      "classic-phone-strap-crossbody",
+      "magnetic-wallet-magsafe"
+    ]
+  },
+  {
+    "id": "snap-phone-case-midnight-dream",
+    "name": "ASURAE Maria Snap Phone Case – Midnight Dream",
+    "category": "phone",
+    "line": "ASURAE Maria",
+    "status": "coming-soon",
+    "supplierVerified": true,
+    "img": "images/cases/midnight-dream-case.png",
+    "alt": "Design preview: Midnight Dream artwork for this slim snap phone case. Final product photo coming soon.",
+    "blurb": "A slim, lightweight case in Mary's design.",
+    "description": "A slim snap-on phone case printed with Mary's Midnight Dream design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Exact phone models are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "specs": [
+      "Slim single-piece snap-on shell",
+      "Raised bezel screen protection",
+      "Responsive button coverage and open ports",
+      "Supports wireless charging on phones that offer it",
+      "Made to order — no stock held",
+      "Exact phone models confirmed before launch"
+    ],
+    "pairs": [
+      "premium-screen-protector-full-cover",
+      "classic-phone-strap-crossbody",
+      "magnetic-wallet-magsafe"
+    ]
+  },
+  {
+    "id": "classic-phone-strap-crossbody",
+    "name": "ASURAE Maria Classic Phone Strap – Crossbody",
+    "category": "phone",
+    "line": "ASURAE Maria",
+    "status": "coming-soon",
+    "supplierVerified": true,
+    "alt": "Placeholder: an adjustable crossbody phone strap. Final product photo coming soon.",
+    "blurb": "Wear your phone hands-free, crossbody style.",
+    "description": "An adjustable crossbody phone strap in durable nylon that locks into your phone case in seconds and leaves the charging port open, so you can charge without taking it off. It works with all phone models and cases. Colors are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "specs": [
+      "Adjustable crossbody length",
+      "Durable nylon",
+      "Quick, secure attachment to your case",
+      "Charging port stays accessible",
+      "Works with all phone models and cases",
+      "Colors confirmed before launch"
+    ],
+    "pairs": [
+      "classic-phone-strap-wrist",
+      "premium-screen-protector-full-cover"
+    ]
+  },
+  {
+    "id": "classic-phone-strap-wrist",
+    "name": "ASURAE Maria Classic Phone Strap – Wrist",
+    "category": "phone",
+    "line": "ASURAE Maria",
+    "status": "coming-soon",
+    "supplierVerified": true,
+    "alt": "Placeholder: a wrist phone strap. Final product photo coming soon.",
+    "blurb": "Keep your phone secure on your wrist.",
+    "description": "A wrist phone strap in durable nylon that locks into your phone case in seconds and leaves the charging port open, so you can charge without taking it off. It works with all phone models and cases. Colors are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "specs": [
+      "Wrist length",
+      "Durable nylon",
+      "Quick, secure attachment to your case",
+      "Charging port stays accessible",
+      "Works with all phone models and cases",
+      "Colors confirmed before launch"
+    ],
+    "pairs": [
+      "classic-phone-strap-crossbody",
+      "premium-screen-protector-full-cover"
+    ]
+  },
+  {
+    "id": "premium-screen-protector-full-cover",
+    "name": "ASURAE Maria Premium Screen Protector – Full Cover",
+    "category": "phone",
+    "line": "ASURAE Maria",
+    "status": "coming-soon",
+    "supplierVerified": true,
+    "alt": "Placeholder: a clear full-cover screen protector. Final product photo coming soon.",
+    "blurb": "Full-cover screen protection, crystal clear.",
+    "description": "A full-cover screen protector for Apple and Samsung phones, made to guard the screen edge to edge against scratches and everyday knocks while staying crystal clear and responsive to touch. An easy installation kit is included. Sold singly. Exact phone models are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "specs": [
+      "Full-cover, edge-to-edge protection",
+      "Crystal clear and ultra-thin",
+      "Touch stays responsive",
+      "Water-resistant layer",
+      "Easy installation kit included",
+      "Sold singly — one protector per pack",
+      "For Apple and Samsung phones; exact models confirmed before launch"
+    ],
+    "pairs": [
+      "classic-phone-strap-crossbody",
+      "magnetic-wallet-magsafe"
+    ]
+  },
+  {
+    "id": "magnetic-wallet-magsafe",
+    "name": "ASURAE Maria Magnetic Wallet – MagSafe Compatible",
+    "category": "phone",
+    "line": "ASURAE Maria",
+    "status": "coming-soon",
+    "supplierVerified": true,
+    "alt": "Placeholder: a slim magnetic phone wallet. Final product photo coming soon.",
+    "blurb": "Cards on your phone, and it folds into a stand.",
+    "description": "A slim magnetic wallet that snaps onto MagSafe iPhones and magnetic phone cases, holds 2 to 3 standard cards, and folds out into a hands-free stand for portrait or landscape viewing. Cards can tap for contactless payment without leaving the wallet. It will carry Mary's designs — design choices are being confirmed before launch. Tap Notify me and we'll email you the moment it drops.",
+    "specs": [
+      "Snaps to MagSafe iPhones and magnetic cases",
+      "Holds 2–3 standard cards",
+      "Folds into a stand, portrait or landscape",
+      "Contactless cards tap without removal",
+      "Slim 7 mm profile",
+      "Mary's designs — choices confirmed before launch"
+    ],
+    "pairs": [
+      "magnetic-grip-magsafe",
+      "magnetic-ring-holder"
+    ]
+  },
+  {
+    "id": "magnetic-grip-magsafe",
+    "name": "ASURAE Maria Magnetic Grip – MagSafe Compatible",
+    "category": "phone",
+    "line": "ASURAE Maria",
+    "status": "coming-soon",
+    "supplierVerified": true,
+    "alt": "Placeholder: a round magnetic phone grip. Final product photo coming soon.",
+    "blurb": "A magnetic grip that doubles as a stand.",
+    "description": "A magnetic phone grip that snaps onto MagSafe-compatible phones and magnetic cases for a secure hold, then opens into a hands-free stand. It folds flat when you don't need it. It will carry Mary's designs — design choices are being confirmed before launch. Tap Notify me and we'll email you the moment it drops.",
+    "specs": [
+      "Strong magnetic hold",
+      "Grip and hands-free stand in one",
+      "Opens up to 90 degrees as a stand",
+      "Slim fold-flat profile, 5.7 cm across",
+      "For MagSafe-compatible phones and magnetic cases only",
+      "Mary's designs — choices confirmed before launch"
+    ],
+    "pairs": [
+      "magnetic-wallet-magsafe",
+      "magnetic-ring-holder"
+    ]
+  },
+  {
+    "id": "magnetic-ring-holder",
+    "name": "ASURAE Maria Magnetic Ring Holder – MagSafe Compatible",
+    "category": "phone",
+    "line": "ASURAE Maria",
+    "status": "coming-soon",
+    "supplierVerified": true,
+    "alt": "Placeholder: a magnetic ring phone holder. Final product photo coming soon.",
+    "blurb": "A rotating ring grip and stand in one.",
+    "description": "A magnetic ring holder that snaps onto MagSafe-compatible phones and magnetic cases. The ring rotates a full 360 degrees for a comfortable grip and works as a hands-free stand for watching and calls. It will carry Mary's designs — design choices are being confirmed before launch. Tap Notify me and we'll email you the moment it drops.",
+    "specs": [
+      "Strong magnetic hold",
+      "360-degree rotating ring",
+      "Grip and hands-free stand in one",
+      "Metallic finish, 5.15 cm across",
+      "For MagSafe-compatible phones and magnetic cases only",
+      "Mary's designs — choices confirmed before launch"
+    ],
+    "pairs": [
+      "magnetic-wallet-magsafe",
+      "magnetic-grip-magsafe"
+    ]
   }
+
 ];
 
 const BUNDLES = [
@@ -135122,7 +135613,16013 @@ const BUNDLES = [
     description: "MagSafe magnetic power banks for iPhone. Capacity and wattage are confirmed at sourcing — no capacity is assumed. Android compatibility via a magnetic ring is confirmed at sourcing, and safety certificates are verified before listing.",
     specs: ["MagSafe magnetic charging for iPhone", "Capacity and wattage confirmed at sourcing", "Android compatibility via magnetic ring to confirm", "Safety certificates verified before listing"],
   },
-
+,
+{
+  "id": "snap-phone-case-black-hydrangea-snowball",
+  "name": "ASURAE Maria Snap Phone Case \u2013 Black Hydrangea Snowball",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Snap Phone Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
+  "blurb": "Snap Phone Case in Mary's Black Hydrangea Snowball design.",
+  "description": "A snap phone case printed with Mary's Black Hydrangea Snowball design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Slim single-piece snap-on shell, matte or glossy finish",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-hydrangea-snowball-case-0-b314dc97-fe4c-4124-8614-78ef93902627.webp"
+},
+{
+  "id": "snap-phone-case-black-marigolds",
+  "name": "ASURAE Maria Snap Phone Case \u2013 Black Marigolds",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Snap Phone Case \u2013 Black Marigolds. Final product photo coming soon.",
+  "blurb": "Snap Phone Case in Mary's Black Marigolds design.",
+  "description": "A snap phone case printed with Mary's Black Marigolds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Slim single-piece snap-on shell, matte or glossy finish",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-marigolds-case-0-b8df5703-78af-4d20-9ec5-91ef67f1f71a.webp"
+},
+{
+  "id": "snap-phone-case-appaloosa-logo",
+  "name": "ASURAE Maria Snap Phone Case \u2013 Appaloosa Logo",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Snap Phone Case \u2013 Appaloosa Logo. Final product photo coming soon.",
+  "blurb": "Snap Phone Case in Mary's Appaloosa Logo design.",
+  "description": "A snap phone case printed with Mary's Appaloosa Logo design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Slim single-piece snap-on shell, matte or glossy finish",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-case-0-ae4a39f4-f00b-4379-b682-2b1b7a198faf.webp"
+},
+{
+  "id": "snap-phone-case-appaloosa-logo-white",
+  "name": "ASURAE Maria Snap Phone Case \u2013 Appaloosa Logo White",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Snap Phone Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
+  "blurb": "Snap Phone Case in Mary's Appaloosa Logo White design.",
+  "description": "A snap phone case printed with Mary's Appaloosa Logo White design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Slim single-piece snap-on shell, matte or glossy finish",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-white-0-7710068a-1b71-4580-8ab1-726192ea9778.webp"
+},
+{
+  "id": "snap-phone-case-coffee-lattes",
+  "name": "ASURAE Maria Snap Phone Case \u2013 My Life Coffee My Heart Lattes",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Snap Phone Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
+  "blurb": "Snap Phone Case in Mary's My Life Coffee My Heart Lattes design.",
+  "description": "A snap phone case printed with Mary's My Life Coffee My Heart Lattes design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Slim single-piece snap-on shell, matte or glossy finish",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-my-life-coffee-my-heart-lattes-0-0a9c2954-0b58-4906-9dba-361d9833260c.webp"
+},
+{
+  "id": "tough-phone-case-daffodil-field",
+  "name": "ASURAE Maria Tough Phone Case \u2013 Daffodil Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Daffodil Field. Final product photo coming soon.",
+  "blurb": "Tough Phone Case in Mary's Daffodil Field design.",
+  "description": "A tough phone case printed with Mary's Daffodil Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/daffodil-field-case.png"
+},
+{
+  "id": "tough-phone-case-rose-garden",
+  "name": "ASURAE Maria Tough Phone Case \u2013 Rose Garden",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Rose Garden. Final product photo coming soon.",
+  "blurb": "Tough Phone Case in Mary's Rose Garden design.",
+  "description": "A tough phone case printed with Mary's Rose Garden design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/rose-garden-case.png"
+},
+{
+  "id": "tough-phone-case-sunflower-garden",
+  "name": "ASURAE Maria Tough Phone Case \u2013 Sunflower Garden",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Sunflower Garden. Final product photo coming soon.",
+  "blurb": "Tough Phone Case in Mary's Sunflower Garden design.",
+  "description": "A tough phone case printed with Mary's Sunflower Garden design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/sunflower-garden-case.png"
+},
+{
+  "id": "tough-phone-case-tulip-field",
+  "name": "ASURAE Maria Tough Phone Case \u2013 Tulip Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Tulip Field. Final product photo coming soon.",
+  "blurb": "Tough Phone Case in Mary's Tulip Field design.",
+  "description": "A tough phone case printed with Mary's Tulip Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/tulip-field-case.png"
+},
+{
+  "id": "tough-phone-case-lavender-field",
+  "name": "ASURAE Maria Tough Phone Case \u2013 Lavender Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Lavender Field. Final product photo coming soon.",
+  "blurb": "Tough Phone Case in Mary's Lavender Field design.",
+  "description": "A tough phone case printed with Mary's Lavender Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/lavender-field-case.png"
+},
+{
+  "id": "tough-phone-case-appaloosa-meadow-golden-hour",
+  "name": "ASURAE Maria Tough Phone Case \u2013 Appaloosa Meadow Golden Hour",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
+  "blurb": "Tough Phone Case in Mary's Appaloosa Meadow Golden Hour design.",
+  "description": "A tough phone case printed with Mary's Appaloosa Meadow Golden Hour design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-meadow-golden-hour-case.png"
+},
+{
+  "id": "tough-phone-case-appaloosa-field-blue-sky",
+  "name": "ASURAE Maria Tough Phone Case \u2013 Appaloosa Field Blue Sky",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
+  "blurb": "Tough Phone Case in Mary's Appaloosa Field Blue Sky design.",
+  "description": "A tough phone case printed with Mary's Appaloosa Field Blue Sky design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-blue-sky-case.png"
+},
+{
+  "id": "tough-phone-case-appaloosa-field-sunset",
+  "name": "ASURAE Maria Tough Phone Case \u2013 Appaloosa Field Sunset",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
+  "blurb": "Tough Phone Case in Mary's Appaloosa Field Sunset design.",
+  "description": "A tough phone case printed with Mary's Appaloosa Field Sunset design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-sunset-case.png"
+},
+{
+  "id": "tough-phone-case-kittens",
+  "name": "ASURAE Maria Tough Phone Case \u2013 Kittens",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Kittens. Final product photo coming soon.",
+  "blurb": "Tough Phone Case in Mary's Kittens design.",
+  "description": "A tough phone case printed with Mary's Kittens design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/kittens-case.png"
+},
+{
+  "id": "tough-phone-case-princess",
+  "name": "ASURAE Maria Tough Phone Case \u2013 Princess",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Princess. Final product photo coming soon.",
+  "blurb": "Tough Phone Case in Mary's Princess design.",
+  "description": "A tough phone case printed with Mary's Princess design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/princess-case.png"
+},
+{
+  "id": "tough-phone-case-clouds",
+  "name": "ASURAE Maria Tough Phone Case \u2013 Clouds",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Clouds. Final product photo coming soon.",
+  "blurb": "Tough Phone Case in Mary's Clouds design.",
+  "description": "A tough phone case printed with Mary's Clouds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/clouds-case.png"
+},
+{
+  "id": "tough-phone-case-snowy-owl",
+  "name": "ASURAE Maria Tough Phone Case \u2013 Snowy Owl",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Snowy Owl. Final product photo coming soon.",
+  "blurb": "Tough Phone Case in Mary's Snowy Owl design.",
+  "description": "A tough phone case printed with Mary's Snowy Owl design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/snowy-owl.png"
+},
+{
+  "id": "tough-phone-case-winter-dream",
+  "name": "ASURAE Maria Tough Phone Case \u2013 Winter Dream",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Winter Dream. Final product photo coming soon.",
+  "blurb": "Tough Phone Case in Mary's Winter Dream design.",
+  "description": "A tough phone case printed with Mary's Winter Dream design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/winter-dream-case.png"
+},
+{
+  "id": "tough-phone-case-midnight-dream",
+  "name": "ASURAE Maria Tough Phone Case \u2013 Midnight Dream",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Midnight Dream. Final product photo coming soon.",
+  "blurb": "Tough Phone Case in Mary's Midnight Dream design.",
+  "description": "A tough phone case printed with Mary's Midnight Dream design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/midnight-dream-case.png"
+},
+{
+  "id": "tough-phone-case-black-hydrangea-snowball",
+  "name": "ASURAE Maria Tough Phone Case \u2013 Black Hydrangea Snowball",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
+  "blurb": "Tough Phone Case in Mary's Black Hydrangea Snowball design.",
+  "description": "A tough phone case printed with Mary's Black Hydrangea Snowball design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-hydrangea-snowball-case-0-b314dc97-fe4c-4124-8614-78ef93902627.webp"
+},
+{
+  "id": "tough-phone-case-black-marigolds",
+  "name": "ASURAE Maria Tough Phone Case \u2013 Black Marigolds",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Black Marigolds. Final product photo coming soon.",
+  "blurb": "Tough Phone Case in Mary's Black Marigolds design.",
+  "description": "A tough phone case printed with Mary's Black Marigolds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-marigolds-case-0-b8df5703-78af-4d20-9ec5-91ef67f1f71a.webp"
+},
+{
+  "id": "tough-phone-case-appaloosa-logo",
+  "name": "ASURAE Maria Tough Phone Case \u2013 Appaloosa Logo",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Appaloosa Logo. Final product photo coming soon.",
+  "blurb": "Tough Phone Case in Mary's Appaloosa Logo design.",
+  "description": "A tough phone case printed with Mary's Appaloosa Logo design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-case-0-ae4a39f4-f00b-4379-b682-2b1b7a198faf.webp"
+},
+{
+  "id": "tough-phone-case-appaloosa-logo-white",
+  "name": "ASURAE Maria Tough Phone Case \u2013 Appaloosa Logo White",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
+  "blurb": "Tough Phone Case in Mary's Appaloosa Logo White design.",
+  "description": "A tough phone case printed with Mary's Appaloosa Logo White design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-white-0-7710068a-1b71-4580-8ab1-726192ea9778.webp"
+},
+{
+  "id": "tough-phone-case-coffee-lattes",
+  "name": "ASURAE Maria Tough Phone Case \u2013 My Life Coffee My Heart Lattes",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
+  "blurb": "Tough Phone Case in Mary's My Life Coffee My Heart Lattes design.",
+  "description": "A tough phone case printed with Mary's My Life Coffee My Heart Lattes design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-my-life-coffee-my-heart-lattes-0-0a9c2954-0b58-4906-9dba-361d9833260c.webp"
+},
+{
+  "id": "clear-phone-case-daffodil-field",
+  "name": "ASURAE Maria Clear Phone Case \u2013 Daffodil Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Daffodil Field. Final product photo coming soon.",
+  "blurb": "Clear Phone Case in Mary's Daffodil Field design.",
+  "description": "A clear phone case printed with Mary's Daffodil Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear body with flexible sides, phone color shows through",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/daffodil-field-case.png"
+},
+{
+  "id": "clear-phone-case-rose-garden",
+  "name": "ASURAE Maria Clear Phone Case \u2013 Rose Garden",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Rose Garden. Final product photo coming soon.",
+  "blurb": "Clear Phone Case in Mary's Rose Garden design.",
+  "description": "A clear phone case printed with Mary's Rose Garden design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear body with flexible sides, phone color shows through",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/rose-garden-case.png"
+},
+{
+  "id": "clear-phone-case-sunflower-garden",
+  "name": "ASURAE Maria Clear Phone Case \u2013 Sunflower Garden",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Sunflower Garden. Final product photo coming soon.",
+  "blurb": "Clear Phone Case in Mary's Sunflower Garden design.",
+  "description": "A clear phone case printed with Mary's Sunflower Garden design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear body with flexible sides, phone color shows through",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/sunflower-garden-case.png"
+},
+{
+  "id": "clear-phone-case-tulip-field",
+  "name": "ASURAE Maria Clear Phone Case \u2013 Tulip Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Tulip Field. Final product photo coming soon.",
+  "blurb": "Clear Phone Case in Mary's Tulip Field design.",
+  "description": "A clear phone case printed with Mary's Tulip Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear body with flexible sides, phone color shows through",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/tulip-field-case.png"
+},
+{
+  "id": "clear-phone-case-lavender-field",
+  "name": "ASURAE Maria Clear Phone Case \u2013 Lavender Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Lavender Field. Final product photo coming soon.",
+  "blurb": "Clear Phone Case in Mary's Lavender Field design.",
+  "description": "A clear phone case printed with Mary's Lavender Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear body with flexible sides, phone color shows through",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/lavender-field-case.png"
+},
+{
+  "id": "clear-phone-case-appaloosa-meadow-golden-hour",
+  "name": "ASURAE Maria Clear Phone Case \u2013 Appaloosa Meadow Golden Hour",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
+  "blurb": "Clear Phone Case in Mary's Appaloosa Meadow Golden Hour design.",
+  "description": "A clear phone case printed with Mary's Appaloosa Meadow Golden Hour design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear body with flexible sides, phone color shows through",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-meadow-golden-hour-case.png"
+},
+{
+  "id": "clear-phone-case-appaloosa-field-blue-sky",
+  "name": "ASURAE Maria Clear Phone Case \u2013 Appaloosa Field Blue Sky",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
+  "blurb": "Clear Phone Case in Mary's Appaloosa Field Blue Sky design.",
+  "description": "A clear phone case printed with Mary's Appaloosa Field Blue Sky design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear body with flexible sides, phone color shows through",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-blue-sky-case.png"
+},
+{
+  "id": "clear-phone-case-appaloosa-field-sunset",
+  "name": "ASURAE Maria Clear Phone Case \u2013 Appaloosa Field Sunset",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
+  "blurb": "Clear Phone Case in Mary's Appaloosa Field Sunset design.",
+  "description": "A clear phone case printed with Mary's Appaloosa Field Sunset design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear body with flexible sides, phone color shows through",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-sunset-case.png"
+},
+{
+  "id": "clear-phone-case-kittens",
+  "name": "ASURAE Maria Clear Phone Case \u2013 Kittens",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Kittens. Final product photo coming soon.",
+  "blurb": "Clear Phone Case in Mary's Kittens design.",
+  "description": "A clear phone case printed with Mary's Kittens design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear body with flexible sides, phone color shows through",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/kittens-case.png"
+},
+{
+  "id": "clear-phone-case-princess",
+  "name": "ASURAE Maria Clear Phone Case \u2013 Princess",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Princess. Final product photo coming soon.",
+  "blurb": "Clear Phone Case in Mary's Princess design.",
+  "description": "A clear phone case printed with Mary's Princess design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear body with flexible sides, phone color shows through",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/princess-case.png"
+},
+{
+  "id": "clear-phone-case-clouds",
+  "name": "ASURAE Maria Clear Phone Case \u2013 Clouds",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Clouds. Final product photo coming soon.",
+  "blurb": "Clear Phone Case in Mary's Clouds design.",
+  "description": "A clear phone case printed with Mary's Clouds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear body with flexible sides, phone color shows through",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/clouds-case.png"
+},
+{
+  "id": "clear-phone-case-snowy-owl",
+  "name": "ASURAE Maria Clear Phone Case \u2013 Snowy Owl",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Snowy Owl. Final product photo coming soon.",
+  "blurb": "Clear Phone Case in Mary's Snowy Owl design.",
+  "description": "A clear phone case printed with Mary's Snowy Owl design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear body with flexible sides, phone color shows through",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/snowy-owl.png"
+},
+{
+  "id": "clear-phone-case-winter-dream",
+  "name": "ASURAE Maria Clear Phone Case \u2013 Winter Dream",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Winter Dream. Final product photo coming soon.",
+  "blurb": "Clear Phone Case in Mary's Winter Dream design.",
+  "description": "A clear phone case printed with Mary's Winter Dream design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear body with flexible sides, phone color shows through",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/winter-dream-case.png"
+},
+{
+  "id": "clear-phone-case-midnight-dream",
+  "name": "ASURAE Maria Clear Phone Case \u2013 Midnight Dream",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Midnight Dream. Final product photo coming soon.",
+  "blurb": "Clear Phone Case in Mary's Midnight Dream design.",
+  "description": "A clear phone case printed with Mary's Midnight Dream design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear body with flexible sides, phone color shows through",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/midnight-dream-case.png"
+},
+{
+  "id": "clear-phone-case-black-hydrangea-snowball",
+  "name": "ASURAE Maria Clear Phone Case \u2013 Black Hydrangea Snowball",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
+  "blurb": "Clear Phone Case in Mary's Black Hydrangea Snowball design.",
+  "description": "A clear phone case printed with Mary's Black Hydrangea Snowball design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear body with flexible sides, phone color shows through",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-hydrangea-snowball-case-0-b314dc97-fe4c-4124-8614-78ef93902627.webp"
+},
+{
+  "id": "clear-phone-case-black-marigolds",
+  "name": "ASURAE Maria Clear Phone Case \u2013 Black Marigolds",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Black Marigolds. Final product photo coming soon.",
+  "blurb": "Clear Phone Case in Mary's Black Marigolds design.",
+  "description": "A clear phone case printed with Mary's Black Marigolds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear body with flexible sides, phone color shows through",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-marigolds-case-0-b8df5703-78af-4d20-9ec5-91ef67f1f71a.webp"
+},
+{
+  "id": "clear-phone-case-appaloosa-logo",
+  "name": "ASURAE Maria Clear Phone Case \u2013 Appaloosa Logo",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Appaloosa Logo. Final product photo coming soon.",
+  "blurb": "Clear Phone Case in Mary's Appaloosa Logo design.",
+  "description": "A clear phone case printed with Mary's Appaloosa Logo design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear body with flexible sides, phone color shows through",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-case-0-ae4a39f4-f00b-4379-b682-2b1b7a198faf.webp"
+},
+{
+  "id": "clear-phone-case-appaloosa-logo-white",
+  "name": "ASURAE Maria Clear Phone Case \u2013 Appaloosa Logo White",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
+  "blurb": "Clear Phone Case in Mary's Appaloosa Logo White design.",
+  "description": "A clear phone case printed with Mary's Appaloosa Logo White design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear body with flexible sides, phone color shows through",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-white-0-7710068a-1b71-4580-8ab1-726192ea9778.webp"
+},
+{
+  "id": "clear-phone-case-coffee-lattes",
+  "name": "ASURAE Maria Clear Phone Case \u2013 My Life Coffee My Heart Lattes",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
+  "blurb": "Clear Phone Case in Mary's My Life Coffee My Heart Lattes design.",
+  "description": "A clear phone case printed with Mary's My Life Coffee My Heart Lattes design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear body with flexible sides, phone color shows through",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-my-life-coffee-my-heart-lattes-0-0a9c2954-0b58-4906-9dba-361d9833260c.webp"
+},
+{
+  "id": "magsafe-tough-phone-case-daffodil-field",
+  "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Daffodil Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Daffodil Field. Final product photo coming soon.",
+  "blurb": "MagSafe Tough Phone Case in Mary's Daffodil Field design.",
+  "description": "A magsafe tough phone case printed with Mary's Daffodil Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/daffodil-field-case.png"
+},
+{
+  "id": "magsafe-tough-phone-case-rose-garden",
+  "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Rose Garden",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Rose Garden. Final product photo coming soon.",
+  "blurb": "MagSafe Tough Phone Case in Mary's Rose Garden design.",
+  "description": "A magsafe tough phone case printed with Mary's Rose Garden design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/rose-garden-case.png"
+},
+{
+  "id": "magsafe-tough-phone-case-sunflower-garden",
+  "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Sunflower Garden",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Sunflower Garden. Final product photo coming soon.",
+  "blurb": "MagSafe Tough Phone Case in Mary's Sunflower Garden design.",
+  "description": "A magsafe tough phone case printed with Mary's Sunflower Garden design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/sunflower-garden-case.png"
+},
+{
+  "id": "magsafe-tough-phone-case-tulip-field",
+  "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Tulip Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Tulip Field. Final product photo coming soon.",
+  "blurb": "MagSafe Tough Phone Case in Mary's Tulip Field design.",
+  "description": "A magsafe tough phone case printed with Mary's Tulip Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/tulip-field-case.png"
+},
+{
+  "id": "magsafe-tough-phone-case-lavender-field",
+  "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Lavender Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Lavender Field. Final product photo coming soon.",
+  "blurb": "MagSafe Tough Phone Case in Mary's Lavender Field design.",
+  "description": "A magsafe tough phone case printed with Mary's Lavender Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/lavender-field-case.png"
+},
+{
+  "id": "magsafe-tough-phone-case-appaloosa-meadow-golden-hour",
+  "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Appaloosa Meadow Golden Hour",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
+  "blurb": "MagSafe Tough Phone Case in Mary's Appaloosa Meadow Golden Hour design.",
+  "description": "A magsafe tough phone case printed with Mary's Appaloosa Meadow Golden Hour design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-meadow-golden-hour-case.png"
+},
+{
+  "id": "magsafe-tough-phone-case-appaloosa-field-blue-sky",
+  "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Appaloosa Field Blue Sky",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
+  "blurb": "MagSafe Tough Phone Case in Mary's Appaloosa Field Blue Sky design.",
+  "description": "A magsafe tough phone case printed with Mary's Appaloosa Field Blue Sky design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-blue-sky-case.png"
+},
+{
+  "id": "magsafe-tough-phone-case-appaloosa-field-sunset",
+  "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Appaloosa Field Sunset",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
+  "blurb": "MagSafe Tough Phone Case in Mary's Appaloosa Field Sunset design.",
+  "description": "A magsafe tough phone case printed with Mary's Appaloosa Field Sunset design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-sunset-case.png"
+},
+{
+  "id": "magsafe-tough-phone-case-kittens",
+  "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Kittens",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Kittens. Final product photo coming soon.",
+  "blurb": "MagSafe Tough Phone Case in Mary's Kittens design.",
+  "description": "A magsafe tough phone case printed with Mary's Kittens design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/kittens-case.png"
+},
+{
+  "id": "magsafe-tough-phone-case-princess",
+  "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Princess",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Princess. Final product photo coming soon.",
+  "blurb": "MagSafe Tough Phone Case in Mary's Princess design.",
+  "description": "A magsafe tough phone case printed with Mary's Princess design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/princess-case.png"
+},
+{
+  "id": "magsafe-tough-phone-case-clouds",
+  "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Clouds",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Clouds. Final product photo coming soon.",
+  "blurb": "MagSafe Tough Phone Case in Mary's Clouds design.",
+  "description": "A magsafe tough phone case printed with Mary's Clouds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/clouds-case.png"
+},
+{
+  "id": "magsafe-tough-phone-case-snowy-owl",
+  "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Snowy Owl",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Snowy Owl. Final product photo coming soon.",
+  "blurb": "MagSafe Tough Phone Case in Mary's Snowy Owl design.",
+  "description": "A magsafe tough phone case printed with Mary's Snowy Owl design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/snowy-owl.png"
+},
+{
+  "id": "magsafe-tough-phone-case-winter-dream",
+  "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Winter Dream",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Winter Dream. Final product photo coming soon.",
+  "blurb": "MagSafe Tough Phone Case in Mary's Winter Dream design.",
+  "description": "A magsafe tough phone case printed with Mary's Winter Dream design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/winter-dream-case.png"
+},
+{
+  "id": "magsafe-tough-phone-case-midnight-dream",
+  "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Midnight Dream",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Midnight Dream. Final product photo coming soon.",
+  "blurb": "MagSafe Tough Phone Case in Mary's Midnight Dream design.",
+  "description": "A magsafe tough phone case printed with Mary's Midnight Dream design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/midnight-dream-case.png"
+},
+{
+  "id": "magsafe-tough-phone-case-black-hydrangea-snowball",
+  "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Black Hydrangea Snowball",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
+  "blurb": "MagSafe Tough Phone Case in Mary's Black Hydrangea Snowball design.",
+  "description": "A magsafe tough phone case printed with Mary's Black Hydrangea Snowball design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-hydrangea-snowball-case-0-b314dc97-fe4c-4124-8614-78ef93902627.webp"
+},
+{
+  "id": "magsafe-tough-phone-case-black-marigolds",
+  "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Black Marigolds",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Black Marigolds. Final product photo coming soon.",
+  "blurb": "MagSafe Tough Phone Case in Mary's Black Marigolds design.",
+  "description": "A magsafe tough phone case printed with Mary's Black Marigolds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-marigolds-case-0-b8df5703-78af-4d20-9ec5-91ef67f1f71a.webp"
+},
+{
+  "id": "magsafe-tough-phone-case-appaloosa-logo",
+  "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Appaloosa Logo",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Appaloosa Logo. Final product photo coming soon.",
+  "blurb": "MagSafe Tough Phone Case in Mary's Appaloosa Logo design.",
+  "description": "A magsafe tough phone case printed with Mary's Appaloosa Logo design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-case-0-ae4a39f4-f00b-4379-b682-2b1b7a198faf.webp"
+},
+{
+  "id": "magsafe-tough-phone-case-appaloosa-logo-white",
+  "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Appaloosa Logo White",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
+  "blurb": "MagSafe Tough Phone Case in Mary's Appaloosa Logo White design.",
+  "description": "A magsafe tough phone case printed with Mary's Appaloosa Logo White design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-white-0-7710068a-1b71-4580-8ab1-726192ea9778.webp"
+},
+{
+  "id": "magsafe-tough-phone-case-coffee-lattes",
+  "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 My Life Coffee My Heart Lattes",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
+  "blurb": "MagSafe Tough Phone Case in Mary's My Life Coffee My Heart Lattes design.",
+  "description": "A magsafe tough phone case printed with Mary's My Life Coffee My Heart Lattes design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-my-life-coffee-my-heart-lattes-0-0a9c2954-0b58-4906-9dba-361d9833260c.webp"
+},
+{
+  "id": "magsafe-clear-phone-case-daffodil-field",
+  "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Daffodil Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Daffodil Field. Final product photo coming soon.",
+  "blurb": "MagSafe Clear Phone Case in Mary's Daffodil Field design.",
+  "description": "A magsafe clear phone case printed with Mary's Daffodil Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear case with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/daffodil-field-case.png"
+},
+{
+  "id": "magsafe-clear-phone-case-rose-garden",
+  "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Rose Garden",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Rose Garden. Final product photo coming soon.",
+  "blurb": "MagSafe Clear Phone Case in Mary's Rose Garden design.",
+  "description": "A magsafe clear phone case printed with Mary's Rose Garden design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear case with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/rose-garden-case.png"
+},
+{
+  "id": "magsafe-clear-phone-case-sunflower-garden",
+  "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Sunflower Garden",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Sunflower Garden. Final product photo coming soon.",
+  "blurb": "MagSafe Clear Phone Case in Mary's Sunflower Garden design.",
+  "description": "A magsafe clear phone case printed with Mary's Sunflower Garden design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear case with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/sunflower-garden-case.png"
+},
+{
+  "id": "magsafe-clear-phone-case-tulip-field",
+  "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Tulip Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Tulip Field. Final product photo coming soon.",
+  "blurb": "MagSafe Clear Phone Case in Mary's Tulip Field design.",
+  "description": "A magsafe clear phone case printed with Mary's Tulip Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear case with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/tulip-field-case.png"
+},
+{
+  "id": "magsafe-clear-phone-case-lavender-field",
+  "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Lavender Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Lavender Field. Final product photo coming soon.",
+  "blurb": "MagSafe Clear Phone Case in Mary's Lavender Field design.",
+  "description": "A magsafe clear phone case printed with Mary's Lavender Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear case with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/lavender-field-case.png"
+},
+{
+  "id": "magsafe-clear-phone-case-appaloosa-meadow-golden-hour",
+  "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Appaloosa Meadow Golden Hour",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
+  "blurb": "MagSafe Clear Phone Case in Mary's Appaloosa Meadow Golden Hour design.",
+  "description": "A magsafe clear phone case printed with Mary's Appaloosa Meadow Golden Hour design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear case with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-meadow-golden-hour-case.png"
+},
+{
+  "id": "magsafe-clear-phone-case-appaloosa-field-blue-sky",
+  "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Appaloosa Field Blue Sky",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
+  "blurb": "MagSafe Clear Phone Case in Mary's Appaloosa Field Blue Sky design.",
+  "description": "A magsafe clear phone case printed with Mary's Appaloosa Field Blue Sky design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear case with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-blue-sky-case.png"
+},
+{
+  "id": "magsafe-clear-phone-case-appaloosa-field-sunset",
+  "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Appaloosa Field Sunset",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
+  "blurb": "MagSafe Clear Phone Case in Mary's Appaloosa Field Sunset design.",
+  "description": "A magsafe clear phone case printed with Mary's Appaloosa Field Sunset design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear case with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-sunset-case.png"
+},
+{
+  "id": "magsafe-clear-phone-case-kittens",
+  "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Kittens",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Kittens. Final product photo coming soon.",
+  "blurb": "MagSafe Clear Phone Case in Mary's Kittens design.",
+  "description": "A magsafe clear phone case printed with Mary's Kittens design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear case with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/kittens-case.png"
+},
+{
+  "id": "magsafe-clear-phone-case-princess",
+  "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Princess",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Princess. Final product photo coming soon.",
+  "blurb": "MagSafe Clear Phone Case in Mary's Princess design.",
+  "description": "A magsafe clear phone case printed with Mary's Princess design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear case with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/princess-case.png"
+},
+{
+  "id": "magsafe-clear-phone-case-clouds",
+  "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Clouds",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Clouds. Final product photo coming soon.",
+  "blurb": "MagSafe Clear Phone Case in Mary's Clouds design.",
+  "description": "A magsafe clear phone case printed with Mary's Clouds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear case with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/clouds-case.png"
+},
+{
+  "id": "magsafe-clear-phone-case-snowy-owl",
+  "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Snowy Owl",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Snowy Owl. Final product photo coming soon.",
+  "blurb": "MagSafe Clear Phone Case in Mary's Snowy Owl design.",
+  "description": "A magsafe clear phone case printed with Mary's Snowy Owl design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear case with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/snowy-owl.png"
+},
+{
+  "id": "magsafe-clear-phone-case-winter-dream",
+  "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Winter Dream",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Winter Dream. Final product photo coming soon.",
+  "blurb": "MagSafe Clear Phone Case in Mary's Winter Dream design.",
+  "description": "A magsafe clear phone case printed with Mary's Winter Dream design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear case with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/winter-dream-case.png"
+},
+{
+  "id": "magsafe-clear-phone-case-midnight-dream",
+  "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Midnight Dream",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Midnight Dream. Final product photo coming soon.",
+  "blurb": "MagSafe Clear Phone Case in Mary's Midnight Dream design.",
+  "description": "A magsafe clear phone case printed with Mary's Midnight Dream design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear case with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/midnight-dream-case.png"
+},
+{
+  "id": "magsafe-clear-phone-case-black-hydrangea-snowball",
+  "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Black Hydrangea Snowball",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
+  "blurb": "MagSafe Clear Phone Case in Mary's Black Hydrangea Snowball design.",
+  "description": "A magsafe clear phone case printed with Mary's Black Hydrangea Snowball design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear case with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-hydrangea-snowball-case-0-b314dc97-fe4c-4124-8614-78ef93902627.webp"
+},
+{
+  "id": "magsafe-clear-phone-case-black-marigolds",
+  "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Black Marigolds",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Black Marigolds. Final product photo coming soon.",
+  "blurb": "MagSafe Clear Phone Case in Mary's Black Marigolds design.",
+  "description": "A magsafe clear phone case printed with Mary's Black Marigolds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear case with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-marigolds-case-0-b8df5703-78af-4d20-9ec5-91ef67f1f71a.webp"
+},
+{
+  "id": "magsafe-clear-phone-case-appaloosa-logo",
+  "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Appaloosa Logo",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Appaloosa Logo. Final product photo coming soon.",
+  "blurb": "MagSafe Clear Phone Case in Mary's Appaloosa Logo design.",
+  "description": "A magsafe clear phone case printed with Mary's Appaloosa Logo design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear case with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-case-0-ae4a39f4-f00b-4379-b682-2b1b7a198faf.webp"
+},
+{
+  "id": "magsafe-clear-phone-case-appaloosa-logo-white",
+  "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Appaloosa Logo White",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
+  "blurb": "MagSafe Clear Phone Case in Mary's Appaloosa Logo White design.",
+  "description": "A magsafe clear phone case printed with Mary's Appaloosa Logo White design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear case with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-white-0-7710068a-1b71-4580-8ab1-726192ea9778.webp"
+},
+{
+  "id": "magsafe-clear-phone-case-coffee-lattes",
+  "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 My Life Coffee My Heart Lattes",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
+  "blurb": "MagSafe Clear Phone Case in Mary's My Life Coffee My Heart Lattes design.",
+  "description": "A magsafe clear phone case printed with Mary's My Life Coffee My Heart Lattes design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Clear case with built-in magnetic module for iPhone",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-my-life-coffee-my-heart-lattes-0-0a9c2954-0b58-4906-9dba-361d9833260c.webp"
+},
+{
+  "id": "magnetic-tough-phone-case-daffodil-field",
+  "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Daffodil Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Daffodil Field. Final product photo coming soon.",
+  "blurb": "Magnetic Tough Phone Case in Mary's Daffodil Field design.",
+  "description": "A magnetic tough phone case printed with Mary's Daffodil Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with magnetic ring for Samsung and Pixel",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/daffodil-field-case.png"
+},
+{
+  "id": "magnetic-tough-phone-case-rose-garden",
+  "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Rose Garden",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Rose Garden. Final product photo coming soon.",
+  "blurb": "Magnetic Tough Phone Case in Mary's Rose Garden design.",
+  "description": "A magnetic tough phone case printed with Mary's Rose Garden design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with magnetic ring for Samsung and Pixel",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/rose-garden-case.png"
+},
+{
+  "id": "magnetic-tough-phone-case-sunflower-garden",
+  "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Sunflower Garden",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Sunflower Garden. Final product photo coming soon.",
+  "blurb": "Magnetic Tough Phone Case in Mary's Sunflower Garden design.",
+  "description": "A magnetic tough phone case printed with Mary's Sunflower Garden design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with magnetic ring for Samsung and Pixel",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/sunflower-garden-case.png"
+},
+{
+  "id": "magnetic-tough-phone-case-tulip-field",
+  "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Tulip Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Tulip Field. Final product photo coming soon.",
+  "blurb": "Magnetic Tough Phone Case in Mary's Tulip Field design.",
+  "description": "A magnetic tough phone case printed with Mary's Tulip Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with magnetic ring for Samsung and Pixel",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/tulip-field-case.png"
+},
+{
+  "id": "magnetic-tough-phone-case-lavender-field",
+  "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Lavender Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Lavender Field. Final product photo coming soon.",
+  "blurb": "Magnetic Tough Phone Case in Mary's Lavender Field design.",
+  "description": "A magnetic tough phone case printed with Mary's Lavender Field design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with magnetic ring for Samsung and Pixel",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/lavender-field-case.png"
+},
+{
+  "id": "magnetic-tough-phone-case-appaloosa-meadow-golden-hour",
+  "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Appaloosa Meadow Golden Hour",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
+  "blurb": "Magnetic Tough Phone Case in Mary's Appaloosa Meadow Golden Hour design.",
+  "description": "A magnetic tough phone case printed with Mary's Appaloosa Meadow Golden Hour design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with magnetic ring for Samsung and Pixel",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-meadow-golden-hour-case.png"
+},
+{
+  "id": "magnetic-tough-phone-case-appaloosa-field-blue-sky",
+  "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Appaloosa Field Blue Sky",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
+  "blurb": "Magnetic Tough Phone Case in Mary's Appaloosa Field Blue Sky design.",
+  "description": "A magnetic tough phone case printed with Mary's Appaloosa Field Blue Sky design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with magnetic ring for Samsung and Pixel",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-blue-sky-case.png"
+},
+{
+  "id": "magnetic-tough-phone-case-appaloosa-field-sunset",
+  "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Appaloosa Field Sunset",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
+  "blurb": "Magnetic Tough Phone Case in Mary's Appaloosa Field Sunset design.",
+  "description": "A magnetic tough phone case printed with Mary's Appaloosa Field Sunset design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with magnetic ring for Samsung and Pixel",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-sunset-case.png"
+},
+{
+  "id": "magnetic-tough-phone-case-kittens",
+  "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Kittens",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Kittens. Final product photo coming soon.",
+  "blurb": "Magnetic Tough Phone Case in Mary's Kittens design.",
+  "description": "A magnetic tough phone case printed with Mary's Kittens design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with magnetic ring for Samsung and Pixel",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/kittens-case.png"
+},
+{
+  "id": "magnetic-tough-phone-case-princess",
+  "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Princess",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Princess. Final product photo coming soon.",
+  "blurb": "Magnetic Tough Phone Case in Mary's Princess design.",
+  "description": "A magnetic tough phone case printed with Mary's Princess design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with magnetic ring for Samsung and Pixel",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/princess-case.png"
+},
+{
+  "id": "magnetic-tough-phone-case-clouds",
+  "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Clouds",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Clouds. Final product photo coming soon.",
+  "blurb": "Magnetic Tough Phone Case in Mary's Clouds design.",
+  "description": "A magnetic tough phone case printed with Mary's Clouds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with magnetic ring for Samsung and Pixel",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/clouds-case.png"
+},
+{
+  "id": "magnetic-tough-phone-case-snowy-owl",
+  "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Snowy Owl",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Snowy Owl. Final product photo coming soon.",
+  "blurb": "Magnetic Tough Phone Case in Mary's Snowy Owl design.",
+  "description": "A magnetic tough phone case printed with Mary's Snowy Owl design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with magnetic ring for Samsung and Pixel",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/snowy-owl.png"
+},
+{
+  "id": "magnetic-tough-phone-case-winter-dream",
+  "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Winter Dream",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Winter Dream. Final product photo coming soon.",
+  "blurb": "Magnetic Tough Phone Case in Mary's Winter Dream design.",
+  "description": "A magnetic tough phone case printed with Mary's Winter Dream design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with magnetic ring for Samsung and Pixel",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/winter-dream-case.png"
+},
+{
+  "id": "magnetic-tough-phone-case-midnight-dream",
+  "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Midnight Dream",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Midnight Dream. Final product photo coming soon.",
+  "blurb": "Magnetic Tough Phone Case in Mary's Midnight Dream design.",
+  "description": "A magnetic tough phone case printed with Mary's Midnight Dream design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with magnetic ring for Samsung and Pixel",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/midnight-dream-case.png"
+},
+{
+  "id": "magnetic-tough-phone-case-black-hydrangea-snowball",
+  "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Black Hydrangea Snowball",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
+  "blurb": "Magnetic Tough Phone Case in Mary's Black Hydrangea Snowball design.",
+  "description": "A magnetic tough phone case printed with Mary's Black Hydrangea Snowball design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with magnetic ring for Samsung and Pixel",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-hydrangea-snowball-case-0-b314dc97-fe4c-4124-8614-78ef93902627.webp"
+},
+{
+  "id": "magnetic-tough-phone-case-black-marigolds",
+  "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Black Marigolds",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Black Marigolds. Final product photo coming soon.",
+  "blurb": "Magnetic Tough Phone Case in Mary's Black Marigolds design.",
+  "description": "A magnetic tough phone case printed with Mary's Black Marigolds design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with magnetic ring for Samsung and Pixel",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-marigolds-case-0-b8df5703-78af-4d20-9ec5-91ef67f1f71a.webp"
+},
+{
+  "id": "magnetic-tough-phone-case-appaloosa-logo",
+  "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Appaloosa Logo",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Appaloosa Logo. Final product photo coming soon.",
+  "blurb": "Magnetic Tough Phone Case in Mary's Appaloosa Logo design.",
+  "description": "A magnetic tough phone case printed with Mary's Appaloosa Logo design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with magnetic ring for Samsung and Pixel",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-case-0-ae4a39f4-f00b-4379-b682-2b1b7a198faf.webp"
+},
+{
+  "id": "magnetic-tough-phone-case-appaloosa-logo-white",
+  "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Appaloosa Logo White",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
+  "blurb": "Magnetic Tough Phone Case in Mary's Appaloosa Logo White design.",
+  "description": "A magnetic tough phone case printed with Mary's Appaloosa Logo White design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with magnetic ring for Samsung and Pixel",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-white-0-7710068a-1b71-4580-8ab1-726192ea9778.webp"
+},
+{
+  "id": "magnetic-tough-phone-case-coffee-lattes",
+  "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 My Life Coffee My Heart Lattes",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
+  "blurb": "Magnetic Tough Phone Case in Mary's My Life Coffee My Heart Lattes design.",
+  "description": "A magnetic tough phone case printed with Mary's My Life Coffee My Heart Lattes design, for every supported phone model, current and older: iPhone 11, iPhone 11 Pro, iPhone 11 Pro Max, iPhone 12, iPhone 12 mini, iPhone 12 Pro, iPhone 12 Pro Max, iPhone 13, iPhone 13 mini, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14, iPhone 14 Plus, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16e, iPhone 17, iPhone 17 Air, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17e, iPhone 18 Pro, iPhone 18 Pro Max, Samsung Galaxy S20, S20 Plus, S20 Ultra, S21, S21 Plus, S21 Ultra, S22, S22 Plus, S22 Ultra, S23, S23 Plus, S23 Ultra, S24, S24 Plus, S24 Ultra, S25, S25 Plus, S25 Ultra, S25 Edge, S26, S26 Plus, S26 Ultra, S26 FE, Galaxy A15, A17, A18, A25, A26, A27, A35, A37, A56, A57, Galaxy Z Flip 3, Z Flip 4, Z Flip 5, Z Flip 6, Z Flip 7, Z Flip 8, Z Fold 4, Z Fold 5, Z Fold 6, Z Fold 7, Google Pixel 7, Pixel 7 Pro, Pixel 8, Pixel 8 Pro, Pixel 9, Pixel 9 Pro, Pixel 9 Pro XL, Pixel 10, Pixel 10 Pro, Pixel 10 Pro XL, Pixel 10A, Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL, Xiaomi 12, 12 Pro, 13 Lite, 14, 14 Pro, 14 Ultra, 14T, 14T Pro, 15, 15 Pro, 15 Ultra, 15T, 15T Pro, 17, 17T, 17T Pro, Redmi Note 12, Note 12 Pro, Note 13, Note 13 Pro, Note 14, Note 14 Pro, Note 15, Note 15 Pro, Note 15 Pro Plus, OnePlus 9, 9 Pro, 10 Pro, 11, 12, 13, 15, Huawei P30, P30 Lite, Motorola Moto G Power. Exact model availability confirmed at order. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Dual-layer protection with magnetic ring for Samsung and Pixel",
+    "Every supported model, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-my-life-coffee-my-heart-lattes-0-0a9c2954-0b58-4906-9dba-361d9833260c.webp"
+},
+{
+  "id": "magnetic-wallet-daffodil-field",
+  "name": "ASURAE Maria Magnetic Wallet \u2013 Daffodil Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Daffodil Field. Final product photo coming soon.",
+  "blurb": "Magnetic wallet that folds into a stand.",
+  "description": "A magnetic wallet printed with Mary's Daffodil Field design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Holds 2\u20133 cards",
+    "Folds into a stand",
+    "Magnetic attachment",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/daffodil-field-case.png"
+},
+{
+  "id": "magnetic-grip-daffodil-field",
+  "name": "ASURAE Maria Magnetic Grip \u2013 Daffodil Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Daffodil Field. Final product photo coming soon.",
+  "blurb": "Magnetic grip in Mary's design.",
+  "description": "A magnetic phone grip printed with Mary's Daffodil Field design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic attachment",
+    "Secure one-hand grip",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/daffodil-field-case.png"
+},
+{
+  "id": "desk-mat-medium-daffodil-field",
+  "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Daffodil Field",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Daffodil Field. Final product photo coming soon.",
+  "blurb": "Medium desk mat in Mary's design.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Daffodil Field design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "70 x 40 cm / 28 x 16 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/daffodil-field-case.png"
+},
+{
+  "id": "desk-mat-large-daffodil-field",
+  "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Daffodil Field",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Daffodil Field. Final product photo coming soon.",
+  "blurb": "Large desk mat in Mary's design.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Daffodil Field design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "90 x 45 cm / 36 x 18 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/daffodil-field-case.png"
+},
+{
+  "id": "white-glossy-mug-daffodil-field",
+  "name": "ASURAE Maria White Glossy Mug \u2013 Daffodil Field",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Daffodil Field. Final product photo coming soon.",
+  "blurb": "White glossy mug in Mary's design.",
+  "description": "A white glossy mug printed with Mary's Daffodil Field design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "White glossy finish",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/daffodil-field-case.png"
+},
+{
+  "id": "straw-lid-water-bottle-17oz-daffodil-field",
+  "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Daffodil Field",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Daffodil Field. Final product photo coming soon.",
+  "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Daffodil Field design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Straw Lid Water Bottle 17 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/daffodil-field-case.png"
+},
+{
+  "id": "sport-lid-water-bottle-24oz-daffodil-field",
+  "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Daffodil Field",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Daffodil Field. Final product photo coming soon.",
+  "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Daffodil Field design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Sport Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/daffodil-field-case.png"
+},
+{
+  "id": "magnetic-lid-water-bottle-24oz-daffodil-field",
+  "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Daffodil Field",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Daffodil Field. Final product photo coming soon.",
+  "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Daffodil Field design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/daffodil-field-case.png"
+},
+{
+  "id": "magnetic-wallet-rose-garden",
+  "name": "ASURAE Maria Magnetic Wallet \u2013 Rose Garden",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Rose Garden. Final product photo coming soon.",
+  "blurb": "Magnetic wallet that folds into a stand.",
+  "description": "A magnetic wallet printed with Mary's Rose Garden design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Holds 2\u20133 cards",
+    "Folds into a stand",
+    "Magnetic attachment",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/rose-garden-case.png"
+},
+{
+  "id": "magnetic-grip-rose-garden",
+  "name": "ASURAE Maria Magnetic Grip \u2013 Rose Garden",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Rose Garden. Final product photo coming soon.",
+  "blurb": "Magnetic grip in Mary's design.",
+  "description": "A magnetic phone grip printed with Mary's Rose Garden design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic attachment",
+    "Secure one-hand grip",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/rose-garden-case.png"
+},
+{
+  "id": "desk-mat-medium-rose-garden",
+  "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Rose Garden",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Rose Garden. Final product photo coming soon.",
+  "blurb": "Medium desk mat in Mary's design.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Rose Garden design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "70 x 40 cm / 28 x 16 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/rose-garden-case.png"
+},
+{
+  "id": "desk-mat-large-rose-garden",
+  "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Rose Garden",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Rose Garden. Final product photo coming soon.",
+  "blurb": "Large desk mat in Mary's design.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Rose Garden design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "90 x 45 cm / 36 x 18 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/rose-garden-case.png"
+},
+{
+  "id": "white-glossy-mug-rose-garden",
+  "name": "ASURAE Maria White Glossy Mug \u2013 Rose Garden",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Rose Garden. Final product photo coming soon.",
+  "blurb": "White glossy mug in Mary's design.",
+  "description": "A white glossy mug printed with Mary's Rose Garden design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "White glossy finish",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/rose-garden-case.png"
+},
+{
+  "id": "straw-lid-water-bottle-17oz-rose-garden",
+  "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Rose Garden",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Rose Garden. Final product photo coming soon.",
+  "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Rose Garden design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Straw Lid Water Bottle 17 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/rose-garden-case.png"
+},
+{
+  "id": "sport-lid-water-bottle-24oz-rose-garden",
+  "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Rose Garden",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Rose Garden. Final product photo coming soon.",
+  "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Rose Garden design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Sport Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/rose-garden-case.png"
+},
+{
+  "id": "magnetic-lid-water-bottle-24oz-rose-garden",
+  "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Rose Garden",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Rose Garden. Final product photo coming soon.",
+  "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Rose Garden design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/rose-garden-case.png"
+},
+{
+  "id": "magnetic-wallet-sunflower-garden",
+  "name": "ASURAE Maria Magnetic Wallet \u2013 Sunflower Garden",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Sunflower Garden. Final product photo coming soon.",
+  "blurb": "Magnetic wallet that folds into a stand.",
+  "description": "A magnetic wallet printed with Mary's Sunflower Garden design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Holds 2\u20133 cards",
+    "Folds into a stand",
+    "Magnetic attachment",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/sunflower-garden-case.png"
+},
+{
+  "id": "magnetic-grip-sunflower-garden",
+  "name": "ASURAE Maria Magnetic Grip \u2013 Sunflower Garden",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Sunflower Garden. Final product photo coming soon.",
+  "blurb": "Magnetic grip in Mary's design.",
+  "description": "A magnetic phone grip printed with Mary's Sunflower Garden design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic attachment",
+    "Secure one-hand grip",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/sunflower-garden-case.png"
+},
+{
+  "id": "desk-mat-medium-sunflower-garden",
+  "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Sunflower Garden",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Sunflower Garden. Final product photo coming soon.",
+  "blurb": "Medium desk mat in Mary's design.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Sunflower Garden design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "70 x 40 cm / 28 x 16 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/sunflower-garden-case.png"
+},
+{
+  "id": "desk-mat-large-sunflower-garden",
+  "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Sunflower Garden",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Sunflower Garden. Final product photo coming soon.",
+  "blurb": "Large desk mat in Mary's design.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Sunflower Garden design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "90 x 45 cm / 36 x 18 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/sunflower-garden-case.png"
+},
+{
+  "id": "white-glossy-mug-sunflower-garden",
+  "name": "ASURAE Maria White Glossy Mug \u2013 Sunflower Garden",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Sunflower Garden. Final product photo coming soon.",
+  "blurb": "White glossy mug in Mary's design.",
+  "description": "A white glossy mug printed with Mary's Sunflower Garden design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "White glossy finish",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/sunflower-garden-case.png"
+},
+{
+  "id": "straw-lid-water-bottle-17oz-sunflower-garden",
+  "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Sunflower Garden",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Sunflower Garden. Final product photo coming soon.",
+  "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Sunflower Garden design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Straw Lid Water Bottle 17 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/sunflower-garden-case.png"
+},
+{
+  "id": "sport-lid-water-bottle-24oz-sunflower-garden",
+  "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Sunflower Garden",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Sunflower Garden. Final product photo coming soon.",
+  "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Sunflower Garden design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Sport Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/sunflower-garden-case.png"
+},
+{
+  "id": "magnetic-lid-water-bottle-24oz-sunflower-garden",
+  "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Sunflower Garden",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Sunflower Garden. Final product photo coming soon.",
+  "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Sunflower Garden design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/sunflower-garden-case.png"
+},
+{
+  "id": "magnetic-wallet-tulip-field",
+  "name": "ASURAE Maria Magnetic Wallet \u2013 Tulip Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Tulip Field. Final product photo coming soon.",
+  "blurb": "Magnetic wallet that folds into a stand.",
+  "description": "A magnetic wallet printed with Mary's Tulip Field design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Holds 2\u20133 cards",
+    "Folds into a stand",
+    "Magnetic attachment",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/tulip-field-case.png"
+},
+{
+  "id": "magnetic-grip-tulip-field",
+  "name": "ASURAE Maria Magnetic Grip \u2013 Tulip Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Tulip Field. Final product photo coming soon.",
+  "blurb": "Magnetic grip in Mary's design.",
+  "description": "A magnetic phone grip printed with Mary's Tulip Field design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic attachment",
+    "Secure one-hand grip",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/tulip-field-case.png"
+},
+{
+  "id": "desk-mat-medium-tulip-field",
+  "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Tulip Field",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Tulip Field. Final product photo coming soon.",
+  "blurb": "Medium desk mat in Mary's design.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Tulip Field design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "70 x 40 cm / 28 x 16 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/tulip-field-case.png"
+},
+{
+  "id": "desk-mat-large-tulip-field",
+  "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Tulip Field",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Tulip Field. Final product photo coming soon.",
+  "blurb": "Large desk mat in Mary's design.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Tulip Field design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "90 x 45 cm / 36 x 18 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/tulip-field-case.png"
+},
+{
+  "id": "white-glossy-mug-tulip-field",
+  "name": "ASURAE Maria White Glossy Mug \u2013 Tulip Field",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Tulip Field. Final product photo coming soon.",
+  "blurb": "White glossy mug in Mary's design.",
+  "description": "A white glossy mug printed with Mary's Tulip Field design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "White glossy finish",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/tulip-field-case.png"
+},
+{
+  "id": "straw-lid-water-bottle-17oz-tulip-field",
+  "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Tulip Field",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Tulip Field. Final product photo coming soon.",
+  "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Tulip Field design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Straw Lid Water Bottle 17 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/tulip-field-case.png"
+},
+{
+  "id": "sport-lid-water-bottle-24oz-tulip-field",
+  "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Tulip Field",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Tulip Field. Final product photo coming soon.",
+  "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Tulip Field design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Sport Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/tulip-field-case.png"
+},
+{
+  "id": "magnetic-lid-water-bottle-24oz-tulip-field",
+  "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Tulip Field",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Tulip Field. Final product photo coming soon.",
+  "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Tulip Field design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/tulip-field-case.png"
+},
+{
+  "id": "magnetic-wallet-lavender-field",
+  "name": "ASURAE Maria Magnetic Wallet \u2013 Lavender Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Lavender Field. Final product photo coming soon.",
+  "blurb": "Magnetic wallet that folds into a stand.",
+  "description": "A magnetic wallet printed with Mary's Lavender Field design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Holds 2\u20133 cards",
+    "Folds into a stand",
+    "Magnetic attachment",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/lavender-field-case.png"
+},
+{
+  "id": "magnetic-grip-lavender-field",
+  "name": "ASURAE Maria Magnetic Grip \u2013 Lavender Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Lavender Field. Final product photo coming soon.",
+  "blurb": "Magnetic grip in Mary's design.",
+  "description": "A magnetic phone grip printed with Mary's Lavender Field design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic attachment",
+    "Secure one-hand grip",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/lavender-field-case.png"
+},
+{
+  "id": "desk-mat-medium-lavender-field",
+  "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Lavender Field",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Lavender Field. Final product photo coming soon.",
+  "blurb": "Medium desk mat in Mary's design.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Lavender Field design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "70 x 40 cm / 28 x 16 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/lavender-field-case.png"
+},
+{
+  "id": "desk-mat-large-lavender-field",
+  "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Lavender Field",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Lavender Field. Final product photo coming soon.",
+  "blurb": "Large desk mat in Mary's design.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Lavender Field design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "90 x 45 cm / 36 x 18 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/lavender-field-case.png"
+},
+{
+  "id": "white-glossy-mug-lavender-field",
+  "name": "ASURAE Maria White Glossy Mug \u2013 Lavender Field",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Lavender Field. Final product photo coming soon.",
+  "blurb": "White glossy mug in Mary's design.",
+  "description": "A white glossy mug printed with Mary's Lavender Field design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "White glossy finish",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/lavender-field-case.png"
+},
+{
+  "id": "straw-lid-water-bottle-17oz-lavender-field",
+  "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Lavender Field",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Lavender Field. Final product photo coming soon.",
+  "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Lavender Field design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Straw Lid Water Bottle 17 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/lavender-field-case.png"
+},
+{
+  "id": "sport-lid-water-bottle-24oz-lavender-field",
+  "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Lavender Field",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Lavender Field. Final product photo coming soon.",
+  "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Lavender Field design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Sport Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/lavender-field-case.png"
+},
+{
+  "id": "magnetic-lid-water-bottle-24oz-lavender-field",
+  "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Lavender Field",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Lavender Field. Final product photo coming soon.",
+  "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Lavender Field design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/lavender-field-case.png"
+},
+{
+  "id": "magnetic-wallet-appaloosa-meadow-golden-hour",
+  "name": "ASURAE Maria Magnetic Wallet \u2013 Appaloosa Meadow Golden Hour",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
+  "blurb": "Magnetic wallet that folds into a stand.",
+  "description": "A magnetic wallet printed with Mary's Appaloosa Meadow Golden Hour design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Holds 2\u20133 cards",
+    "Folds into a stand",
+    "Magnetic attachment",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-meadow-golden-hour-case.png"
+},
+{
+  "id": "magnetic-grip-appaloosa-meadow-golden-hour",
+  "name": "ASURAE Maria Magnetic Grip \u2013 Appaloosa Meadow Golden Hour",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
+  "blurb": "Magnetic grip in Mary's design.",
+  "description": "A magnetic phone grip printed with Mary's Appaloosa Meadow Golden Hour design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic attachment",
+    "Secure one-hand grip",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-meadow-golden-hour-case.png"
+},
+{
+  "id": "desk-mat-medium-appaloosa-meadow-golden-hour",
+  "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Appaloosa Meadow Golden Hour",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
+  "blurb": "Medium desk mat in Mary's design.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Appaloosa Meadow Golden Hour design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "70 x 40 cm / 28 x 16 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-meadow-golden-hour-case.png"
+},
+{
+  "id": "desk-mat-large-appaloosa-meadow-golden-hour",
+  "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Appaloosa Meadow Golden Hour",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
+  "blurb": "Large desk mat in Mary's design.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Appaloosa Meadow Golden Hour design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "90 x 45 cm / 36 x 18 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-meadow-golden-hour-case.png"
+},
+{
+  "id": "white-glossy-mug-appaloosa-meadow-golden-hour",
+  "name": "ASURAE Maria White Glossy Mug \u2013 Appaloosa Meadow Golden Hour",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
+  "blurb": "White glossy mug in Mary's design.",
+  "description": "A white glossy mug printed with Mary's Appaloosa Meadow Golden Hour design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "White glossy finish",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-meadow-golden-hour-case.png"
+},
+{
+  "id": "straw-lid-water-bottle-17oz-appaloosa-meadow-golden-hour",
+  "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Appaloosa Meadow Golden Hour",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
+  "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Appaloosa Meadow Golden Hour design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Straw Lid Water Bottle 17 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-meadow-golden-hour-case.png"
+},
+{
+  "id": "sport-lid-water-bottle-24oz-appaloosa-meadow-golden-hour",
+  "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Appaloosa Meadow Golden Hour",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
+  "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Appaloosa Meadow Golden Hour design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Sport Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-meadow-golden-hour-case.png"
+},
+{
+  "id": "magnetic-lid-water-bottle-24oz-appaloosa-meadow-golden-hour",
+  "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Appaloosa Meadow Golden Hour",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
+  "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Appaloosa Meadow Golden Hour design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-meadow-golden-hour-case.png"
+},
+{
+  "id": "magnetic-wallet-appaloosa-field-blue-sky",
+  "name": "ASURAE Maria Magnetic Wallet \u2013 Appaloosa Field Blue Sky",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
+  "blurb": "Magnetic wallet that folds into a stand.",
+  "description": "A magnetic wallet printed with Mary's Appaloosa Field Blue Sky design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Holds 2\u20133 cards",
+    "Folds into a stand",
+    "Magnetic attachment",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-blue-sky-case.png"
+},
+{
+  "id": "magnetic-grip-appaloosa-field-blue-sky",
+  "name": "ASURAE Maria Magnetic Grip \u2013 Appaloosa Field Blue Sky",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
+  "blurb": "Magnetic grip in Mary's design.",
+  "description": "A magnetic phone grip printed with Mary's Appaloosa Field Blue Sky design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic attachment",
+    "Secure one-hand grip",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-blue-sky-case.png"
+},
+{
+  "id": "desk-mat-medium-appaloosa-field-blue-sky",
+  "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Appaloosa Field Blue Sky",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
+  "blurb": "Medium desk mat in Mary's design.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Appaloosa Field Blue Sky design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "70 x 40 cm / 28 x 16 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-blue-sky-case.png"
+},
+{
+  "id": "desk-mat-large-appaloosa-field-blue-sky",
+  "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Appaloosa Field Blue Sky",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
+  "blurb": "Large desk mat in Mary's design.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Appaloosa Field Blue Sky design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "90 x 45 cm / 36 x 18 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-blue-sky-case.png"
+},
+{
+  "id": "white-glossy-mug-appaloosa-field-blue-sky",
+  "name": "ASURAE Maria White Glossy Mug \u2013 Appaloosa Field Blue Sky",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
+  "blurb": "White glossy mug in Mary's design.",
+  "description": "A white glossy mug printed with Mary's Appaloosa Field Blue Sky design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "White glossy finish",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-blue-sky-case.png"
+},
+{
+  "id": "straw-lid-water-bottle-17oz-appaloosa-field-blue-sky",
+  "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Appaloosa Field Blue Sky",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
+  "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Appaloosa Field Blue Sky design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Straw Lid Water Bottle 17 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-blue-sky-case.png"
+},
+{
+  "id": "sport-lid-water-bottle-24oz-appaloosa-field-blue-sky",
+  "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Appaloosa Field Blue Sky",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
+  "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Appaloosa Field Blue Sky design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Sport Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-blue-sky-case.png"
+},
+{
+  "id": "magnetic-lid-water-bottle-24oz-appaloosa-field-blue-sky",
+  "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Appaloosa Field Blue Sky",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
+  "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Appaloosa Field Blue Sky design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-blue-sky-case.png"
+},
+{
+  "id": "magnetic-wallet-appaloosa-field-sunset",
+  "name": "ASURAE Maria Magnetic Wallet \u2013 Appaloosa Field Sunset",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
+  "blurb": "Magnetic wallet that folds into a stand.",
+  "description": "A magnetic wallet printed with Mary's Appaloosa Field Sunset design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Holds 2\u20133 cards",
+    "Folds into a stand",
+    "Magnetic attachment",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-sunset-case.png"
+},
+{
+  "id": "magnetic-grip-appaloosa-field-sunset",
+  "name": "ASURAE Maria Magnetic Grip \u2013 Appaloosa Field Sunset",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
+  "blurb": "Magnetic grip in Mary's design.",
+  "description": "A magnetic phone grip printed with Mary's Appaloosa Field Sunset design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic attachment",
+    "Secure one-hand grip",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-sunset-case.png"
+},
+{
+  "id": "desk-mat-medium-appaloosa-field-sunset",
+  "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Appaloosa Field Sunset",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
+  "blurb": "Medium desk mat in Mary's design.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Appaloosa Field Sunset design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "70 x 40 cm / 28 x 16 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-sunset-case.png"
+},
+{
+  "id": "desk-mat-large-appaloosa-field-sunset",
+  "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Appaloosa Field Sunset",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
+  "blurb": "Large desk mat in Mary's design.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Appaloosa Field Sunset design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "90 x 45 cm / 36 x 18 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-sunset-case.png"
+},
+{
+  "id": "white-glossy-mug-appaloosa-field-sunset",
+  "name": "ASURAE Maria White Glossy Mug \u2013 Appaloosa Field Sunset",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
+  "blurb": "White glossy mug in Mary's design.",
+  "description": "A white glossy mug printed with Mary's Appaloosa Field Sunset design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "White glossy finish",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-sunset-case.png"
+},
+{
+  "id": "straw-lid-water-bottle-17oz-appaloosa-field-sunset",
+  "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Appaloosa Field Sunset",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
+  "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Appaloosa Field Sunset design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Straw Lid Water Bottle 17 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-sunset-case.png"
+},
+{
+  "id": "sport-lid-water-bottle-24oz-appaloosa-field-sunset",
+  "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Appaloosa Field Sunset",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
+  "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Appaloosa Field Sunset design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Sport Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-sunset-case.png"
+},
+{
+  "id": "magnetic-lid-water-bottle-24oz-appaloosa-field-sunset",
+  "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Appaloosa Field Sunset",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
+  "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Appaloosa Field Sunset design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-sunset-case.png"
+},
+{
+  "id": "magnetic-wallet-kittens",
+  "name": "ASURAE Maria Magnetic Wallet \u2013 Kittens",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Kittens. Final product photo coming soon.",
+  "blurb": "Magnetic wallet that folds into a stand.",
+  "description": "A magnetic wallet printed with Mary's Kittens design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Holds 2\u20133 cards",
+    "Folds into a stand",
+    "Magnetic attachment",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/kittens-case.png"
+},
+{
+  "id": "magnetic-grip-kittens",
+  "name": "ASURAE Maria Magnetic Grip \u2013 Kittens",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Kittens. Final product photo coming soon.",
+  "blurb": "Magnetic grip in Mary's design.",
+  "description": "A magnetic phone grip printed with Mary's Kittens design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic attachment",
+    "Secure one-hand grip",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/kittens-case.png"
+},
+{
+  "id": "desk-mat-medium-kittens",
+  "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Kittens",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Kittens. Final product photo coming soon.",
+  "blurb": "Medium desk mat in Mary's design.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Kittens design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "70 x 40 cm / 28 x 16 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/kittens-case.png"
+},
+{
+  "id": "desk-mat-large-kittens",
+  "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Kittens",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Kittens. Final product photo coming soon.",
+  "blurb": "Large desk mat in Mary's design.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Kittens design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "90 x 45 cm / 36 x 18 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/kittens-case.png"
+},
+{
+  "id": "white-glossy-mug-kittens",
+  "name": "ASURAE Maria White Glossy Mug \u2013 Kittens",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Kittens. Final product photo coming soon.",
+  "blurb": "White glossy mug in Mary's design.",
+  "description": "A white glossy mug printed with Mary's Kittens design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "White glossy finish",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/kittens-case.png"
+},
+{
+  "id": "straw-lid-water-bottle-17oz-kittens",
+  "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Kittens",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Kittens. Final product photo coming soon.",
+  "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Kittens design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Straw Lid Water Bottle 17 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/kittens-case.png"
+},
+{
+  "id": "sport-lid-water-bottle-24oz-kittens",
+  "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Kittens",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Kittens. Final product photo coming soon.",
+  "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Kittens design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Sport Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/kittens-case.png"
+},
+{
+  "id": "magnetic-lid-water-bottle-24oz-kittens",
+  "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Kittens",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Kittens. Final product photo coming soon.",
+  "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Kittens design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/kittens-case.png"
+},
+{
+  "id": "magnetic-wallet-princess",
+  "name": "ASURAE Maria Magnetic Wallet \u2013 Princess",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Princess. Final product photo coming soon.",
+  "blurb": "Magnetic wallet that folds into a stand.",
+  "description": "A magnetic wallet printed with Mary's Princess design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Holds 2\u20133 cards",
+    "Folds into a stand",
+    "Magnetic attachment",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/princess-case.png"
+},
+{
+  "id": "magnetic-grip-princess",
+  "name": "ASURAE Maria Magnetic Grip \u2013 Princess",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Princess. Final product photo coming soon.",
+  "blurb": "Magnetic grip in Mary's design.",
+  "description": "A magnetic phone grip printed with Mary's Princess design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic attachment",
+    "Secure one-hand grip",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/princess-case.png"
+},
+{
+  "id": "desk-mat-medium-princess",
+  "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Princess",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Princess. Final product photo coming soon.",
+  "blurb": "Medium desk mat in Mary's design.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Princess design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "70 x 40 cm / 28 x 16 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/princess-case.png"
+},
+{
+  "id": "desk-mat-large-princess",
+  "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Princess",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Princess. Final product photo coming soon.",
+  "blurb": "Large desk mat in Mary's design.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Princess design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "90 x 45 cm / 36 x 18 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/princess-case.png"
+},
+{
+  "id": "white-glossy-mug-princess",
+  "name": "ASURAE Maria White Glossy Mug \u2013 Princess",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Princess. Final product photo coming soon.",
+  "blurb": "White glossy mug in Mary's design.",
+  "description": "A white glossy mug printed with Mary's Princess design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "White glossy finish",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/princess-case.png"
+},
+{
+  "id": "straw-lid-water-bottle-17oz-princess",
+  "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Princess",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Princess. Final product photo coming soon.",
+  "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Princess design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Straw Lid Water Bottle 17 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/princess-case.png"
+},
+{
+  "id": "sport-lid-water-bottle-24oz-princess",
+  "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Princess",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Princess. Final product photo coming soon.",
+  "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Princess design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Sport Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/princess-case.png"
+},
+{
+  "id": "magnetic-lid-water-bottle-24oz-princess",
+  "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Princess",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Princess. Final product photo coming soon.",
+  "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Princess design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/princess-case.png"
+},
+{
+  "id": "magnetic-wallet-clouds",
+  "name": "ASURAE Maria Magnetic Wallet \u2013 Clouds",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Clouds. Final product photo coming soon.",
+  "blurb": "Magnetic wallet that folds into a stand.",
+  "description": "A magnetic wallet printed with Mary's Clouds design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Holds 2\u20133 cards",
+    "Folds into a stand",
+    "Magnetic attachment",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/clouds-case.png"
+},
+{
+  "id": "magnetic-grip-clouds",
+  "name": "ASURAE Maria Magnetic Grip \u2013 Clouds",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Clouds. Final product photo coming soon.",
+  "blurb": "Magnetic grip in Mary's design.",
+  "description": "A magnetic phone grip printed with Mary's Clouds design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic attachment",
+    "Secure one-hand grip",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/clouds-case.png"
+},
+{
+  "id": "desk-mat-medium-clouds",
+  "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Clouds",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Clouds. Final product photo coming soon.",
+  "blurb": "Medium desk mat in Mary's design.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Clouds design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "70 x 40 cm / 28 x 16 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/clouds-case.png"
+},
+{
+  "id": "desk-mat-large-clouds",
+  "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Clouds",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Clouds. Final product photo coming soon.",
+  "blurb": "Large desk mat in Mary's design.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Clouds design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "90 x 45 cm / 36 x 18 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/clouds-case.png"
+},
+{
+  "id": "white-glossy-mug-clouds",
+  "name": "ASURAE Maria White Glossy Mug \u2013 Clouds",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Clouds. Final product photo coming soon.",
+  "blurb": "White glossy mug in Mary's design.",
+  "description": "A white glossy mug printed with Mary's Clouds design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "White glossy finish",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/clouds-case.png"
+},
+{
+  "id": "straw-lid-water-bottle-17oz-clouds",
+  "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Clouds",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Clouds. Final product photo coming soon.",
+  "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Clouds design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Straw Lid Water Bottle 17 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/clouds-case.png"
+},
+{
+  "id": "sport-lid-water-bottle-24oz-clouds",
+  "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Clouds",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Clouds. Final product photo coming soon.",
+  "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Clouds design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Sport Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/clouds-case.png"
+},
+{
+  "id": "magnetic-lid-water-bottle-24oz-clouds",
+  "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Clouds",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Clouds. Final product photo coming soon.",
+  "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Clouds design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/clouds-case.png"
+},
+{
+  "id": "magnetic-wallet-snowy-owl",
+  "name": "ASURAE Maria Magnetic Wallet \u2013 Snowy Owl",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Snowy Owl. Final product photo coming soon.",
+  "blurb": "Magnetic wallet that folds into a stand.",
+  "description": "A magnetic wallet printed with Mary's Snowy Owl design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Holds 2\u20133 cards",
+    "Folds into a stand",
+    "Magnetic attachment",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/snowy-owl.png"
+},
+{
+  "id": "magnetic-grip-snowy-owl",
+  "name": "ASURAE Maria Magnetic Grip \u2013 Snowy Owl",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Snowy Owl. Final product photo coming soon.",
+  "blurb": "Magnetic grip in Mary's design.",
+  "description": "A magnetic phone grip printed with Mary's Snowy Owl design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic attachment",
+    "Secure one-hand grip",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/snowy-owl.png"
+},
+{
+  "id": "desk-mat-medium-snowy-owl",
+  "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Snowy Owl",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Snowy Owl. Final product photo coming soon.",
+  "blurb": "Medium desk mat in Mary's design.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Snowy Owl design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "70 x 40 cm / 28 x 16 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/snowy-owl.png"
+},
+{
+  "id": "desk-mat-large-snowy-owl",
+  "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Snowy Owl",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Snowy Owl. Final product photo coming soon.",
+  "blurb": "Large desk mat in Mary's design.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Snowy Owl design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "90 x 45 cm / 36 x 18 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/snowy-owl.png"
+},
+{
+  "id": "white-glossy-mug-snowy-owl",
+  "name": "ASURAE Maria White Glossy Mug \u2013 Snowy Owl",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Snowy Owl. Final product photo coming soon.",
+  "blurb": "White glossy mug in Mary's design.",
+  "description": "A white glossy mug printed with Mary's Snowy Owl design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "White glossy finish",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/snowy-owl.png"
+},
+{
+  "id": "straw-lid-water-bottle-17oz-snowy-owl",
+  "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Snowy Owl",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Snowy Owl. Final product photo coming soon.",
+  "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Snowy Owl design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Straw Lid Water Bottle 17 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/snowy-owl.png"
+},
+{
+  "id": "sport-lid-water-bottle-24oz-snowy-owl",
+  "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Snowy Owl",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Snowy Owl. Final product photo coming soon.",
+  "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Snowy Owl design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Sport Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/snowy-owl.png"
+},
+{
+  "id": "magnetic-lid-water-bottle-24oz-snowy-owl",
+  "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Snowy Owl",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Snowy Owl. Final product photo coming soon.",
+  "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Snowy Owl design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/snowy-owl.png"
+},
+{
+  "id": "magnetic-wallet-winter-dream",
+  "name": "ASURAE Maria Magnetic Wallet \u2013 Winter Dream",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Winter Dream. Final product photo coming soon.",
+  "blurb": "Magnetic wallet that folds into a stand.",
+  "description": "A magnetic wallet printed with Mary's Winter Dream design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Holds 2\u20133 cards",
+    "Folds into a stand",
+    "Magnetic attachment",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/winter-dream-case.png"
+},
+{
+  "id": "magnetic-grip-winter-dream",
+  "name": "ASURAE Maria Magnetic Grip \u2013 Winter Dream",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Winter Dream. Final product photo coming soon.",
+  "blurb": "Magnetic grip in Mary's design.",
+  "description": "A magnetic phone grip printed with Mary's Winter Dream design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic attachment",
+    "Secure one-hand grip",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/winter-dream-case.png"
+},
+{
+  "id": "desk-mat-medium-winter-dream",
+  "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Winter Dream",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Winter Dream. Final product photo coming soon.",
+  "blurb": "Medium desk mat in Mary's design.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Winter Dream design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "70 x 40 cm / 28 x 16 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/winter-dream-case.png"
+},
+{
+  "id": "desk-mat-large-winter-dream",
+  "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Winter Dream",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Winter Dream. Final product photo coming soon.",
+  "blurb": "Large desk mat in Mary's design.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Winter Dream design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "90 x 45 cm / 36 x 18 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/winter-dream-case.png"
+},
+{
+  "id": "white-glossy-mug-winter-dream",
+  "name": "ASURAE Maria White Glossy Mug \u2013 Winter Dream",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Winter Dream. Final product photo coming soon.",
+  "blurb": "White glossy mug in Mary's design.",
+  "description": "A white glossy mug printed with Mary's Winter Dream design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "White glossy finish",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/winter-dream-case.png"
+},
+{
+  "id": "straw-lid-water-bottle-17oz-winter-dream",
+  "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Winter Dream",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Winter Dream. Final product photo coming soon.",
+  "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Winter Dream design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Straw Lid Water Bottle 17 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/winter-dream-case.png"
+},
+{
+  "id": "sport-lid-water-bottle-24oz-winter-dream",
+  "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Winter Dream",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Winter Dream. Final product photo coming soon.",
+  "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Winter Dream design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Sport Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/winter-dream-case.png"
+},
+{
+  "id": "magnetic-lid-water-bottle-24oz-winter-dream",
+  "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Winter Dream",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Winter Dream. Final product photo coming soon.",
+  "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Winter Dream design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/winter-dream-case.png"
+},
+{
+  "id": "magnetic-wallet-midnight-dream",
+  "name": "ASURAE Maria Magnetic Wallet \u2013 Midnight Dream",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Midnight Dream. Final product photo coming soon.",
+  "blurb": "Magnetic wallet that folds into a stand.",
+  "description": "A magnetic wallet printed with Mary's Midnight Dream design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Holds 2\u20133 cards",
+    "Folds into a stand",
+    "Magnetic attachment",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/midnight-dream-case.png"
+},
+{
+  "id": "magnetic-grip-midnight-dream",
+  "name": "ASURAE Maria Magnetic Grip \u2013 Midnight Dream",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Midnight Dream. Final product photo coming soon.",
+  "blurb": "Magnetic grip in Mary's design.",
+  "description": "A magnetic phone grip printed with Mary's Midnight Dream design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic attachment",
+    "Secure one-hand grip",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/midnight-dream-case.png"
+},
+{
+  "id": "desk-mat-medium-midnight-dream",
+  "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Midnight Dream",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Midnight Dream. Final product photo coming soon.",
+  "blurb": "Medium desk mat in Mary's design.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Midnight Dream design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "70 x 40 cm / 28 x 16 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/midnight-dream-case.png"
+},
+{
+  "id": "desk-mat-large-midnight-dream",
+  "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Midnight Dream",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Midnight Dream. Final product photo coming soon.",
+  "blurb": "Large desk mat in Mary's design.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Midnight Dream design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "90 x 45 cm / 36 x 18 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/midnight-dream-case.png"
+},
+{
+  "id": "white-glossy-mug-midnight-dream",
+  "name": "ASURAE Maria White Glossy Mug \u2013 Midnight Dream",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Midnight Dream. Final product photo coming soon.",
+  "blurb": "White glossy mug in Mary's design.",
+  "description": "A white glossy mug printed with Mary's Midnight Dream design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "White glossy finish",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/midnight-dream-case.png"
+},
+{
+  "id": "straw-lid-water-bottle-17oz-midnight-dream",
+  "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Midnight Dream",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Midnight Dream. Final product photo coming soon.",
+  "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Midnight Dream design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Straw Lid Water Bottle 17 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/midnight-dream-case.png"
+},
+{
+  "id": "sport-lid-water-bottle-24oz-midnight-dream",
+  "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Midnight Dream",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Midnight Dream. Final product photo coming soon.",
+  "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Midnight Dream design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Sport Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/midnight-dream-case.png"
+},
+{
+  "id": "magnetic-lid-water-bottle-24oz-midnight-dream",
+  "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Midnight Dream",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Midnight Dream. Final product photo coming soon.",
+  "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Midnight Dream design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/midnight-dream-case.png"
+},
+{
+  "id": "magnetic-wallet-black-hydrangea-snowball",
+  "name": "ASURAE Maria Magnetic Wallet \u2013 Black Hydrangea Snowball",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
+  "blurb": "Magnetic wallet that folds into a stand.",
+  "description": "A magnetic wallet printed with Mary's Black Hydrangea Snowball design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Holds 2\u20133 cards",
+    "Folds into a stand",
+    "Magnetic attachment",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-hydrangea-snowball-case-0-b314dc97-fe4c-4124-8614-78ef93902627.webp"
+},
+{
+  "id": "magnetic-grip-black-hydrangea-snowball",
+  "name": "ASURAE Maria Magnetic Grip \u2013 Black Hydrangea Snowball",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
+  "blurb": "Magnetic grip in Mary's design.",
+  "description": "A magnetic phone grip printed with Mary's Black Hydrangea Snowball design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic attachment",
+    "Secure one-hand grip",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-hydrangea-snowball-case-0-b314dc97-fe4c-4124-8614-78ef93902627.webp"
+},
+{
+  "id": "desk-mat-medium-black-hydrangea-snowball",
+  "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Black Hydrangea Snowball",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
+  "blurb": "Medium desk mat in Mary's design.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Black Hydrangea Snowball design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "70 x 40 cm / 28 x 16 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-hydrangea-snowball-case-0-b314dc97-fe4c-4124-8614-78ef93902627.webp"
+},
+{
+  "id": "desk-mat-large-black-hydrangea-snowball",
+  "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Black Hydrangea Snowball",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
+  "blurb": "Large desk mat in Mary's design.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Black Hydrangea Snowball design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "90 x 45 cm / 36 x 18 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-hydrangea-snowball-case-0-b314dc97-fe4c-4124-8614-78ef93902627.webp"
+},
+{
+  "id": "white-glossy-mug-black-hydrangea-snowball",
+  "name": "ASURAE Maria White Glossy Mug \u2013 Black Hydrangea Snowball",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
+  "blurb": "White glossy mug in Mary's design.",
+  "description": "A white glossy mug printed with Mary's Black Hydrangea Snowball design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "White glossy finish",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-hydrangea-snowball-case-0-b314dc97-fe4c-4124-8614-78ef93902627.webp"
+},
+{
+  "id": "straw-lid-water-bottle-17oz-black-hydrangea-snowball",
+  "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Black Hydrangea Snowball",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
+  "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Black Hydrangea Snowball design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Straw Lid Water Bottle 17 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-hydrangea-snowball-case-0-b314dc97-fe4c-4124-8614-78ef93902627.webp"
+},
+{
+  "id": "sport-lid-water-bottle-24oz-black-hydrangea-snowball",
+  "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Black Hydrangea Snowball",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
+  "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Black Hydrangea Snowball design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Sport Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-hydrangea-snowball-case-0-b314dc97-fe4c-4124-8614-78ef93902627.webp"
+},
+{
+  "id": "magnetic-lid-water-bottle-24oz-black-hydrangea-snowball",
+  "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Black Hydrangea Snowball",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
+  "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Black Hydrangea Snowball design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-hydrangea-snowball-case-0-b314dc97-fe4c-4124-8614-78ef93902627.webp"
+},
+{
+  "id": "magnetic-wallet-black-marigolds",
+  "name": "ASURAE Maria Magnetic Wallet \u2013 Black Marigolds",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Black Marigolds. Final product photo coming soon.",
+  "blurb": "Magnetic wallet that folds into a stand.",
+  "description": "A magnetic wallet printed with Mary's Black Marigolds design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Holds 2\u20133 cards",
+    "Folds into a stand",
+    "Magnetic attachment",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-marigolds-case-0-b8df5703-78af-4d20-9ec5-91ef67f1f71a.webp"
+},
+{
+  "id": "magnetic-grip-black-marigolds",
+  "name": "ASURAE Maria Magnetic Grip \u2013 Black Marigolds",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Black Marigolds. Final product photo coming soon.",
+  "blurb": "Magnetic grip in Mary's design.",
+  "description": "A magnetic phone grip printed with Mary's Black Marigolds design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic attachment",
+    "Secure one-hand grip",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-marigolds-case-0-b8df5703-78af-4d20-9ec5-91ef67f1f71a.webp"
+},
+{
+  "id": "desk-mat-medium-black-marigolds",
+  "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Black Marigolds",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Black Marigolds. Final product photo coming soon.",
+  "blurb": "Medium desk mat in Mary's design.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Black Marigolds design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "70 x 40 cm / 28 x 16 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-marigolds-case-0-b8df5703-78af-4d20-9ec5-91ef67f1f71a.webp"
+},
+{
+  "id": "desk-mat-large-black-marigolds",
+  "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Black Marigolds",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Black Marigolds. Final product photo coming soon.",
+  "blurb": "Large desk mat in Mary's design.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Black Marigolds design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "90 x 45 cm / 36 x 18 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-marigolds-case-0-b8df5703-78af-4d20-9ec5-91ef67f1f71a.webp"
+},
+{
+  "id": "white-glossy-mug-black-marigolds",
+  "name": "ASURAE Maria White Glossy Mug \u2013 Black Marigolds",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Black Marigolds. Final product photo coming soon.",
+  "blurb": "White glossy mug in Mary's design.",
+  "description": "A white glossy mug printed with Mary's Black Marigolds design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "White glossy finish",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-marigolds-case-0-b8df5703-78af-4d20-9ec5-91ef67f1f71a.webp"
+},
+{
+  "id": "straw-lid-water-bottle-17oz-black-marigolds",
+  "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Black Marigolds",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Black Marigolds. Final product photo coming soon.",
+  "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Black Marigolds design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Straw Lid Water Bottle 17 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-marigolds-case-0-b8df5703-78af-4d20-9ec5-91ef67f1f71a.webp"
+},
+{
+  "id": "sport-lid-water-bottle-24oz-black-marigolds",
+  "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Black Marigolds",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Black Marigolds. Final product photo coming soon.",
+  "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Black Marigolds design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Sport Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-marigolds-case-0-b8df5703-78af-4d20-9ec5-91ef67f1f71a.webp"
+},
+{
+  "id": "magnetic-lid-water-bottle-24oz-black-marigolds",
+  "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Black Marigolds",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Black Marigolds. Final product photo coming soon.",
+  "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Black Marigolds design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-marigolds-case-0-b8df5703-78af-4d20-9ec5-91ef67f1f71a.webp"
+},
+{
+  "id": "magnetic-wallet-appaloosa-logo",
+  "name": "ASURAE Maria Magnetic Wallet \u2013 Appaloosa Logo",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Appaloosa Logo. Final product photo coming soon.",
+  "blurb": "Magnetic wallet that folds into a stand.",
+  "description": "A magnetic wallet printed with Mary's Appaloosa Logo design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Holds 2\u20133 cards",
+    "Folds into a stand",
+    "Magnetic attachment",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-case-0-ae4a39f4-f00b-4379-b682-2b1b7a198faf.webp"
+},
+{
+  "id": "magnetic-grip-appaloosa-logo",
+  "name": "ASURAE Maria Magnetic Grip \u2013 Appaloosa Logo",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Appaloosa Logo. Final product photo coming soon.",
+  "blurb": "Magnetic grip in Mary's design.",
+  "description": "A magnetic phone grip printed with Mary's Appaloosa Logo design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic attachment",
+    "Secure one-hand grip",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-case-0-ae4a39f4-f00b-4379-b682-2b1b7a198faf.webp"
+},
+{
+  "id": "desk-mat-medium-appaloosa-logo",
+  "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Appaloosa Logo",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Appaloosa Logo. Final product photo coming soon.",
+  "blurb": "Medium desk mat in Mary's design.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Appaloosa Logo design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "70 x 40 cm / 28 x 16 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-case-0-ae4a39f4-f00b-4379-b682-2b1b7a198faf.webp"
+},
+{
+  "id": "desk-mat-large-appaloosa-logo",
+  "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Appaloosa Logo",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Appaloosa Logo. Final product photo coming soon.",
+  "blurb": "Large desk mat in Mary's design.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Appaloosa Logo design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "90 x 45 cm / 36 x 18 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-case-0-ae4a39f4-f00b-4379-b682-2b1b7a198faf.webp"
+},
+{
+  "id": "white-glossy-mug-appaloosa-logo",
+  "name": "ASURAE Maria White Glossy Mug \u2013 Appaloosa Logo",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Appaloosa Logo. Final product photo coming soon.",
+  "blurb": "White glossy mug in Mary's design.",
+  "description": "A white glossy mug printed with Mary's Appaloosa Logo design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "White glossy finish",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-case-0-ae4a39f4-f00b-4379-b682-2b1b7a198faf.webp"
+},
+{
+  "id": "straw-lid-water-bottle-17oz-appaloosa-logo",
+  "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Appaloosa Logo",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Appaloosa Logo. Final product photo coming soon.",
+  "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Appaloosa Logo design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Straw Lid Water Bottle 17 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-case-0-ae4a39f4-f00b-4379-b682-2b1b7a198faf.webp"
+},
+{
+  "id": "sport-lid-water-bottle-24oz-appaloosa-logo",
+  "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Appaloosa Logo",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Appaloosa Logo. Final product photo coming soon.",
+  "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Appaloosa Logo design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Sport Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-case-0-ae4a39f4-f00b-4379-b682-2b1b7a198faf.webp"
+},
+{
+  "id": "magnetic-lid-water-bottle-24oz-appaloosa-logo",
+  "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Appaloosa Logo",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Appaloosa Logo. Final product photo coming soon.",
+  "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Appaloosa Logo design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-case-0-ae4a39f4-f00b-4379-b682-2b1b7a198faf.webp"
+},
+{
+  "id": "magnetic-wallet-appaloosa-logo-white",
+  "name": "ASURAE Maria Magnetic Wallet \u2013 Appaloosa Logo White",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Appaloosa Logo White. Final product photo coming soon.",
+  "blurb": "Magnetic wallet that folds into a stand.",
+  "description": "A magnetic wallet printed with Mary's Appaloosa Logo White design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Holds 2\u20133 cards",
+    "Folds into a stand",
+    "Magnetic attachment",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-white-0-7710068a-1b71-4580-8ab1-726192ea9778.webp"
+},
+{
+  "id": "magnetic-grip-appaloosa-logo-white",
+  "name": "ASURAE Maria Magnetic Grip \u2013 Appaloosa Logo White",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Appaloosa Logo White. Final product photo coming soon.",
+  "blurb": "Magnetic grip in Mary's design.",
+  "description": "A magnetic phone grip printed with Mary's Appaloosa Logo White design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic attachment",
+    "Secure one-hand grip",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-white-0-7710068a-1b71-4580-8ab1-726192ea9778.webp"
+},
+{
+  "id": "desk-mat-medium-appaloosa-logo-white",
+  "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Appaloosa Logo White",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Appaloosa Logo White. Final product photo coming soon.",
+  "blurb": "Medium desk mat in Mary's design.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Appaloosa Logo White design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "70 x 40 cm / 28 x 16 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-white-0-7710068a-1b71-4580-8ab1-726192ea9778.webp"
+},
+{
+  "id": "desk-mat-large-appaloosa-logo-white",
+  "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Appaloosa Logo White",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Appaloosa Logo White. Final product photo coming soon.",
+  "blurb": "Large desk mat in Mary's design.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Appaloosa Logo White design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "90 x 45 cm / 36 x 18 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-white-0-7710068a-1b71-4580-8ab1-726192ea9778.webp"
+},
+{
+  "id": "white-glossy-mug-appaloosa-logo-white",
+  "name": "ASURAE Maria White Glossy Mug \u2013 Appaloosa Logo White",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Appaloosa Logo White. Final product photo coming soon.",
+  "blurb": "White glossy mug in Mary's design.",
+  "description": "A white glossy mug printed with Mary's Appaloosa Logo White design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "White glossy finish",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-white-0-7710068a-1b71-4580-8ab1-726192ea9778.webp"
+},
+{
+  "id": "straw-lid-water-bottle-17oz-appaloosa-logo-white",
+  "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Appaloosa Logo White",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Appaloosa Logo White. Final product photo coming soon.",
+  "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Appaloosa Logo White design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Straw Lid Water Bottle 17 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-white-0-7710068a-1b71-4580-8ab1-726192ea9778.webp"
+},
+{
+  "id": "sport-lid-water-bottle-24oz-appaloosa-logo-white",
+  "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Appaloosa Logo White",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Appaloosa Logo White. Final product photo coming soon.",
+  "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Appaloosa Logo White design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Sport Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-white-0-7710068a-1b71-4580-8ab1-726192ea9778.webp"
+},
+{
+  "id": "magnetic-lid-water-bottle-24oz-appaloosa-logo-white",
+  "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Appaloosa Logo White",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Appaloosa Logo White. Final product photo coming soon.",
+  "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Appaloosa Logo White design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-white-0-7710068a-1b71-4580-8ab1-726192ea9778.webp"
+},
+{
+  "id": "magnetic-wallet-coffee-lattes",
+  "name": "ASURAE Maria Magnetic Wallet \u2013 My Life Coffee My Heart Lattes",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
+  "blurb": "Magnetic wallet that folds into a stand.",
+  "description": "A magnetic wallet printed with Mary's My Life Coffee My Heart Lattes design. Holds 2\u20133 cards, folds to a stand, needs a magnetic-compatible phone or case. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Holds 2\u20133 cards",
+    "Folds into a stand",
+    "Magnetic attachment",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-my-life-coffee-my-heart-lattes-0-0a9c2954-0b58-4906-9dba-361d9833260c.webp"
+},
+{
+  "id": "magnetic-grip-coffee-lattes",
+  "name": "ASURAE Maria Magnetic Grip \u2013 My Life Coffee My Heart Lattes",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
+  "blurb": "Magnetic grip in Mary's design.",
+  "description": "A magnetic phone grip printed with Mary's My Life Coffee My Heart Lattes design, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic attachment",
+    "Secure one-hand grip",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-my-life-coffee-my-heart-lattes-0-0a9c2954-0b58-4906-9dba-361d9833260c.webp"
+},
+{
+  "id": "desk-mat-medium-coffee-lattes",
+  "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 My Life Coffee My Heart Lattes",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
+  "blurb": "Medium desk mat in Mary's design.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's My Life Coffee My Heart Lattes design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "70 x 40 cm / 28 x 16 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-my-life-coffee-my-heart-lattes-0-0a9c2954-0b58-4906-9dba-361d9833260c.webp"
+},
+{
+  "id": "desk-mat-large-coffee-lattes",
+  "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 My Life Coffee My Heart Lattes",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
+  "blurb": "Large desk mat in Mary's design.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's My Life Coffee My Heart Lattes design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "90 x 45 cm / 36 x 18 in",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-my-life-coffee-my-heart-lattes-0-0a9c2954-0b58-4906-9dba-361d9833260c.webp"
+},
+{
+  "id": "white-glossy-mug-coffee-lattes",
+  "name": "ASURAE Maria White Glossy Mug \u2013 My Life Coffee My Heart Lattes",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
+  "blurb": "White glossy mug in Mary's design.",
+  "description": "A white glossy mug printed with Mary's My Life Coffee My Heart Lattes design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "White glossy finish",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-my-life-coffee-my-heart-lattes-0-0a9c2954-0b58-4906-9dba-361d9833260c.webp"
+},
+{
+  "id": "straw-lid-water-bottle-17oz-coffee-lattes",
+  "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 My Life Coffee My Heart Lattes",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
+  "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's My Life Coffee My Heart Lattes design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Straw Lid Water Bottle 17 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-my-life-coffee-my-heart-lattes-0-0a9c2954-0b58-4906-9dba-361d9833260c.webp"
+},
+{
+  "id": "sport-lid-water-bottle-24oz-coffee-lattes",
+  "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 My Life Coffee My Heart Lattes",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
+  "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's My Life Coffee My Heart Lattes design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Sport Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-my-life-coffee-my-heart-lattes-0-0a9c2954-0b58-4906-9dba-361d9833260c.webp"
+},
+{
+  "id": "magnetic-lid-water-bottle-24oz-coffee-lattes",
+  "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 My Life Coffee My Heart Lattes",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
+  "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's My Life Coffee My Heart Lattes design. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Magnetic Lid Water Bottle 24 oz",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-my-life-coffee-my-heart-lattes-0-0a9c2954-0b58-4906-9dba-361d9833260c.webp"
+},
+{
+  "id": "ipad-case-daffodil-field",
+  "name": "ASURAE Maria iPad Case \u2013 Daffodil Field",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria iPad Case \u2013 Daffodil Field. Final product photo coming soon.",
+  "blurb": "iPad Case in Mary's Daffodil Field design.",
+  "description": "A ipad case printed with Mary's Daffodil Field design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/daffodil-field-case.png"
+},
+{
+  "id": "ipad-case-rose-garden",
+  "name": "ASURAE Maria iPad Case \u2013 Rose Garden",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria iPad Case \u2013 Rose Garden. Final product photo coming soon.",
+  "blurb": "iPad Case in Mary's Rose Garden design.",
+  "description": "A ipad case printed with Mary's Rose Garden design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/rose-garden-case.png"
+},
+{
+  "id": "ipad-case-sunflower-garden",
+  "name": "ASURAE Maria iPad Case \u2013 Sunflower Garden",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria iPad Case \u2013 Sunflower Garden. Final product photo coming soon.",
+  "blurb": "iPad Case in Mary's Sunflower Garden design.",
+  "description": "A ipad case printed with Mary's Sunflower Garden design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/sunflower-garden-case.png"
+},
+{
+  "id": "ipad-case-tulip-field",
+  "name": "ASURAE Maria iPad Case \u2013 Tulip Field",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria iPad Case \u2013 Tulip Field. Final product photo coming soon.",
+  "blurb": "iPad Case in Mary's Tulip Field design.",
+  "description": "A ipad case printed with Mary's Tulip Field design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/tulip-field-case.png"
+},
+{
+  "id": "ipad-case-lavender-field",
+  "name": "ASURAE Maria iPad Case \u2013 Lavender Field",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria iPad Case \u2013 Lavender Field. Final product photo coming soon.",
+  "blurb": "iPad Case in Mary's Lavender Field design.",
+  "description": "A ipad case printed with Mary's Lavender Field design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/lavender-field-case.png"
+},
+{
+  "id": "ipad-case-appaloosa-meadow-golden-hour",
+  "name": "ASURAE Maria iPad Case \u2013 Appaloosa Meadow Golden Hour",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria iPad Case \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
+  "blurb": "iPad Case in Mary's Appaloosa Meadow Golden Hour design.",
+  "description": "A ipad case printed with Mary's Appaloosa Meadow Golden Hour design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-meadow-golden-hour-case.png"
+},
+{
+  "id": "ipad-case-appaloosa-field-blue-sky",
+  "name": "ASURAE Maria iPad Case \u2013 Appaloosa Field Blue Sky",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria iPad Case \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
+  "blurb": "iPad Case in Mary's Appaloosa Field Blue Sky design.",
+  "description": "A ipad case printed with Mary's Appaloosa Field Blue Sky design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-blue-sky-case.png"
+},
+{
+  "id": "ipad-case-appaloosa-field-sunset",
+  "name": "ASURAE Maria iPad Case \u2013 Appaloosa Field Sunset",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria iPad Case \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
+  "blurb": "iPad Case in Mary's Appaloosa Field Sunset design.",
+  "description": "A ipad case printed with Mary's Appaloosa Field Sunset design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-sunset-case.png"
+},
+{
+  "id": "ipad-case-kittens",
+  "name": "ASURAE Maria iPad Case \u2013 Kittens",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria iPad Case \u2013 Kittens. Final product photo coming soon.",
+  "blurb": "iPad Case in Mary's Kittens design.",
+  "description": "A ipad case printed with Mary's Kittens design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/kittens-case.png"
+},
+{
+  "id": "ipad-case-princess",
+  "name": "ASURAE Maria iPad Case \u2013 Princess",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria iPad Case \u2013 Princess. Final product photo coming soon.",
+  "blurb": "iPad Case in Mary's Princess design.",
+  "description": "A ipad case printed with Mary's Princess design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/princess-case.png"
+},
+{
+  "id": "ipad-case-clouds",
+  "name": "ASURAE Maria iPad Case \u2013 Clouds",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria iPad Case \u2013 Clouds. Final product photo coming soon.",
+  "blurb": "iPad Case in Mary's Clouds design.",
+  "description": "A ipad case printed with Mary's Clouds design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/clouds-case.png"
+},
+{
+  "id": "ipad-case-snowy-owl",
+  "name": "ASURAE Maria iPad Case \u2013 Snowy Owl",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria iPad Case \u2013 Snowy Owl. Final product photo coming soon.",
+  "blurb": "iPad Case in Mary's Snowy Owl design.",
+  "description": "A ipad case printed with Mary's Snowy Owl design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/snowy-owl.png"
+},
+{
+  "id": "ipad-case-winter-dream",
+  "name": "ASURAE Maria iPad Case \u2013 Winter Dream",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria iPad Case \u2013 Winter Dream. Final product photo coming soon.",
+  "blurb": "iPad Case in Mary's Winter Dream design.",
+  "description": "A ipad case printed with Mary's Winter Dream design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/winter-dream-case.png"
+},
+{
+  "id": "ipad-case-midnight-dream",
+  "name": "ASURAE Maria iPad Case \u2013 Midnight Dream",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria iPad Case \u2013 Midnight Dream. Final product photo coming soon.",
+  "blurb": "iPad Case in Mary's Midnight Dream design.",
+  "description": "A ipad case printed with Mary's Midnight Dream design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/midnight-dream-case.png"
+},
+{
+  "id": "ipad-case-black-hydrangea-snowball",
+  "name": "ASURAE Maria iPad Case \u2013 Black Hydrangea Snowball",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria iPad Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
+  "blurb": "iPad Case in Mary's Black Hydrangea Snowball design.",
+  "description": "A ipad case printed with Mary's Black Hydrangea Snowball design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-hydrangea-snowball-case-0-b314dc97-fe4c-4124-8614-78ef93902627.webp"
+},
+{
+  "id": "ipad-case-black-marigolds",
+  "name": "ASURAE Maria iPad Case \u2013 Black Marigolds",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria iPad Case \u2013 Black Marigolds. Final product photo coming soon.",
+  "blurb": "iPad Case in Mary's Black Marigolds design.",
+  "description": "A ipad case printed with Mary's Black Marigolds design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-marigolds-case-0-b8df5703-78af-4d20-9ec5-91ef67f1f71a.webp"
+},
+{
+  "id": "ipad-case-appaloosa-logo",
+  "name": "ASURAE Maria iPad Case \u2013 Appaloosa Logo",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria iPad Case \u2013 Appaloosa Logo. Final product photo coming soon.",
+  "blurb": "iPad Case in Mary's Appaloosa Logo design.",
+  "description": "A ipad case printed with Mary's Appaloosa Logo design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-case-0-ae4a39f4-f00b-4379-b682-2b1b7a198faf.webp"
+},
+{
+  "id": "ipad-case-appaloosa-logo-white",
+  "name": "ASURAE Maria iPad Case \u2013 Appaloosa Logo White",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria iPad Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
+  "blurb": "iPad Case in Mary's Appaloosa Logo White design.",
+  "description": "A ipad case printed with Mary's Appaloosa Logo White design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-white-0-7710068a-1b71-4580-8ab1-726192ea9778.webp"
+},
+{
+  "id": "ipad-case-coffee-lattes",
+  "name": "ASURAE Maria iPad Case \u2013 My Life Coffee My Heart Lattes",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria iPad Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
+  "blurb": "iPad Case in Mary's My Life Coffee My Heart Lattes design.",
+  "description": "A ipad case printed with Mary's My Life Coffee My Heart Lattes design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-my-life-coffee-my-heart-lattes-0-0a9c2954-0b58-4906-9dba-361d9833260c.webp"
+},
+{
+  "id": "macbook-case-daffodil-field",
+  "name": "ASURAE Maria MacBook Case \u2013 Daffodil Field",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Daffodil Field. Final product photo coming soon.",
+  "blurb": "MacBook Case in Mary's Daffodil Field design.",
+  "description": "A macbook case printed with Mary's Daffodil Field design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/daffodil-field-case.png"
+},
+{
+  "id": "macbook-case-rose-garden",
+  "name": "ASURAE Maria MacBook Case \u2013 Rose Garden",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Rose Garden. Final product photo coming soon.",
+  "blurb": "MacBook Case in Mary's Rose Garden design.",
+  "description": "A macbook case printed with Mary's Rose Garden design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/rose-garden-case.png"
+},
+{
+  "id": "macbook-case-sunflower-garden",
+  "name": "ASURAE Maria MacBook Case \u2013 Sunflower Garden",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Sunflower Garden. Final product photo coming soon.",
+  "blurb": "MacBook Case in Mary's Sunflower Garden design.",
+  "description": "A macbook case printed with Mary's Sunflower Garden design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/sunflower-garden-case.png"
+},
+{
+  "id": "macbook-case-tulip-field",
+  "name": "ASURAE Maria MacBook Case \u2013 Tulip Field",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Tulip Field. Final product photo coming soon.",
+  "blurb": "MacBook Case in Mary's Tulip Field design.",
+  "description": "A macbook case printed with Mary's Tulip Field design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/tulip-field-case.png"
+},
+{
+  "id": "macbook-case-lavender-field",
+  "name": "ASURAE Maria MacBook Case \u2013 Lavender Field",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Lavender Field. Final product photo coming soon.",
+  "blurb": "MacBook Case in Mary's Lavender Field design.",
+  "description": "A macbook case printed with Mary's Lavender Field design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/lavender-field-case.png"
+},
+{
+  "id": "macbook-case-appaloosa-meadow-golden-hour",
+  "name": "ASURAE Maria MacBook Case \u2013 Appaloosa Meadow Golden Hour",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
+  "blurb": "MacBook Case in Mary's Appaloosa Meadow Golden Hour design.",
+  "description": "A macbook case printed with Mary's Appaloosa Meadow Golden Hour design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-meadow-golden-hour-case.png"
+},
+{
+  "id": "macbook-case-appaloosa-field-blue-sky",
+  "name": "ASURAE Maria MacBook Case \u2013 Appaloosa Field Blue Sky",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
+  "blurb": "MacBook Case in Mary's Appaloosa Field Blue Sky design.",
+  "description": "A macbook case printed with Mary's Appaloosa Field Blue Sky design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-blue-sky-case.png"
+},
+{
+  "id": "macbook-case-appaloosa-field-sunset",
+  "name": "ASURAE Maria MacBook Case \u2013 Appaloosa Field Sunset",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
+  "blurb": "MacBook Case in Mary's Appaloosa Field Sunset design.",
+  "description": "A macbook case printed with Mary's Appaloosa Field Sunset design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-sunset-case.png"
+},
+{
+  "id": "macbook-case-kittens",
+  "name": "ASURAE Maria MacBook Case \u2013 Kittens",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Kittens. Final product photo coming soon.",
+  "blurb": "MacBook Case in Mary's Kittens design.",
+  "description": "A macbook case printed with Mary's Kittens design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/kittens-case.png"
+},
+{
+  "id": "macbook-case-princess",
+  "name": "ASURAE Maria MacBook Case \u2013 Princess",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Princess. Final product photo coming soon.",
+  "blurb": "MacBook Case in Mary's Princess design.",
+  "description": "A macbook case printed with Mary's Princess design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/princess-case.png"
+},
+{
+  "id": "macbook-case-clouds",
+  "name": "ASURAE Maria MacBook Case \u2013 Clouds",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Clouds. Final product photo coming soon.",
+  "blurb": "MacBook Case in Mary's Clouds design.",
+  "description": "A macbook case printed with Mary's Clouds design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/clouds-case.png"
+},
+{
+  "id": "macbook-case-snowy-owl",
+  "name": "ASURAE Maria MacBook Case \u2013 Snowy Owl",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Snowy Owl. Final product photo coming soon.",
+  "blurb": "MacBook Case in Mary's Snowy Owl design.",
+  "description": "A macbook case printed with Mary's Snowy Owl design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/snowy-owl.png"
+},
+{
+  "id": "macbook-case-winter-dream",
+  "name": "ASURAE Maria MacBook Case \u2013 Winter Dream",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Winter Dream. Final product photo coming soon.",
+  "blurb": "MacBook Case in Mary's Winter Dream design.",
+  "description": "A macbook case printed with Mary's Winter Dream design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/winter-dream-case.png"
+},
+{
+  "id": "macbook-case-midnight-dream",
+  "name": "ASURAE Maria MacBook Case \u2013 Midnight Dream",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Midnight Dream. Final product photo coming soon.",
+  "blurb": "MacBook Case in Mary's Midnight Dream design.",
+  "description": "A macbook case printed with Mary's Midnight Dream design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/midnight-dream-case.png"
+},
+{
+  "id": "macbook-case-black-hydrangea-snowball",
+  "name": "ASURAE Maria MacBook Case \u2013 Black Hydrangea Snowball",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
+  "blurb": "MacBook Case in Mary's Black Hydrangea Snowball design.",
+  "description": "A macbook case printed with Mary's Black Hydrangea Snowball design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-hydrangea-snowball-case-0-b314dc97-fe4c-4124-8614-78ef93902627.webp"
+},
+{
+  "id": "macbook-case-black-marigolds",
+  "name": "ASURAE Maria MacBook Case \u2013 Black Marigolds",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Black Marigolds. Final product photo coming soon.",
+  "blurb": "MacBook Case in Mary's Black Marigolds design.",
+  "description": "A macbook case printed with Mary's Black Marigolds design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-marigolds-case-0-b8df5703-78af-4d20-9ec5-91ef67f1f71a.webp"
+},
+{
+  "id": "macbook-case-appaloosa-logo",
+  "name": "ASURAE Maria MacBook Case \u2013 Appaloosa Logo",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Appaloosa Logo. Final product photo coming soon.",
+  "blurb": "MacBook Case in Mary's Appaloosa Logo design.",
+  "description": "A macbook case printed with Mary's Appaloosa Logo design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-case-0-ae4a39f4-f00b-4379-b682-2b1b7a198faf.webp"
+},
+{
+  "id": "macbook-case-appaloosa-logo-white",
+  "name": "ASURAE Maria MacBook Case \u2013 Appaloosa Logo White",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
+  "blurb": "MacBook Case in Mary's Appaloosa Logo White design.",
+  "description": "A macbook case printed with Mary's Appaloosa Logo White design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-white-0-7710068a-1b71-4580-8ab1-726192ea9778.webp"
+},
+{
+  "id": "macbook-case-coffee-lattes",
+  "name": "ASURAE Maria MacBook Case \u2013 My Life Coffee My Heart Lattes",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria MacBook Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
+  "blurb": "MacBook Case in Mary's My Life Coffee My Heart Lattes design.",
+  "description": "A macbook case printed with Mary's My Life Coffee My Heart Lattes design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-my-life-coffee-my-heart-lattes-0-0a9c2954-0b58-4906-9dba-361d9833260c.webp"
+},
+{
+  "id": "premium-laptop-sleeve-daffodil-field",
+  "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Daffodil Field",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Daffodil Field. Final product photo coming soon.",
+  "blurb": "Premium Laptop Sleeve in Mary's Daffodil Field design.",
+  "description": "A premium laptop sleeve printed with Mary's Daffodil Field design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/daffodil-field-case.png"
+},
+{
+  "id": "premium-laptop-sleeve-rose-garden",
+  "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Rose Garden",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Rose Garden. Final product photo coming soon.",
+  "blurb": "Premium Laptop Sleeve in Mary's Rose Garden design.",
+  "description": "A premium laptop sleeve printed with Mary's Rose Garden design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/rose-garden-case.png"
+},
+{
+  "id": "premium-laptop-sleeve-sunflower-garden",
+  "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Sunflower Garden",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Sunflower Garden. Final product photo coming soon.",
+  "blurb": "Premium Laptop Sleeve in Mary's Sunflower Garden design.",
+  "description": "A premium laptop sleeve printed with Mary's Sunflower Garden design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/sunflower-garden-case.png"
+},
+{
+  "id": "premium-laptop-sleeve-tulip-field",
+  "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Tulip Field",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Tulip Field. Final product photo coming soon.",
+  "blurb": "Premium Laptop Sleeve in Mary's Tulip Field design.",
+  "description": "A premium laptop sleeve printed with Mary's Tulip Field design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/tulip-field-case.png"
+},
+{
+  "id": "premium-laptop-sleeve-lavender-field",
+  "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Lavender Field",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Lavender Field. Final product photo coming soon.",
+  "blurb": "Premium Laptop Sleeve in Mary's Lavender Field design.",
+  "description": "A premium laptop sleeve printed with Mary's Lavender Field design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/lavender-field-case.png"
+},
+{
+  "id": "premium-laptop-sleeve-appaloosa-meadow-golden-hour",
+  "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Appaloosa Meadow Golden Hour",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
+  "blurb": "Premium Laptop Sleeve in Mary's Appaloosa Meadow Golden Hour design.",
+  "description": "A premium laptop sleeve printed with Mary's Appaloosa Meadow Golden Hour design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-meadow-golden-hour-case.png"
+},
+{
+  "id": "premium-laptop-sleeve-appaloosa-field-blue-sky",
+  "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Appaloosa Field Blue Sky",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
+  "blurb": "Premium Laptop Sleeve in Mary's Appaloosa Field Blue Sky design.",
+  "description": "A premium laptop sleeve printed with Mary's Appaloosa Field Blue Sky design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-blue-sky-case.png"
+},
+{
+  "id": "premium-laptop-sleeve-appaloosa-field-sunset",
+  "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Appaloosa Field Sunset",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
+  "blurb": "Premium Laptop Sleeve in Mary's Appaloosa Field Sunset design.",
+  "description": "A premium laptop sleeve printed with Mary's Appaloosa Field Sunset design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-sunset-case.png"
+},
+{
+  "id": "premium-laptop-sleeve-kittens",
+  "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Kittens",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Kittens. Final product photo coming soon.",
+  "blurb": "Premium Laptop Sleeve in Mary's Kittens design.",
+  "description": "A premium laptop sleeve printed with Mary's Kittens design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/kittens-case.png"
+},
+{
+  "id": "premium-laptop-sleeve-princess",
+  "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Princess",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Princess. Final product photo coming soon.",
+  "blurb": "Premium Laptop Sleeve in Mary's Princess design.",
+  "description": "A premium laptop sleeve printed with Mary's Princess design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/princess-case.png"
+},
+{
+  "id": "premium-laptop-sleeve-clouds",
+  "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Clouds",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Clouds. Final product photo coming soon.",
+  "blurb": "Premium Laptop Sleeve in Mary's Clouds design.",
+  "description": "A premium laptop sleeve printed with Mary's Clouds design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/clouds-case.png"
+},
+{
+  "id": "premium-laptop-sleeve-snowy-owl",
+  "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Snowy Owl",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Snowy Owl. Final product photo coming soon.",
+  "blurb": "Premium Laptop Sleeve in Mary's Snowy Owl design.",
+  "description": "A premium laptop sleeve printed with Mary's Snowy Owl design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/snowy-owl.png"
+},
+{
+  "id": "premium-laptop-sleeve-winter-dream",
+  "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Winter Dream",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Winter Dream. Final product photo coming soon.",
+  "blurb": "Premium Laptop Sleeve in Mary's Winter Dream design.",
+  "description": "A premium laptop sleeve printed with Mary's Winter Dream design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/winter-dream-case.png"
+},
+{
+  "id": "premium-laptop-sleeve-midnight-dream",
+  "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Midnight Dream",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Midnight Dream. Final product photo coming soon.",
+  "blurb": "Premium Laptop Sleeve in Mary's Midnight Dream design.",
+  "description": "A premium laptop sleeve printed with Mary's Midnight Dream design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/midnight-dream-case.png"
+},
+{
+  "id": "premium-laptop-sleeve-black-hydrangea-snowball",
+  "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Black Hydrangea Snowball",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
+  "blurb": "Premium Laptop Sleeve in Mary's Black Hydrangea Snowball design.",
+  "description": "A premium laptop sleeve printed with Mary's Black Hydrangea Snowball design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-hydrangea-snowball-case-0-b314dc97-fe4c-4124-8614-78ef93902627.webp"
+},
+{
+  "id": "premium-laptop-sleeve-black-marigolds",
+  "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Black Marigolds",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Black Marigolds. Final product photo coming soon.",
+  "blurb": "Premium Laptop Sleeve in Mary's Black Marigolds design.",
+  "description": "A premium laptop sleeve printed with Mary's Black Marigolds design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-marigolds-case-0-b8df5703-78af-4d20-9ec5-91ef67f1f71a.webp"
+},
+{
+  "id": "premium-laptop-sleeve-appaloosa-logo",
+  "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Appaloosa Logo",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Appaloosa Logo. Final product photo coming soon.",
+  "blurb": "Premium Laptop Sleeve in Mary's Appaloosa Logo design.",
+  "description": "A premium laptop sleeve printed with Mary's Appaloosa Logo design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-case-0-ae4a39f4-f00b-4379-b682-2b1b7a198faf.webp"
+},
+{
+  "id": "premium-laptop-sleeve-appaloosa-logo-white",
+  "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Appaloosa Logo White",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Appaloosa Logo White. Final product photo coming soon.",
+  "blurb": "Premium Laptop Sleeve in Mary's Appaloosa Logo White design.",
+  "description": "A premium laptop sleeve printed with Mary's Appaloosa Logo White design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-white-0-7710068a-1b71-4580-8ab1-726192ea9778.webp"
+},
+{
+  "id": "premium-laptop-sleeve-coffee-lattes",
+  "name": "ASURAE Maria Premium Laptop Sleeve \u2013 My Life Coffee My Heart Lattes",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
+  "blurb": "Premium Laptop Sleeve in Mary's My Life Coffee My Heart Lattes design.",
+  "description": "A premium laptop sleeve printed with Mary's My Life Coffee My Heart Lattes design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-my-life-coffee-my-heart-lattes-0-0a9c2954-0b58-4906-9dba-361d9833260c.webp"
+},
+{
+  "id": "kindle-case-daffodil-field",
+  "name": "ASURAE Maria Kindle Case \u2013 Daffodil Field",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Daffodil Field. Final product photo coming soon.",
+  "blurb": "Kindle Case in Mary's Daffodil Field design.",
+  "description": "A kindle case printed with Mary's Daffodil Field design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/daffodil-field-case.png"
+},
+{
+  "id": "kindle-case-rose-garden",
+  "name": "ASURAE Maria Kindle Case \u2013 Rose Garden",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Rose Garden. Final product photo coming soon.",
+  "blurb": "Kindle Case in Mary's Rose Garden design.",
+  "description": "A kindle case printed with Mary's Rose Garden design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/rose-garden-case.png"
+},
+{
+  "id": "kindle-case-sunflower-garden",
+  "name": "ASURAE Maria Kindle Case \u2013 Sunflower Garden",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Sunflower Garden. Final product photo coming soon.",
+  "blurb": "Kindle Case in Mary's Sunflower Garden design.",
+  "description": "A kindle case printed with Mary's Sunflower Garden design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/sunflower-garden-case.png"
+},
+{
+  "id": "kindle-case-tulip-field",
+  "name": "ASURAE Maria Kindle Case \u2013 Tulip Field",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Tulip Field. Final product photo coming soon.",
+  "blurb": "Kindle Case in Mary's Tulip Field design.",
+  "description": "A kindle case printed with Mary's Tulip Field design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/tulip-field-case.png"
+},
+{
+  "id": "kindle-case-lavender-field",
+  "name": "ASURAE Maria Kindle Case \u2013 Lavender Field",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Lavender Field. Final product photo coming soon.",
+  "blurb": "Kindle Case in Mary's Lavender Field design.",
+  "description": "A kindle case printed with Mary's Lavender Field design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/lavender-field-case.png"
+},
+{
+  "id": "kindle-case-appaloosa-meadow-golden-hour",
+  "name": "ASURAE Maria Kindle Case \u2013 Appaloosa Meadow Golden Hour",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
+  "blurb": "Kindle Case in Mary's Appaloosa Meadow Golden Hour design.",
+  "description": "A kindle case printed with Mary's Appaloosa Meadow Golden Hour design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-meadow-golden-hour-case.png"
+},
+{
+  "id": "kindle-case-appaloosa-field-blue-sky",
+  "name": "ASURAE Maria Kindle Case \u2013 Appaloosa Field Blue Sky",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
+  "blurb": "Kindle Case in Mary's Appaloosa Field Blue Sky design.",
+  "description": "A kindle case printed with Mary's Appaloosa Field Blue Sky design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-blue-sky-case.png"
+},
+{
+  "id": "kindle-case-appaloosa-field-sunset",
+  "name": "ASURAE Maria Kindle Case \u2013 Appaloosa Field Sunset",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
+  "blurb": "Kindle Case in Mary's Appaloosa Field Sunset design.",
+  "description": "A kindle case printed with Mary's Appaloosa Field Sunset design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-sunset-case.png"
+},
+{
+  "id": "kindle-case-kittens",
+  "name": "ASURAE Maria Kindle Case \u2013 Kittens",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Kittens. Final product photo coming soon.",
+  "blurb": "Kindle Case in Mary's Kittens design.",
+  "description": "A kindle case printed with Mary's Kittens design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/kittens-case.png"
+},
+{
+  "id": "kindle-case-princess",
+  "name": "ASURAE Maria Kindle Case \u2013 Princess",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Princess. Final product photo coming soon.",
+  "blurb": "Kindle Case in Mary's Princess design.",
+  "description": "A kindle case printed with Mary's Princess design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/princess-case.png"
+},
+{
+  "id": "kindle-case-clouds",
+  "name": "ASURAE Maria Kindle Case \u2013 Clouds",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Clouds. Final product photo coming soon.",
+  "blurb": "Kindle Case in Mary's Clouds design.",
+  "description": "A kindle case printed with Mary's Clouds design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/clouds-case.png"
+},
+{
+  "id": "kindle-case-snowy-owl",
+  "name": "ASURAE Maria Kindle Case \u2013 Snowy Owl",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Snowy Owl. Final product photo coming soon.",
+  "blurb": "Kindle Case in Mary's Snowy Owl design.",
+  "description": "A kindle case printed with Mary's Snowy Owl design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/snowy-owl.png"
+},
+{
+  "id": "kindle-case-winter-dream",
+  "name": "ASURAE Maria Kindle Case \u2013 Winter Dream",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Winter Dream. Final product photo coming soon.",
+  "blurb": "Kindle Case in Mary's Winter Dream design.",
+  "description": "A kindle case printed with Mary's Winter Dream design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/winter-dream-case.png"
+},
+{
+  "id": "kindle-case-midnight-dream",
+  "name": "ASURAE Maria Kindle Case \u2013 Midnight Dream",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Midnight Dream. Final product photo coming soon.",
+  "blurb": "Kindle Case in Mary's Midnight Dream design.",
+  "description": "A kindle case printed with Mary's Midnight Dream design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/midnight-dream-case.png"
+},
+{
+  "id": "kindle-case-black-hydrangea-snowball",
+  "name": "ASURAE Maria Kindle Case \u2013 Black Hydrangea Snowball",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
+  "blurb": "Kindle Case in Mary's Black Hydrangea Snowball design.",
+  "description": "A kindle case printed with Mary's Black Hydrangea Snowball design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-hydrangea-snowball-case-0-b314dc97-fe4c-4124-8614-78ef93902627.webp"
+},
+{
+  "id": "kindle-case-black-marigolds",
+  "name": "ASURAE Maria Kindle Case \u2013 Black Marigolds",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Black Marigolds. Final product photo coming soon.",
+  "blurb": "Kindle Case in Mary's Black Marigolds design.",
+  "description": "A kindle case printed with Mary's Black Marigolds design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-marigolds-case-0-b8df5703-78af-4d20-9ec5-91ef67f1f71a.webp"
+},
+{
+  "id": "kindle-case-appaloosa-logo",
+  "name": "ASURAE Maria Kindle Case \u2013 Appaloosa Logo",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Appaloosa Logo. Final product photo coming soon.",
+  "blurb": "Kindle Case in Mary's Appaloosa Logo design.",
+  "description": "A kindle case printed with Mary's Appaloosa Logo design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-case-0-ae4a39f4-f00b-4379-b682-2b1b7a198faf.webp"
+},
+{
+  "id": "kindle-case-appaloosa-logo-white",
+  "name": "ASURAE Maria Kindle Case \u2013 Appaloosa Logo White",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
+  "blurb": "Kindle Case in Mary's Appaloosa Logo White design.",
+  "description": "A kindle case printed with Mary's Appaloosa Logo White design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-white-0-7710068a-1b71-4580-8ab1-726192ea9778.webp"
+},
+{
+  "id": "kindle-case-coffee-lattes",
+  "name": "ASURAE Maria Kindle Case \u2013 My Life Coffee My Heart Lattes",
+  "category": "home",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Kindle Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
+  "blurb": "Kindle Case in Mary's My Life Coffee My Heart Lattes design.",
+  "description": "A kindle case printed with Mary's My Life Coffee My Heart Lattes design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-my-life-coffee-my-heart-lattes-0-0a9c2954-0b58-4906-9dba-361d9833260c.webp"
+},
+{
+  "id": "airpods-tough-case-daffodil-field",
+  "name": "ASURAE Maria AirPods Tough Case \u2013 Daffodil Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Daffodil Field. Final product photo coming soon.",
+  "blurb": "AirPods Tough Case in Mary's Daffodil Field design.",
+  "description": "A airpods tough case printed with Mary's Daffodil Field design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/daffodil-field-case.png"
+},
+{
+  "id": "airpods-tough-case-rose-garden",
+  "name": "ASURAE Maria AirPods Tough Case \u2013 Rose Garden",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Rose Garden. Final product photo coming soon.",
+  "blurb": "AirPods Tough Case in Mary's Rose Garden design.",
+  "description": "A airpods tough case printed with Mary's Rose Garden design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/rose-garden-case.png"
+},
+{
+  "id": "airpods-tough-case-sunflower-garden",
+  "name": "ASURAE Maria AirPods Tough Case \u2013 Sunflower Garden",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Sunflower Garden. Final product photo coming soon.",
+  "blurb": "AirPods Tough Case in Mary's Sunflower Garden design.",
+  "description": "A airpods tough case printed with Mary's Sunflower Garden design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/sunflower-garden-case.png"
+},
+{
+  "id": "airpods-tough-case-tulip-field",
+  "name": "ASURAE Maria AirPods Tough Case \u2013 Tulip Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Tulip Field. Final product photo coming soon.",
+  "blurb": "AirPods Tough Case in Mary's Tulip Field design.",
+  "description": "A airpods tough case printed with Mary's Tulip Field design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/tulip-field-case.png"
+},
+{
+  "id": "airpods-tough-case-lavender-field",
+  "name": "ASURAE Maria AirPods Tough Case \u2013 Lavender Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Lavender Field. Final product photo coming soon.",
+  "blurb": "AirPods Tough Case in Mary's Lavender Field design.",
+  "description": "A airpods tough case printed with Mary's Lavender Field design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/lavender-field-case.png"
+},
+{
+  "id": "airpods-tough-case-appaloosa-meadow-golden-hour",
+  "name": "ASURAE Maria AirPods Tough Case \u2013 Appaloosa Meadow Golden Hour",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
+  "blurb": "AirPods Tough Case in Mary's Appaloosa Meadow Golden Hour design.",
+  "description": "A airpods tough case printed with Mary's Appaloosa Meadow Golden Hour design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-meadow-golden-hour-case.png"
+},
+{
+  "id": "airpods-tough-case-appaloosa-field-blue-sky",
+  "name": "ASURAE Maria AirPods Tough Case \u2013 Appaloosa Field Blue Sky",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
+  "blurb": "AirPods Tough Case in Mary's Appaloosa Field Blue Sky design.",
+  "description": "A airpods tough case printed with Mary's Appaloosa Field Blue Sky design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-blue-sky-case.png"
+},
+{
+  "id": "airpods-tough-case-appaloosa-field-sunset",
+  "name": "ASURAE Maria AirPods Tough Case \u2013 Appaloosa Field Sunset",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
+  "blurb": "AirPods Tough Case in Mary's Appaloosa Field Sunset design.",
+  "description": "A airpods tough case printed with Mary's Appaloosa Field Sunset design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-sunset-case.png"
+},
+{
+  "id": "airpods-tough-case-kittens",
+  "name": "ASURAE Maria AirPods Tough Case \u2013 Kittens",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Kittens. Final product photo coming soon.",
+  "blurb": "AirPods Tough Case in Mary's Kittens design.",
+  "description": "A airpods tough case printed with Mary's Kittens design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/kittens-case.png"
+},
+{
+  "id": "airpods-tough-case-princess",
+  "name": "ASURAE Maria AirPods Tough Case \u2013 Princess",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Princess. Final product photo coming soon.",
+  "blurb": "AirPods Tough Case in Mary's Princess design.",
+  "description": "A airpods tough case printed with Mary's Princess design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/princess-case.png"
+},
+{
+  "id": "airpods-tough-case-clouds",
+  "name": "ASURAE Maria AirPods Tough Case \u2013 Clouds",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Clouds. Final product photo coming soon.",
+  "blurb": "AirPods Tough Case in Mary's Clouds design.",
+  "description": "A airpods tough case printed with Mary's Clouds design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/clouds-case.png"
+},
+{
+  "id": "airpods-tough-case-snowy-owl",
+  "name": "ASURAE Maria AirPods Tough Case \u2013 Snowy Owl",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Snowy Owl. Final product photo coming soon.",
+  "blurb": "AirPods Tough Case in Mary's Snowy Owl design.",
+  "description": "A airpods tough case printed with Mary's Snowy Owl design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/snowy-owl.png"
+},
+{
+  "id": "airpods-tough-case-winter-dream",
+  "name": "ASURAE Maria AirPods Tough Case \u2013 Winter Dream",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Winter Dream. Final product photo coming soon.",
+  "blurb": "AirPods Tough Case in Mary's Winter Dream design.",
+  "description": "A airpods tough case printed with Mary's Winter Dream design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/winter-dream-case.png"
+},
+{
+  "id": "airpods-tough-case-midnight-dream",
+  "name": "ASURAE Maria AirPods Tough Case \u2013 Midnight Dream",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Midnight Dream. Final product photo coming soon.",
+  "blurb": "AirPods Tough Case in Mary's Midnight Dream design.",
+  "description": "A airpods tough case printed with Mary's Midnight Dream design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/midnight-dream-case.png"
+},
+{
+  "id": "airpods-tough-case-black-hydrangea-snowball",
+  "name": "ASURAE Maria AirPods Tough Case \u2013 Black Hydrangea Snowball",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
+  "blurb": "AirPods Tough Case in Mary's Black Hydrangea Snowball design.",
+  "description": "A airpods tough case printed with Mary's Black Hydrangea Snowball design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-hydrangea-snowball-case-0-b314dc97-fe4c-4124-8614-78ef93902627.webp"
+},
+{
+  "id": "airpods-tough-case-black-marigolds",
+  "name": "ASURAE Maria AirPods Tough Case \u2013 Black Marigolds",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Black Marigolds. Final product photo coming soon.",
+  "blurb": "AirPods Tough Case in Mary's Black Marigolds design.",
+  "description": "A airpods tough case printed with Mary's Black Marigolds design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-marigolds-case-0-b8df5703-78af-4d20-9ec5-91ef67f1f71a.webp"
+},
+{
+  "id": "airpods-tough-case-appaloosa-logo",
+  "name": "ASURAE Maria AirPods Tough Case \u2013 Appaloosa Logo",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Appaloosa Logo. Final product photo coming soon.",
+  "blurb": "AirPods Tough Case in Mary's Appaloosa Logo design.",
+  "description": "A airpods tough case printed with Mary's Appaloosa Logo design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-case-0-ae4a39f4-f00b-4379-b682-2b1b7a198faf.webp"
+},
+{
+  "id": "airpods-tough-case-appaloosa-logo-white",
+  "name": "ASURAE Maria AirPods Tough Case \u2013 Appaloosa Logo White",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
+  "blurb": "AirPods Tough Case in Mary's Appaloosa Logo White design.",
+  "description": "A airpods tough case printed with Mary's Appaloosa Logo White design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-white-0-7710068a-1b71-4580-8ab1-726192ea9778.webp"
+},
+{
+  "id": "airpods-tough-case-coffee-lattes",
+  "name": "ASURAE Maria AirPods Tough Case \u2013 My Life Coffee My Heart Lattes",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
+  "blurb": "AirPods Tough Case in Mary's My Life Coffee My Heart Lattes design.",
+  "description": "A airpods tough case printed with Mary's My Life Coffee My Heart Lattes design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-my-life-coffee-my-heart-lattes-0-0a9c2954-0b58-4906-9dba-361d9833260c.webp"
+},
+{
+  "id": "airpods-max-tough-case-daffodil-field",
+  "name": "ASURAE Maria AirPods Max Tough Case \u2013 Daffodil Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Daffodil Field. Final product photo coming soon.",
+  "blurb": "AirPods Max Tough Case in Mary's Daffodil Field design.",
+  "description": "A airpods max tough case printed with Mary's Daffodil Field design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/daffodil-field-case.png"
+},
+{
+  "id": "airpods-max-tough-case-rose-garden",
+  "name": "ASURAE Maria AirPods Max Tough Case \u2013 Rose Garden",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Rose Garden. Final product photo coming soon.",
+  "blurb": "AirPods Max Tough Case in Mary's Rose Garden design.",
+  "description": "A airpods max tough case printed with Mary's Rose Garden design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/rose-garden-case.png"
+},
+{
+  "id": "airpods-max-tough-case-sunflower-garden",
+  "name": "ASURAE Maria AirPods Max Tough Case \u2013 Sunflower Garden",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Sunflower Garden. Final product photo coming soon.",
+  "blurb": "AirPods Max Tough Case in Mary's Sunflower Garden design.",
+  "description": "A airpods max tough case printed with Mary's Sunflower Garden design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/sunflower-garden-case.png"
+},
+{
+  "id": "airpods-max-tough-case-tulip-field",
+  "name": "ASURAE Maria AirPods Max Tough Case \u2013 Tulip Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Tulip Field. Final product photo coming soon.",
+  "blurb": "AirPods Max Tough Case in Mary's Tulip Field design.",
+  "description": "A airpods max tough case printed with Mary's Tulip Field design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/tulip-field-case.png"
+},
+{
+  "id": "airpods-max-tough-case-lavender-field",
+  "name": "ASURAE Maria AirPods Max Tough Case \u2013 Lavender Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Lavender Field. Final product photo coming soon.",
+  "blurb": "AirPods Max Tough Case in Mary's Lavender Field design.",
+  "description": "A airpods max tough case printed with Mary's Lavender Field design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/lavender-field-case.png"
+},
+{
+  "id": "airpods-max-tough-case-appaloosa-meadow-golden-hour",
+  "name": "ASURAE Maria AirPods Max Tough Case \u2013 Appaloosa Meadow Golden Hour",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
+  "blurb": "AirPods Max Tough Case in Mary's Appaloosa Meadow Golden Hour design.",
+  "description": "A airpods max tough case printed with Mary's Appaloosa Meadow Golden Hour design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-meadow-golden-hour-case.png"
+},
+{
+  "id": "airpods-max-tough-case-appaloosa-field-blue-sky",
+  "name": "ASURAE Maria AirPods Max Tough Case \u2013 Appaloosa Field Blue Sky",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
+  "blurb": "AirPods Max Tough Case in Mary's Appaloosa Field Blue Sky design.",
+  "description": "A airpods max tough case printed with Mary's Appaloosa Field Blue Sky design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-blue-sky-case.png"
+},
+{
+  "id": "airpods-max-tough-case-appaloosa-field-sunset",
+  "name": "ASURAE Maria AirPods Max Tough Case \u2013 Appaloosa Field Sunset",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
+  "blurb": "AirPods Max Tough Case in Mary's Appaloosa Field Sunset design.",
+  "description": "A airpods max tough case printed with Mary's Appaloosa Field Sunset design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-sunset-case.png"
+},
+{
+  "id": "airpods-max-tough-case-kittens",
+  "name": "ASURAE Maria AirPods Max Tough Case \u2013 Kittens",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Kittens. Final product photo coming soon.",
+  "blurb": "AirPods Max Tough Case in Mary's Kittens design.",
+  "description": "A airpods max tough case printed with Mary's Kittens design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/kittens-case.png"
+},
+{
+  "id": "airpods-max-tough-case-princess",
+  "name": "ASURAE Maria AirPods Max Tough Case \u2013 Princess",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Princess. Final product photo coming soon.",
+  "blurb": "AirPods Max Tough Case in Mary's Princess design.",
+  "description": "A airpods max tough case printed with Mary's Princess design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/princess-case.png"
+},
+{
+  "id": "airpods-max-tough-case-clouds",
+  "name": "ASURAE Maria AirPods Max Tough Case \u2013 Clouds",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Clouds. Final product photo coming soon.",
+  "blurb": "AirPods Max Tough Case in Mary's Clouds design.",
+  "description": "A airpods max tough case printed with Mary's Clouds design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/clouds-case.png"
+},
+{
+  "id": "airpods-max-tough-case-snowy-owl",
+  "name": "ASURAE Maria AirPods Max Tough Case \u2013 Snowy Owl",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Snowy Owl. Final product photo coming soon.",
+  "blurb": "AirPods Max Tough Case in Mary's Snowy Owl design.",
+  "description": "A airpods max tough case printed with Mary's Snowy Owl design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/snowy-owl.png"
+},
+{
+  "id": "airpods-max-tough-case-winter-dream",
+  "name": "ASURAE Maria AirPods Max Tough Case \u2013 Winter Dream",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Winter Dream. Final product photo coming soon.",
+  "blurb": "AirPods Max Tough Case in Mary's Winter Dream design.",
+  "description": "A airpods max tough case printed with Mary's Winter Dream design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/winter-dream-case.png"
+},
+{
+  "id": "airpods-max-tough-case-midnight-dream",
+  "name": "ASURAE Maria AirPods Max Tough Case \u2013 Midnight Dream",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Midnight Dream. Final product photo coming soon.",
+  "blurb": "AirPods Max Tough Case in Mary's Midnight Dream design.",
+  "description": "A airpods max tough case printed with Mary's Midnight Dream design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/midnight-dream-case.png"
+},
+{
+  "id": "airpods-max-tough-case-black-hydrangea-snowball",
+  "name": "ASURAE Maria AirPods Max Tough Case \u2013 Black Hydrangea Snowball",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
+  "blurb": "AirPods Max Tough Case in Mary's Black Hydrangea Snowball design.",
+  "description": "A airpods max tough case printed with Mary's Black Hydrangea Snowball design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-hydrangea-snowball-case-0-b314dc97-fe4c-4124-8614-78ef93902627.webp"
+},
+{
+  "id": "airpods-max-tough-case-black-marigolds",
+  "name": "ASURAE Maria AirPods Max Tough Case \u2013 Black Marigolds",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Black Marigolds. Final product photo coming soon.",
+  "blurb": "AirPods Max Tough Case in Mary's Black Marigolds design.",
+  "description": "A airpods max tough case printed with Mary's Black Marigolds design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-marigolds-case-0-b8df5703-78af-4d20-9ec5-91ef67f1f71a.webp"
+},
+{
+  "id": "airpods-max-tough-case-appaloosa-logo",
+  "name": "ASURAE Maria AirPods Max Tough Case \u2013 Appaloosa Logo",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Appaloosa Logo. Final product photo coming soon.",
+  "blurb": "AirPods Max Tough Case in Mary's Appaloosa Logo design.",
+  "description": "A airpods max tough case printed with Mary's Appaloosa Logo design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-case-0-ae4a39f4-f00b-4379-b682-2b1b7a198faf.webp"
+},
+{
+  "id": "airpods-max-tough-case-appaloosa-logo-white",
+  "name": "ASURAE Maria AirPods Max Tough Case \u2013 Appaloosa Logo White",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
+  "blurb": "AirPods Max Tough Case in Mary's Appaloosa Logo White design.",
+  "description": "A airpods max tough case printed with Mary's Appaloosa Logo White design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-white-0-7710068a-1b71-4580-8ab1-726192ea9778.webp"
+},
+{
+  "id": "airpods-max-tough-case-coffee-lattes",
+  "name": "ASURAE Maria AirPods Max Tough Case \u2013 My Life Coffee My Heart Lattes",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
+  "blurb": "AirPods Max Tough Case in Mary's My Life Coffee My Heart Lattes design.",
+  "description": "A airpods max tough case printed with Mary's My Life Coffee My Heart Lattes design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-my-life-coffee-my-heart-lattes-0-0a9c2954-0b58-4906-9dba-361d9833260c.webp"
+},
+{
+  "id": "samsung-buds-tough-case-daffodil-field",
+  "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Daffodil Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Daffodil Field. Final product photo coming soon.",
+  "blurb": "Samsung Buds Tough Case in Mary's Daffodil Field design.",
+  "description": "A samsung buds tough case printed with Mary's Daffodil Field design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/daffodil-field-case.png"
+},
+{
+  "id": "samsung-buds-tough-case-rose-garden",
+  "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Rose Garden",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Rose Garden. Final product photo coming soon.",
+  "blurb": "Samsung Buds Tough Case in Mary's Rose Garden design.",
+  "description": "A samsung buds tough case printed with Mary's Rose Garden design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/rose-garden-case.png"
+},
+{
+  "id": "samsung-buds-tough-case-sunflower-garden",
+  "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Sunflower Garden",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Sunflower Garden. Final product photo coming soon.",
+  "blurb": "Samsung Buds Tough Case in Mary's Sunflower Garden design.",
+  "description": "A samsung buds tough case printed with Mary's Sunflower Garden design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/sunflower-garden-case.png"
+},
+{
+  "id": "samsung-buds-tough-case-tulip-field",
+  "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Tulip Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Tulip Field. Final product photo coming soon.",
+  "blurb": "Samsung Buds Tough Case in Mary's Tulip Field design.",
+  "description": "A samsung buds tough case printed with Mary's Tulip Field design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/tulip-field-case.png"
+},
+{
+  "id": "samsung-buds-tough-case-lavender-field",
+  "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Lavender Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Lavender Field. Final product photo coming soon.",
+  "blurb": "Samsung Buds Tough Case in Mary's Lavender Field design.",
+  "description": "A samsung buds tough case printed with Mary's Lavender Field design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/lavender-field-case.png"
+},
+{
+  "id": "samsung-buds-tough-case-appaloosa-meadow-golden-hour",
+  "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Appaloosa Meadow Golden Hour",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
+  "blurb": "Samsung Buds Tough Case in Mary's Appaloosa Meadow Golden Hour design.",
+  "description": "A samsung buds tough case printed with Mary's Appaloosa Meadow Golden Hour design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-meadow-golden-hour-case.png"
+},
+{
+  "id": "samsung-buds-tough-case-appaloosa-field-blue-sky",
+  "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Appaloosa Field Blue Sky",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
+  "blurb": "Samsung Buds Tough Case in Mary's Appaloosa Field Blue Sky design.",
+  "description": "A samsung buds tough case printed with Mary's Appaloosa Field Blue Sky design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-blue-sky-case.png"
+},
+{
+  "id": "samsung-buds-tough-case-appaloosa-field-sunset",
+  "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Appaloosa Field Sunset",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
+  "blurb": "Samsung Buds Tough Case in Mary's Appaloosa Field Sunset design.",
+  "description": "A samsung buds tough case printed with Mary's Appaloosa Field Sunset design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-sunset-case.png"
+},
+{
+  "id": "samsung-buds-tough-case-kittens",
+  "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Kittens",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Kittens. Final product photo coming soon.",
+  "blurb": "Samsung Buds Tough Case in Mary's Kittens design.",
+  "description": "A samsung buds tough case printed with Mary's Kittens design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/kittens-case.png"
+},
+{
+  "id": "samsung-buds-tough-case-princess",
+  "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Princess",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Princess. Final product photo coming soon.",
+  "blurb": "Samsung Buds Tough Case in Mary's Princess design.",
+  "description": "A samsung buds tough case printed with Mary's Princess design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/princess-case.png"
+},
+{
+  "id": "samsung-buds-tough-case-clouds",
+  "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Clouds",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Clouds. Final product photo coming soon.",
+  "blurb": "Samsung Buds Tough Case in Mary's Clouds design.",
+  "description": "A samsung buds tough case printed with Mary's Clouds design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/clouds-case.png"
+},
+{
+  "id": "samsung-buds-tough-case-snowy-owl",
+  "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Snowy Owl",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Snowy Owl. Final product photo coming soon.",
+  "blurb": "Samsung Buds Tough Case in Mary's Snowy Owl design.",
+  "description": "A samsung buds tough case printed with Mary's Snowy Owl design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/snowy-owl.png"
+},
+{
+  "id": "samsung-buds-tough-case-winter-dream",
+  "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Winter Dream",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Winter Dream. Final product photo coming soon.",
+  "blurb": "Samsung Buds Tough Case in Mary's Winter Dream design.",
+  "description": "A samsung buds tough case printed with Mary's Winter Dream design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/winter-dream-case.png"
+},
+{
+  "id": "samsung-buds-tough-case-midnight-dream",
+  "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Midnight Dream",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Midnight Dream. Final product photo coming soon.",
+  "blurb": "Samsung Buds Tough Case in Mary's Midnight Dream design.",
+  "description": "A samsung buds tough case printed with Mary's Midnight Dream design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/midnight-dream-case.png"
+},
+{
+  "id": "samsung-buds-tough-case-black-hydrangea-snowball",
+  "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Black Hydrangea Snowball",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
+  "blurb": "Samsung Buds Tough Case in Mary's Black Hydrangea Snowball design.",
+  "description": "A samsung buds tough case printed with Mary's Black Hydrangea Snowball design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-hydrangea-snowball-case-0-b314dc97-fe4c-4124-8614-78ef93902627.webp"
+},
+{
+  "id": "samsung-buds-tough-case-black-marigolds",
+  "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Black Marigolds",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Black Marigolds. Final product photo coming soon.",
+  "blurb": "Samsung Buds Tough Case in Mary's Black Marigolds design.",
+  "description": "A samsung buds tough case printed with Mary's Black Marigolds design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-marigolds-case-0-b8df5703-78af-4d20-9ec5-91ef67f1f71a.webp"
+},
+{
+  "id": "samsung-buds-tough-case-appaloosa-logo",
+  "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Appaloosa Logo",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Appaloosa Logo. Final product photo coming soon.",
+  "blurb": "Samsung Buds Tough Case in Mary's Appaloosa Logo design.",
+  "description": "A samsung buds tough case printed with Mary's Appaloosa Logo design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-case-0-ae4a39f4-f00b-4379-b682-2b1b7a198faf.webp"
+},
+{
+  "id": "samsung-buds-tough-case-appaloosa-logo-white",
+  "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Appaloosa Logo White",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
+  "blurb": "Samsung Buds Tough Case in Mary's Appaloosa Logo White design.",
+  "description": "A samsung buds tough case printed with Mary's Appaloosa Logo White design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-white-0-7710068a-1b71-4580-8ab1-726192ea9778.webp"
+},
+{
+  "id": "samsung-buds-tough-case-coffee-lattes",
+  "name": "ASURAE Maria Samsung Buds Tough Case \u2013 My Life Coffee My Heart Lattes",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
+  "blurb": "Samsung Buds Tough Case in Mary's My Life Coffee My Heart Lattes design.",
+  "description": "A samsung buds tough case printed with Mary's My Life Coffee My Heart Lattes design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-my-life-coffee-my-heart-lattes-0-0a9c2954-0b58-4906-9dba-361d9833260c.webp"
+},
+{
+  "id": "pixel-buds-tough-case-daffodil-field",
+  "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Daffodil Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Daffodil Field. Final product photo coming soon.",
+  "blurb": "Google Pixel Buds Tough Case in Mary's Daffodil Field design.",
+  "description": "A google pixel buds tough case printed with Mary's Daffodil Field design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/daffodil-field-case.png"
+},
+{
+  "id": "pixel-buds-tough-case-rose-garden",
+  "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Rose Garden",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Rose Garden. Final product photo coming soon.",
+  "blurb": "Google Pixel Buds Tough Case in Mary's Rose Garden design.",
+  "description": "A google pixel buds tough case printed with Mary's Rose Garden design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/rose-garden-case.png"
+},
+{
+  "id": "pixel-buds-tough-case-sunflower-garden",
+  "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Sunflower Garden",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Sunflower Garden. Final product photo coming soon.",
+  "blurb": "Google Pixel Buds Tough Case in Mary's Sunflower Garden design.",
+  "description": "A google pixel buds tough case printed with Mary's Sunflower Garden design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/sunflower-garden-case.png"
+},
+{
+  "id": "pixel-buds-tough-case-tulip-field",
+  "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Tulip Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Tulip Field. Final product photo coming soon.",
+  "blurb": "Google Pixel Buds Tough Case in Mary's Tulip Field design.",
+  "description": "A google pixel buds tough case printed with Mary's Tulip Field design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/tulip-field-case.png"
+},
+{
+  "id": "pixel-buds-tough-case-lavender-field",
+  "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Lavender Field",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Lavender Field. Final product photo coming soon.",
+  "blurb": "Google Pixel Buds Tough Case in Mary's Lavender Field design.",
+  "description": "A google pixel buds tough case printed with Mary's Lavender Field design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/lavender-field-case.png"
+},
+{
+  "id": "pixel-buds-tough-case-appaloosa-meadow-golden-hour",
+  "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Appaloosa Meadow Golden Hour",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
+  "blurb": "Google Pixel Buds Tough Case in Mary's Appaloosa Meadow Golden Hour design.",
+  "description": "A google pixel buds tough case printed with Mary's Appaloosa Meadow Golden Hour design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-meadow-golden-hour-case.png"
+},
+{
+  "id": "pixel-buds-tough-case-appaloosa-field-blue-sky",
+  "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Appaloosa Field Blue Sky",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
+  "blurb": "Google Pixel Buds Tough Case in Mary's Appaloosa Field Blue Sky design.",
+  "description": "A google pixel buds tough case printed with Mary's Appaloosa Field Blue Sky design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-blue-sky-case.png"
+},
+{
+  "id": "pixel-buds-tough-case-appaloosa-field-sunset",
+  "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Appaloosa Field Sunset",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
+  "blurb": "Google Pixel Buds Tough Case in Mary's Appaloosa Field Sunset design.",
+  "description": "A google pixel buds tough case printed with Mary's Appaloosa Field Sunset design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/appaloosa-field-sunset-case.png"
+},
+{
+  "id": "pixel-buds-tough-case-kittens",
+  "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Kittens",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Kittens. Final product photo coming soon.",
+  "blurb": "Google Pixel Buds Tough Case in Mary's Kittens design.",
+  "description": "A google pixel buds tough case printed with Mary's Kittens design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/kittens-case.png"
+},
+{
+  "id": "pixel-buds-tough-case-princess",
+  "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Princess",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Princess. Final product photo coming soon.",
+  "blurb": "Google Pixel Buds Tough Case in Mary's Princess design.",
+  "description": "A google pixel buds tough case printed with Mary's Princess design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/princess-case.png"
+},
+{
+  "id": "pixel-buds-tough-case-clouds",
+  "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Clouds",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Clouds. Final product photo coming soon.",
+  "blurb": "Google Pixel Buds Tough Case in Mary's Clouds design.",
+  "description": "A google pixel buds tough case printed with Mary's Clouds design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/clouds-case.png"
+},
+{
+  "id": "pixel-buds-tough-case-snowy-owl",
+  "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Snowy Owl",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Snowy Owl. Final product photo coming soon.",
+  "blurb": "Google Pixel Buds Tough Case in Mary's Snowy Owl design.",
+  "description": "A google pixel buds tough case printed with Mary's Snowy Owl design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/snowy-owl.png"
+},
+{
+  "id": "pixel-buds-tough-case-winter-dream",
+  "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Winter Dream",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Winter Dream. Final product photo coming soon.",
+  "blurb": "Google Pixel Buds Tough Case in Mary's Winter Dream design.",
+  "description": "A google pixel buds tough case printed with Mary's Winter Dream design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/winter-dream-case.png"
+},
+{
+  "id": "pixel-buds-tough-case-midnight-dream",
+  "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Midnight Dream",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Midnight Dream. Final product photo coming soon.",
+  "blurb": "Google Pixel Buds Tough Case in Mary's Midnight Dream design.",
+  "description": "A google pixel buds tough case printed with Mary's Midnight Dream design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/midnight-dream-case.png"
+},
+{
+  "id": "pixel-buds-tough-case-black-hydrangea-snowball",
+  "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Black Hydrangea Snowball",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
+  "blurb": "Google Pixel Buds Tough Case in Mary's Black Hydrangea Snowball design.",
+  "description": "A google pixel buds tough case printed with Mary's Black Hydrangea Snowball design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-hydrangea-snowball-case-0-b314dc97-fe4c-4124-8614-78ef93902627.webp"
+},
+{
+  "id": "pixel-buds-tough-case-black-marigolds",
+  "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Black Marigolds",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Black Marigolds. Final product photo coming soon.",
+  "blurb": "Google Pixel Buds Tough Case in Mary's Black Marigolds design.",
+  "description": "A google pixel buds tough case printed with Mary's Black Marigolds design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-black-marigolds-case-0-b8df5703-78af-4d20-9ec5-91ef67f1f71a.webp"
+},
+{
+  "id": "pixel-buds-tough-case-appaloosa-logo",
+  "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Appaloosa Logo",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Appaloosa Logo. Final product photo coming soon.",
+  "blurb": "Google Pixel Buds Tough Case in Mary's Appaloosa Logo design.",
+  "description": "A google pixel buds tough case printed with Mary's Appaloosa Logo design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-case-0-ae4a39f4-f00b-4379-b682-2b1b7a198faf.webp"
+},
+{
+  "id": "pixel-buds-tough-case-appaloosa-logo-white",
+  "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Appaloosa Logo White",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
+  "blurb": "Google Pixel Buds Tough Case in Mary's Appaloosa Logo White design.",
+  "description": "A google pixel buds tough case printed with Mary's Appaloosa Logo White design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-casetify-appaloosa-logo-white-0-7710068a-1b71-4580-8ab1-726192ea9778.webp"
+},
+{
+  "id": "pixel-buds-tough-case-coffee-lattes",
+  "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 My Life Coffee My Heart Lattes",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
+  "blurb": "Google Pixel Buds Tough Case in Mary's My Life Coffee My Heart Lattes design.",
+  "description": "A google pixel buds tough case printed with Mary's My Life Coffee My Heart Lattes design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "All supported models, current and older",
+    "Made to order \u2014 no stock held",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ],
+  "img": "images/cases/media-generation-my-life-coffee-my-heart-lattes-0-0a9c2954-0b58-4906-9dba-361d9833260c.webp"
+},
+{
+  "id": "classic-phone-strap-crossbody-beige",
+  "name": "ASURAE Maria Classic Phone Strap \u2013 Crossbody, Beige",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Classic Phone Strap \u2013 Crossbody, Beige. Final product photo coming soon.",
+  "blurb": "Beige crossbody phone strap.",
+  "description": "A beige crossbody phone strap in durable nylon. Works with all phone models and cases, charging port stays open. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Beige",
+    "Crossbody length",
+    "Durable nylon",
+    "Works with all phones",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "classic-phone-strap-wrist-beige",
+  "name": "ASURAE Maria Classic Phone Strap \u2013 Wrist, Beige",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Classic Phone Strap \u2013 Wrist, Beige. Final product photo coming soon.",
+  "blurb": "Beige wrist phone strap.",
+  "description": "A beige wrist phone strap in durable nylon. Works with all phone models and cases, charging port stays open. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Beige",
+    "Wrist length",
+    "Durable nylon",
+    "Works with all phones",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "classic-phone-strap-crossbody-black",
+  "name": "ASURAE Maria Classic Phone Strap \u2013 Crossbody, Black",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Classic Phone Strap \u2013 Crossbody, Black. Final product photo coming soon.",
+  "blurb": "Black crossbody phone strap.",
+  "description": "A black crossbody phone strap in durable nylon. Works with all phone models and cases, charging port stays open. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Black",
+    "Crossbody length",
+    "Durable nylon",
+    "Works with all phones",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "classic-phone-strap-wrist-black",
+  "name": "ASURAE Maria Classic Phone Strap \u2013 Wrist, Black",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Classic Phone Strap \u2013 Wrist, Black. Final product photo coming soon.",
+  "blurb": "Black wrist phone strap.",
+  "description": "A black wrist phone strap in durable nylon. Works with all phone models and cases, charging port stays open. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Black",
+    "Wrist length",
+    "Durable nylon",
+    "Works with all phones",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "phone-strap-adapter",
+  "name": "ASURAE Maria Phone Strap Adapter",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Phone Strap Adapter. Final product photo coming soon.",
+  "blurb": "Adapter tab for phone straps.",
+  "description": "A phone strap adapter tab that lets a strap attach securely inside your case. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Works with most cases",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "magnetic-ring-holder-white",
+  "name": "ASURAE Maria Magnetic Ring Holder \u2013 White",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Ring Holder \u2013 White. Final product photo coming soon.",
+  "blurb": "White magnetic ring holder with metal mount ring.",
+  "description": "A white magnetic ring holder with metal mount ring, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "White",
+    "Metal mount ring included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "magnetic-ring-holder-black",
+  "name": "ASURAE Maria Magnetic Ring Holder \u2013 Black",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Magnetic Ring Holder \u2013 Black. Final product photo coming soon.",
+  "blurb": "Black magnetic ring holder with metal mount ring.",
+  "description": "A black magnetic ring holder with metal mount ring, for magnetic-compatible phones and cases. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Black",
+    "Metal mount ring included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-11-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 11, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 11, single.",
+  "description": "Premium full-cover screen protector for iPhone 11, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 11",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-11-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 11, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 11, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 11, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 11",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-11-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 11, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 11, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 11, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 11",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-11-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 11, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 11, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 11, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 11",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-11-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 11, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 11, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 11, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 11",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-11-pro-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 11 Pro, single.",
+  "description": "Premium full-cover screen protector for iPhone 11 Pro, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 11 Pro",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-11-pro-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 11 Pro, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 11 Pro, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 11 Pro",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-11-pro-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 11 Pro, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 11 Pro, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 11 Pro",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-11-pro-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 11 Pro, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 11 Pro, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 11 Pro",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-11-pro-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 11 Pro, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 11 Pro, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 11 Pro",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-11-pro-max-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro Max, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro Max, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 11 Pro Max, single.",
+  "description": "Premium full-cover screen protector for iPhone 11 Pro Max, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 11 Pro Max",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-11-pro-max-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro Max, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro Max, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 11 Pro Max, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 11 Pro Max, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 11 Pro Max",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-11-pro-max-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro Max, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro Max, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 11 Pro Max, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 11 Pro Max, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 11 Pro Max",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-11-pro-max-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro Max, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro Max, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 11 Pro Max, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 11 Pro Max, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 11 Pro Max",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-11-pro-max-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro Max, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro Max, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 11 Pro Max, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 11 Pro Max, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 11 Pro Max",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-12-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 12, single.",
+  "description": "Premium full-cover screen protector for iPhone 12, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 12",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-12-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 12, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 12, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 12",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-12-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 12, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 12, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 12",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-12-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 12, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 12, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 12",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-12-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 12, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 12, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 12",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-12-mini-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12 mini, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 mini, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 12 mini, single.",
+  "description": "Premium full-cover screen protector for iPhone 12 mini, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 12 mini",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-12-mini-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12 mini, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 mini, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 12 mini, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 12 mini, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 12 mini",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-12-mini-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12 mini, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 mini, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 12 mini, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 12 mini, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 12 mini",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-12-mini-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12 mini, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 mini, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 12 mini, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 12 mini, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 12 mini",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-12-mini-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12 mini, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 mini, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 12 mini, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 12 mini, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 12 mini",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-12-pro-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 12 Pro, single.",
+  "description": "Premium full-cover screen protector for iPhone 12 Pro, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 12 Pro",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-12-pro-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 12 Pro, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 12 Pro, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 12 Pro",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-12-pro-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 12 Pro, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 12 Pro, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 12 Pro",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-12-pro-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 12 Pro, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 12 Pro, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 12 Pro",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-12-pro-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 12 Pro, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 12 Pro, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 12 Pro",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-12-pro-max-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro Max, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro Max, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 12 Pro Max, single.",
+  "description": "Premium full-cover screen protector for iPhone 12 Pro Max, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 12 Pro Max",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-12-pro-max-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro Max, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro Max, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 12 Pro Max, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 12 Pro Max, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 12 Pro Max",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-12-pro-max-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro Max, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro Max, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 12 Pro Max, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 12 Pro Max, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 12 Pro Max",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-12-pro-max-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro Max, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro Max, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 12 Pro Max, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 12 Pro Max, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 12 Pro Max",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-12-pro-max-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro Max, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro Max, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 12 Pro Max, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 12 Pro Max, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 12 Pro Max",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-13-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 13, single.",
+  "description": "Premium full-cover screen protector for iPhone 13, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 13",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-13-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 13, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 13, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 13",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-13-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 13, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 13, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 13",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-13-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 13, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 13, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 13",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-13-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 13, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 13, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 13",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-13-mini-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13 mini, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 mini, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 13 mini, single.",
+  "description": "Premium full-cover screen protector for iPhone 13 mini, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 13 mini",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-13-mini-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13 mini, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 mini, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 13 mini, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 13 mini, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 13 mini",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-13-mini-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13 mini, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 mini, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 13 mini, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 13 mini, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 13 mini",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-13-mini-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13 mini, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 mini, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 13 mini, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 13 mini, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 13 mini",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-13-mini-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13 mini, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 mini, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 13 mini, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 13 mini, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 13 mini",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-13-pro-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 13 Pro, single.",
+  "description": "Premium full-cover screen protector for iPhone 13 Pro, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 13 Pro",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-13-pro-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 13 Pro, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 13 Pro, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 13 Pro",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-13-pro-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 13 Pro, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 13 Pro, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 13 Pro",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-13-pro-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 13 Pro, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 13 Pro, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 13 Pro",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-13-pro-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 13 Pro, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 13 Pro, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 13 Pro",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-13-pro-max-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro Max, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro Max, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 13 Pro Max, single.",
+  "description": "Premium full-cover screen protector for iPhone 13 Pro Max, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 13 Pro Max",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-13-pro-max-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro Max, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro Max, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 13 Pro Max, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 13 Pro Max, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 13 Pro Max",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-13-pro-max-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro Max, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro Max, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 13 Pro Max, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 13 Pro Max, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 13 Pro Max",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-13-pro-max-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro Max, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro Max, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 13 Pro Max, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 13 Pro Max, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 13 Pro Max",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-13-pro-max-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro Max, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro Max, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 13 Pro Max, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 13 Pro Max, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 13 Pro Max",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-14-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 14, single.",
+  "description": "Premium full-cover screen protector for iPhone 14, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 14",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-14-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 14, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 14, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 14",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-14-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 14, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 14, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 14",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-14-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 14, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 14, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 14",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-14-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 14, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 14, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 14",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-14-plus-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Plus, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Plus, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 14 Plus, single.",
+  "description": "Premium full-cover screen protector for iPhone 14 Plus, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 14 Plus",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-14-plus-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Plus, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Plus, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 14 Plus, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 14 Plus, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 14 Plus",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-14-plus-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Plus, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Plus, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 14 Plus, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 14 Plus, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 14 Plus",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-14-plus-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Plus, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Plus, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 14 Plus, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 14 Plus, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 14 Plus",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-14-plus-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Plus, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Plus, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 14 Plus, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 14 Plus, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 14 Plus",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-14-pro-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 14 Pro, single.",
+  "description": "Premium full-cover screen protector for iPhone 14 Pro, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 14 Pro",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-14-pro-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 14 Pro, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 14 Pro, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 14 Pro",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-14-pro-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 14 Pro, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 14 Pro, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 14 Pro",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-14-pro-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 14 Pro, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 14 Pro, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 14 Pro",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-14-pro-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 14 Pro, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 14 Pro, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 14 Pro",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-14-pro-max-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro Max, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro Max, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 14 Pro Max, single.",
+  "description": "Premium full-cover screen protector for iPhone 14 Pro Max, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 14 Pro Max",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-14-pro-max-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro Max, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro Max, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 14 Pro Max, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 14 Pro Max, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 14 Pro Max",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-14-pro-max-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro Max, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro Max, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 14 Pro Max, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 14 Pro Max, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 14 Pro Max",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-14-pro-max-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro Max, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro Max, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 14 Pro Max, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 14 Pro Max, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 14 Pro Max",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-14-pro-max-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro Max, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro Max, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 14 Pro Max, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 14 Pro Max, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 14 Pro Max",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-15-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 15, single.",
+  "description": "Premium full-cover screen protector for iPhone 15, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 15",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-15-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 15, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 15, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 15",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-15-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 15, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 15, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 15",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-15-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 15, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 15, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 15",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-15-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 15, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 15, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 15",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-15-plus-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Plus, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Plus, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 15 Plus, single.",
+  "description": "Premium full-cover screen protector for iPhone 15 Plus, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 15 Plus",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-15-plus-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Plus, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Plus, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 15 Plus, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 15 Plus, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 15 Plus",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-15-plus-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Plus, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Plus, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 15 Plus, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 15 Plus, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 15 Plus",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-15-plus-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Plus, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Plus, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 15 Plus, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 15 Plus, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 15 Plus",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-15-plus-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Plus, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Plus, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 15 Plus, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 15 Plus, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 15 Plus",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-15-pro-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 15 Pro, single.",
+  "description": "Premium full-cover screen protector for iPhone 15 Pro, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 15 Pro",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-15-pro-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 15 Pro, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 15 Pro, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 15 Pro",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-15-pro-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 15 Pro, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 15 Pro, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 15 Pro",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-15-pro-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 15 Pro, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 15 Pro, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 15 Pro",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-15-pro-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 15 Pro, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 15 Pro, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 15 Pro",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-15-pro-max-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro Max, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro Max, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 15 Pro Max, single.",
+  "description": "Premium full-cover screen protector for iPhone 15 Pro Max, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 15 Pro Max",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-15-pro-max-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro Max, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro Max, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 15 Pro Max, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 15 Pro Max, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 15 Pro Max",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-15-pro-max-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro Max, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro Max, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 15 Pro Max, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 15 Pro Max, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 15 Pro Max",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-15-pro-max-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro Max, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro Max, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 15 Pro Max, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 15 Pro Max, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 15 Pro Max",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-15-pro-max-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro Max, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro Max, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 15 Pro Max, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 15 Pro Max, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 15 Pro Max",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-16-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 16, single.",
+  "description": "Premium full-cover screen protector for iPhone 16, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 16",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-16-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 16, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 16, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 16",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-16-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 16, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 16, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 16",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-16-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 16, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 16, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 16",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-16-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 16, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 16, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 16",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-16-plus-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Plus, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Plus, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 16 Plus, single.",
+  "description": "Premium full-cover screen protector for iPhone 16 Plus, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 16 Plus",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-16-plus-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Plus, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Plus, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 16 Plus, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 16 Plus, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 16 Plus",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-16-plus-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Plus, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Plus, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 16 Plus, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 16 Plus, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 16 Plus",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-16-plus-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Plus, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Plus, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 16 Plus, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 16 Plus, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 16 Plus",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-16-plus-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Plus, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Plus, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 16 Plus, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 16 Plus, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 16 Plus",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-16-pro-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 16 Pro, single.",
+  "description": "Premium full-cover screen protector for iPhone 16 Pro, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 16 Pro",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-16-pro-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 16 Pro, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 16 Pro, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 16 Pro",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-16-pro-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 16 Pro, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 16 Pro, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 16 Pro",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-16-pro-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 16 Pro, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 16 Pro, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 16 Pro",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-16-pro-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 16 Pro, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 16 Pro, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 16 Pro",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-16-pro-max-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro Max, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro Max, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 16 Pro Max, single.",
+  "description": "Premium full-cover screen protector for iPhone 16 Pro Max, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 16 Pro Max",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-16-pro-max-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro Max, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro Max, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 16 Pro Max, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 16 Pro Max, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 16 Pro Max",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-16-pro-max-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro Max, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro Max, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 16 Pro Max, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 16 Pro Max, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 16 Pro Max",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-16-pro-max-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro Max, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro Max, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 16 Pro Max, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 16 Pro Max, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 16 Pro Max",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-16-pro-max-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro Max, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro Max, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 16 Pro Max, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 16 Pro Max, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 16 Pro Max",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-16e-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16e, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16e, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 16e, single.",
+  "description": "Premium full-cover screen protector for iPhone 16e, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 16e",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-16e-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16e, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16e, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 16e, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 16e, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 16e",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-16e-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16e, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16e, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 16e, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 16e, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 16e",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-16e-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16e, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16e, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 16e, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 16e, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 16e",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-16e-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16e, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16e, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 16e, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 16e, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 16e",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-17-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 17, single.",
+  "description": "Premium full-cover screen protector for iPhone 17, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 17",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-17-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 17, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 17, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 17",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-17-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 17, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 17, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 17",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-17-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 17, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 17, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 17",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-17-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 17, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 17, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 17",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-17-air-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Air, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Air, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 17 Air, single.",
+  "description": "Premium full-cover screen protector for iPhone 17 Air, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 17 Air",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-17-air-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Air, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Air, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 17 Air, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 17 Air, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 17 Air",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-17-air-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Air, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Air, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 17 Air, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 17 Air, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 17 Air",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-17-air-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Air, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Air, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 17 Air, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 17 Air, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 17 Air",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-17-air-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Air, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Air, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 17 Air, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 17 Air, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 17 Air",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-17-pro-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 17 Pro, single.",
+  "description": "Premium full-cover screen protector for iPhone 17 Pro, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 17 Pro",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-17-pro-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 17 Pro, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 17 Pro, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 17 Pro",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-17-pro-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 17 Pro, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 17 Pro, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 17 Pro",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-17-pro-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 17 Pro, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 17 Pro, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 17 Pro",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-17-pro-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 17 Pro, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 17 Pro, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 17 Pro",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-17-pro-max-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro Max, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro Max, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 17 Pro Max, single.",
+  "description": "Premium full-cover screen protector for iPhone 17 Pro Max, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 17 Pro Max",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-17-pro-max-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro Max, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro Max, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 17 Pro Max, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 17 Pro Max, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 17 Pro Max",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-17-pro-max-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro Max, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro Max, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 17 Pro Max, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 17 Pro Max, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 17 Pro Max",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-17-pro-max-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro Max, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro Max, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 17 Pro Max, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 17 Pro Max, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 17 Pro Max",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-17-pro-max-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro Max, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro Max, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 17 Pro Max, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 17 Pro Max, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 17 Pro Max",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-17e-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17e, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17e, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 17e, single.",
+  "description": "Premium full-cover screen protector for iPhone 17e, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 17e",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-17e-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17e, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17e, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 17e, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 17e, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 17e",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-17e-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17e, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17e, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 17e, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 17e, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 17e",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-17e-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17e, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17e, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 17e, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 17e, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 17e",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-17e-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17e, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17e, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 17e, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 17e, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 17e",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-18-pro-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 18 Pro, single.",
+  "description": "Premium full-cover screen protector for iPhone 18 Pro, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 18 Pro",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-18-pro-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 18 Pro, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 18 Pro, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 18 Pro",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-18-pro-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 18 Pro, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 18 Pro, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 18 Pro",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-18-pro-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 18 Pro, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 18 Pro, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 18 Pro",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-18-pro-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 18 Pro, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 18 Pro, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 18 Pro",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-18-pro-max-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro Max, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro Max, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 18 Pro Max, single.",
+  "description": "Premium full-cover screen protector for iPhone 18 Pro Max, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 18 Pro Max",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-18-pro-max-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro Max, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro Max, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 18 Pro Max, 2-pack.",
+  "description": "Premium full-cover screen protector for iPhone 18 Pro Max, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 18 Pro Max",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-18-pro-max-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro Max, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro Max, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 18 Pro Max, 3-pack.",
+  "description": "Premium full-cover screen protector for iPhone 18 Pro Max, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 18 Pro Max",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-18-pro-max-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro Max, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro Max, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 18 Pro Max, 5-pack.",
+  "description": "Premium full-cover screen protector for iPhone 18 Pro Max, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 18 Pro Max",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-iphone-18-pro-max-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro Max, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro Max, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for iPhone 18 Pro Max, 10-pack.",
+  "description": "Premium full-cover screen protector for iPhone 18 Pro Max, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits iPhone 18 Pro Max",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s20-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S20, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S20, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S20",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s20-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S20, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S20, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S20",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s20-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S20, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S20, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S20",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s20-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S20, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S20, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S20",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s20-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S20, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S20, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S20",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s20-plus-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Plus, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Plus, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S20 Plus, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S20 Plus, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S20 Plus",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s20-plus-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Plus, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Plus, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S20 Plus, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S20 Plus, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S20 Plus",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s20-plus-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Plus, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Plus, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S20 Plus, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S20 Plus, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S20 Plus",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s20-plus-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Plus, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Plus, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S20 Plus, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S20 Plus, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S20 Plus",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s20-plus-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Plus, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Plus, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S20 Plus, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S20 Plus, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S20 Plus",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s20-ultra-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Ultra, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Ultra, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S20 Ultra, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S20 Ultra, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S20 Ultra",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s20-ultra-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Ultra, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Ultra, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S20 Ultra, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S20 Ultra, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S20 Ultra",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s20-ultra-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Ultra, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Ultra, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S20 Ultra, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S20 Ultra, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S20 Ultra",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s20-ultra-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Ultra, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Ultra, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S20 Ultra, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S20 Ultra, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S20 Ultra",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s20-ultra-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Ultra, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Ultra, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S20 Ultra, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S20 Ultra, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S20 Ultra",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s21-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S21, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S21, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S21",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s21-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S21, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S21, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S21",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s21-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S21, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S21, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S21",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s21-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S21, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S21, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S21",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s21-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S21, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S21, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S21",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s21-plus-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Plus, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Plus, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S21 Plus, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S21 Plus, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S21 Plus",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s21-plus-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Plus, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Plus, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S21 Plus, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S21 Plus, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S21 Plus",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s21-plus-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Plus, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Plus, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S21 Plus, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S21 Plus, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S21 Plus",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s21-plus-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Plus, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Plus, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S21 Plus, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S21 Plus, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S21 Plus",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s21-plus-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Plus, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Plus, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S21 Plus, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S21 Plus, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S21 Plus",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s21-ultra-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Ultra, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Ultra, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S21 Ultra, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S21 Ultra, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S21 Ultra",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s21-ultra-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Ultra, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Ultra, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S21 Ultra, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S21 Ultra, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S21 Ultra",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s21-ultra-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Ultra, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Ultra, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S21 Ultra, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S21 Ultra, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S21 Ultra",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s21-ultra-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Ultra, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Ultra, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S21 Ultra, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S21 Ultra, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S21 Ultra",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s21-ultra-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Ultra, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Ultra, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S21 Ultra, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S21 Ultra, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S21 Ultra",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s22-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S22, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S22, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S22",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s22-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S22, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S22, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S22",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s22-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S22, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S22, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S22",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s22-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S22, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S22, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S22",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s22-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S22, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S22, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S22",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s22-plus-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Plus, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Plus, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S22 Plus, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S22 Plus, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S22 Plus",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s22-plus-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Plus, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Plus, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S22 Plus, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S22 Plus, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S22 Plus",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s22-plus-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Plus, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Plus, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S22 Plus, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S22 Plus, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S22 Plus",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s22-plus-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Plus, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Plus, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S22 Plus, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S22 Plus, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S22 Plus",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s22-plus-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Plus, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Plus, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S22 Plus, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S22 Plus, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S22 Plus",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s22-ultra-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Ultra, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Ultra, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S22 Ultra, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S22 Ultra, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S22 Ultra",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s22-ultra-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Ultra, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Ultra, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S22 Ultra, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S22 Ultra, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S22 Ultra",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s22-ultra-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Ultra, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Ultra, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S22 Ultra, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S22 Ultra, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S22 Ultra",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s22-ultra-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Ultra, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Ultra, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S22 Ultra, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S22 Ultra, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S22 Ultra",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s22-ultra-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Ultra, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Ultra, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S22 Ultra, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S22 Ultra, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S22 Ultra",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s23-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S23, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S23, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S23",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s23-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S23, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S23, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S23",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s23-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S23, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S23, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S23",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s23-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S23, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S23, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S23",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s23-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S23, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S23, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S23",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s23-plus-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Plus, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Plus, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S23 Plus, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S23 Plus, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S23 Plus",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s23-plus-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Plus, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Plus, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S23 Plus, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S23 Plus, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S23 Plus",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s23-plus-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Plus, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Plus, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S23 Plus, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S23 Plus, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S23 Plus",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s23-plus-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Plus, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Plus, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S23 Plus, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S23 Plus, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S23 Plus",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s23-plus-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Plus, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Plus, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S23 Plus, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S23 Plus, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S23 Plus",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s23-ultra-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Ultra, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Ultra, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S23 Ultra, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S23 Ultra, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S23 Ultra",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s23-ultra-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Ultra, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Ultra, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S23 Ultra, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S23 Ultra, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S23 Ultra",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s23-ultra-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Ultra, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Ultra, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S23 Ultra, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S23 Ultra, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S23 Ultra",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s23-ultra-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Ultra, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Ultra, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S23 Ultra, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S23 Ultra, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S23 Ultra",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s23-ultra-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Ultra, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Ultra, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S23 Ultra, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S23 Ultra, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S23 Ultra",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s24-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S24, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S24, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S24",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s24-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S24, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S24, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S24",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s24-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S24, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S24, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S24",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s24-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S24, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S24, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S24",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s24-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S24, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S24, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S24",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s24-plus-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Plus, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Plus, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S24 Plus, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S24 Plus, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S24 Plus",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s24-plus-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Plus, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Plus, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S24 Plus, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S24 Plus, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S24 Plus",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s24-plus-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Plus, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Plus, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S24 Plus, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S24 Plus, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S24 Plus",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s24-plus-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Plus, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Plus, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S24 Plus, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S24 Plus, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S24 Plus",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s24-plus-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Plus, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Plus, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S24 Plus, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S24 Plus, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S24 Plus",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s24-ultra-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Ultra, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Ultra, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S24 Ultra, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S24 Ultra, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S24 Ultra",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s24-ultra-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Ultra, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Ultra, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S24 Ultra, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S24 Ultra, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S24 Ultra",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s24-ultra-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Ultra, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Ultra, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S24 Ultra, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S24 Ultra, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S24 Ultra",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s24-ultra-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Ultra, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Ultra, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S24 Ultra, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S24 Ultra, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S24 Ultra",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s24-ultra-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Ultra, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Ultra, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S24 Ultra, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S24 Ultra, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S24 Ultra",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s25-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S25, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S25",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s25-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S25, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S25",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s25-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S25, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S25",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s25-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S25, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S25",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s25-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S25, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S25",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s25-plus-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Plus, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Plus, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S25 Plus, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Plus, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S25 Plus",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s25-plus-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Plus, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Plus, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S25 Plus, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Plus, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S25 Plus",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s25-plus-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Plus, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Plus, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S25 Plus, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Plus, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S25 Plus",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s25-plus-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Plus, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Plus, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S25 Plus, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Plus, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S25 Plus",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s25-plus-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Plus, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Plus, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S25 Plus, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Plus, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S25 Plus",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s25-ultra-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Ultra, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Ultra, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S25 Ultra, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Ultra, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S25 Ultra",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s25-ultra-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Ultra, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Ultra, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S25 Ultra, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Ultra, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S25 Ultra",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s25-ultra-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Ultra, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Ultra, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S25 Ultra, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Ultra, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S25 Ultra",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s25-ultra-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Ultra, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Ultra, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S25 Ultra, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Ultra, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S25 Ultra",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s25-ultra-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Ultra, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Ultra, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S25 Ultra, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Ultra, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S25 Ultra",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s25-edge-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Edge, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Edge, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S25 Edge, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Edge, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S25 Edge",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s25-edge-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Edge, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Edge, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S25 Edge, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Edge, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S25 Edge",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s25-edge-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Edge, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Edge, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S25 Edge, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Edge, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S25 Edge",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s25-edge-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Edge, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Edge, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S25 Edge, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Edge, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S25 Edge",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s25-edge-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Edge, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Edge, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S25 Edge, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Edge, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S25 Edge",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s26-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S26, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S26",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s26-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S26, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S26",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s26-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S26, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S26",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s26-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S26, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S26",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s26-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S26, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S26",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s26-plus-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Plus, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Plus, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S26 Plus, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26 Plus, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S26 Plus",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s26-plus-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Plus, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Plus, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S26 Plus, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26 Plus, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S26 Plus",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s26-plus-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Plus, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Plus, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S26 Plus, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26 Plus, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S26 Plus",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s26-plus-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Plus, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Plus, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S26 Plus, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26 Plus, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S26 Plus",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s26-plus-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Plus, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Plus, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S26 Plus, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26 Plus, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S26 Plus",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s26-ultra-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Ultra, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Ultra, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S26 Ultra, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26 Ultra, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S26 Ultra",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s26-ultra-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Ultra, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Ultra, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S26 Ultra, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26 Ultra, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S26 Ultra",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s26-ultra-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Ultra, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Ultra, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S26 Ultra, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26 Ultra, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S26 Ultra",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s26-ultra-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Ultra, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Ultra, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S26 Ultra, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26 Ultra, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S26 Ultra",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s26-ultra-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Ultra, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Ultra, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S26 Ultra, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26 Ultra, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S26 Ultra",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s26-fe-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 FE, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 FE, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S26 FE, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26 FE, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S26 FE",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s26-fe-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 FE, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 FE, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S26 FE, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26 FE, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S26 FE",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s26-fe-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 FE, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 FE, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S26 FE, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26 FE, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S26 FE",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s26-fe-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 FE, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 FE, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S26 FE, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26 FE, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S26 FE",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-s26-fe-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 FE, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 FE, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy S26 FE, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26 FE, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy S26 FE",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-a15-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A15, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A15, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy A15, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A15, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy A15",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-a15-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A15, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A15, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy A15, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A15, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy A15",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-a15-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A15, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A15, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy A15, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A15, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy A15",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-a15-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A15, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A15, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy A15, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A15, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy A15",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-a15-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A15, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A15, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy A15, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A15, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy A15",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-a17-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A17, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A17, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy A17, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A17, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy A17",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-a17-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A17, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A17, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy A17, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A17, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy A17",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-a17-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A17, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A17, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy A17, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A17, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy A17",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-a17-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A17, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A17, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy A17, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A17, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy A17",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-a17-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A17, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A17, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy A17, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A17, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy A17",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-a25-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A25, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A25, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy A25, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A25, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy A25",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-a25-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A25, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A25, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy A25, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A25, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy A25",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-a25-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A25, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A25, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy A25, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A25, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy A25",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-a25-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A25, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A25, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy A25, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A25, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy A25",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-a25-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A25, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A25, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy A25, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A25, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy A25",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-a26-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A26, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A26, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy A26, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A26, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy A26",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-a26-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A26, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A26, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy A26, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A26, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy A26",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-a26-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A26, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A26, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy A26, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A26, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy A26",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-a26-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A26, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A26, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy A26, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A26, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy A26",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-a26-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A26, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A26, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy A26, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A26, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy A26",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-a35-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A35, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A35, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy A35, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A35, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy A35",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-a35-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A35, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A35, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy A35, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A35, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy A35",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-a35-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A35, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A35, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy A35, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A35, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy A35",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-a35-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A35, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A35, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy A35, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A35, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy A35",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-a35-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A35, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A35, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy A35, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A35, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy A35",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-a56-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A56, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A56, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy A56, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A56, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy A56",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-a56-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A56, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A56, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy A56, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A56, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy A56",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-a56-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A56, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A56, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy A56, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A56, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy A56",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-a56-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A56, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A56, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy A56, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A56, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy A56",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-a56-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A56, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A56, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy A56, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A56, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy A56",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-flip-5-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 5, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 5, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 5, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 5, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Flip 5",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-flip-5-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 5, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 5, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 5, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 5, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Flip 5",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-flip-5-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 5, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 5, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 5, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 5, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Flip 5",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-flip-5-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 5, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 5, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 5, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 5, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Flip 5",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-flip-5-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 5, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 5, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 5, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 5, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Flip 5",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-flip-6-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 6, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 6, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 6, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 6, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Flip 6",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-flip-6-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 6, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 6, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 6, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 6, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Flip 6",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-flip-6-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 6, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 6, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 6, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 6, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Flip 6",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-flip-6-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 6, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 6, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 6, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 6, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Flip 6",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-flip-6-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 6, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 6, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 6, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 6, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Flip 6",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-flip-7-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 7, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 7, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 7, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 7, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Flip 7",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-flip-7-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 7, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 7, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 7, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 7, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Flip 7",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-flip-7-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 7, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 7, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 7, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 7, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Flip 7",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-flip-7-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 7, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 7, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 7, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 7, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Flip 7",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-flip-7-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 7, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 7, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 7, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 7, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Flip 7",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-flip-8-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 8, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 8, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 8, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 8, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Flip 8",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-flip-8-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 8, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 8, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 8, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 8, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Flip 8",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-flip-8-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 8, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 8, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 8, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 8, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Flip 8",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-flip-8-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 8, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 8, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 8, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 8, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Flip 8",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-flip-8-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 8, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 8, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 8, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 8, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Flip 8",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-fold-5-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 5, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 5, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 5, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 5, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Fold 5",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-fold-5-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 5, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 5, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 5, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 5, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Fold 5",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-fold-5-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 5, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 5, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 5, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 5, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Fold 5",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-fold-5-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 5, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 5, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 5, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 5, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Fold 5",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-fold-5-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 5, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 5, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 5, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 5, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Fold 5",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-fold-6-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 6, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 6, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 6, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 6, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Fold 6",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-fold-6-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 6, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 6, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 6, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 6, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Fold 6",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-fold-6-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 6, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 6, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 6, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 6, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Fold 6",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-fold-6-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 6, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 6, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 6, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 6, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Fold 6",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-fold-6-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 6, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 6, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 6, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 6, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Fold 6",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-fold-7-1pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 7, Single",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 7, Single. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 7, single.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 7, single. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Fold 7",
+    "Single",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-fold-7-2pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 7, 2-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 7, 2-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 7, 2-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 7, 2-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Fold 7",
+    "2-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-fold-7-3pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 7, 3-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 7, 3-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 7, 3-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 7, 3-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Fold 7",
+    "3-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-fold-7-5pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 7, 5-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 7, 5-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 7, 5-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 7, 5-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Fold 7",
+    "5-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+},
+{
+  "id": "premium-screen-protector-samsung-galaxy-z-fold-7-10pack",
+  "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 7, 10-Pack",
+  "category": "phone",
+  "line": "ASURAE Maria",
+  "status": "coming-soon",
+  "supplierVerified": true,
+  "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 7, 10-Pack. Final product photo coming soon.",
+  "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 7, 10-pack.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 7, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "specs": [
+    "Fits Samsung Galaxy Z Fold 7",
+    "10-Pack",
+    "Full cover, crystal clear",
+    "Installation kit included",
+    "Price coming soon"
+  ],
+  "pairs": [
+    "premium-screen-protector-full-cover",
+    "classic-phone-strap-crossbody"
+  ]
+}
 ];
 
 function getProduct(id) { return PRODUCTS.find(p => p.id === id); }
