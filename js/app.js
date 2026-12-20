@@ -112,11 +112,26 @@ function promoUnitPrice(price) {
   if (!rate) return price;
   return Math.round(price * (1 - rate) * 100) / 100;
 }
+/* Shipping speed (Mary, Dec 20 2026): standard stays FREE (baked into
+ * prices). Express is a flat +$12.99/order upgrade where the maker offers
+ * it — NOT overnight. Podbase express: USA/Canada 3-4 business days,
+ * Europe 1-3, rest of world 2-5. Printify Express: only Bella+Canvas 3001
+ * / Gildan 5000 front-print tees, mainland US, 2-3 business days incl.
+ * production ($7.99 + $2.40/additional to us); Priority is per-provider.
+ * If express is unavailable for an item/address, the upgrade is refunded.
+ * Promo codes never discount the shipping upgrade. */
+const SHIPPING_KEY = "bedazzled_shipping_v1";
+const EXPRESS_FEE = 12.99;
+function getShippingSpeed() {
+  try { return localStorage.getItem(SHIPPING_KEY) === "express" ? "express" : "standard"; }
+  catch (e) { return "standard"; }
+}
+function shippingFee() { return getShippingSpeed() === "express" && getCart().length ? EXPRESS_FEE : 0; }
 function payableTotal() {
   return getCart().reduce((sum, i) => {
     const p = getLine(i.id);
     return sum + (p ? promoUnitPrice(p.price) * i.qty : 0);
-  }, 0);
+  }, 0) + shippingFee();
 }
 function promoDiscountAmount() {
   return Math.round((cartTotal() - payableTotal()) * 100) / 100;
@@ -307,6 +322,12 @@ function buildPaypalCartForm() {
       '<input type="hidden" name="amount_' + n + '" value="' + promoUnitPrice(p.price).toFixed(2) + '">' +
       '<input type="hidden" name="quantity_' + n + '" value="' + i.qty + '">';
   });
+  if (shippingFee()) {
+    n++;
+    html += '<input type="hidden" name="item_name_' + n + '" value="Express shipping upgrade (not overnight)">' +
+      '<input type="hidden" name="amount_' + n + '" value="' + EXPRESS_FEE.toFixed(2) + '">' +
+      '<input type="hidden" name="quantity_' + n + '" value="1">';
+  }
   fields.innerHTML = html + '<input type="hidden" name="rm" value="1">';
   const cashNote = document.getElementById("cashapp-order-total");
   if (cashNote) cashNote.textContent = money(payableTotal());
@@ -394,6 +415,21 @@ function renderCartPage() {
   const totalEl = document.getElementById("cart-page-total");
   if (totalEl) totalEl.textContent = money(payableTotal());
   renderPromo();
+  const shipEl = document.getElementById("shipping-amount");
+  if (shipEl) shipEl.textContent = shippingFee() ? "Express " + money(EXPRESS_FEE) : "Free shipping";
+  document.querySelectorAll('input[name="shipping-speed"]').forEach(function (r) {
+    r.checked = r.value === getShippingSpeed();
+    if (!r.dataset.wired) {
+      r.dataset.wired = "1";
+      r.addEventListener("change", function () {
+        try { localStorage.setItem(SHIPPING_KEY, r.value); } catch (e) {}
+        renderCartPage();
+        announce(r.value === "express"
+          ? "Express shipping selected, plus " + money(EXPRESS_FEE) + ". Order total: " + money(payableTotal()) + "."
+          : "Standard free shipping selected. Order total: " + money(payableTotal()) + ".");
+      });
+    }
+  });
   /* Impulse buys: available products NOT already in the cart, cheapest first,
    * refreshed on every cart change. One tap adds one to the order. */
   const impWrap = document.getElementById("impulse-wrap");

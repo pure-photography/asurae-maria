@@ -50,7 +50,7 @@
       <div class="cart-summary" aria-label="Order summary">
         <div class="sum-row"><span>Subtotal</span><span id="cart-subtotal">$0.00</span></div>
         <div class="sum-row" id="promo-row" hidden><span id="promo-row-label">Promo code</span><span id="promo-discount">−$0.00</span></div>
-        <div class="sum-row"><span>Shipping</span><span>Free shipping</span></div>
+        <div class="sum-row"><span>Shipping</span><span id="shipping-amount">Free shipping</span></div>
         <div class="sum-row sum-total"><span>Order total</span><span id="cart-page-total">$0.00</span></div>
       </div>
 
@@ -70,6 +70,12 @@
           <p class="promo-applied" id="promo-applied" hidden>Promo code <strong id="promo-applied-code"></strong> applied — 10% off your order. <button class="link-btn" id="promo-remove-btn" type="button">Remove</button></p>
         </div>
 
+        <fieldset class="promo-code" aria-label="Shipping speed" style="border:0;padding:0;margin:1rem 0">
+          <legend><strong>Shipping speed</strong></legend>
+          <label style="display:block;margin:.5rem 0"><input type="radio" name="shipping-speed" value="standard" checked> Standard shipping — <strong>FREE</strong> (already included in every price). Made to order; most US orders arrive in about 5–10 business days.</label>
+          <label style="display:block;margin:.5rem 0"><input type="radio" name="shipping-speed" value="express"> Express shipping — <strong>+$12.99 per order</strong>, where the maker offers it. This is express, not overnight: phone accessories typically 3–4 business days to the USA &amp; Canada, 1–3 business days in Europe, 2–5 business days to the rest of the world; eligible US tees 2–3 business days including production. If express isn't available for an item or address in your order, we'll contact you and refund the $12.99 upgrade.</label>
+          <p class="pay-note">Choosing express? Please also write <strong>EXPRESS</strong> with your order number in the payment note.</p>
+        </fieldset>
         <!-- PayPal cart-upload checkout: the hidden fields are injected by
              buildPaypalCartForm() in js/app.js from the live cart data
              (cmd=_cart&upload=1, item_name_N / amount_N / quantity_N,
