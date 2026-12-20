@@ -135043,12 +135043,13 @@ const PRODUCTS = [
     "name": "ASURAE Maria Snap Phone Case – Daffodil Field",
     "category": "phone",
     "line": "ASURAE Maria",
-    "status": "coming-soon",
+    "status": "available",
+    "price": 24.99,
     "supplierVerified": true,
     "img": "images/cases/daffodil-field-case.png",
     "alt": "Design preview: Daffodil Field artwork for this slim snap phone case. Final product photo coming soon.",
     "blurb": "A slim, lightweight case in Mary's design.",
-    "description": "A slim snap-on phone case printed with Mary's Daffodil Field design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Exact phone models are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "description": "A slim snap-on phone case printed with Mary's Daffodil Field design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Pick your exact phone model at checkout.",
     "specs": [
       "Slim single-piece snap-on shell",
       "Raised bezel screen protection",
@@ -135068,12 +135069,13 @@ const PRODUCTS = [
     "name": "ASURAE Maria Snap Phone Case – Rose Garden",
     "category": "phone",
     "line": "ASURAE Maria",
-    "status": "coming-soon",
+    "status": "available",
+    "price": 24.99,
     "supplierVerified": true,
     "img": "images/cases/rose-garden-case.png",
     "alt": "Design preview: Rose Garden artwork for this slim snap phone case. Final product photo coming soon.",
     "blurb": "A slim, lightweight case in Mary's design.",
-    "description": "A slim snap-on phone case printed with Mary's Rose Garden design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Exact phone models are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "description": "A slim snap-on phone case printed with Mary's Rose Garden design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Pick your exact phone model at checkout.",
     "specs": [
       "Slim single-piece snap-on shell",
       "Raised bezel screen protection",
@@ -135093,12 +135095,13 @@ const PRODUCTS = [
     "name": "ASURAE Maria Snap Phone Case – Sunflower Garden",
     "category": "phone",
     "line": "ASURAE Maria",
-    "status": "coming-soon",
+    "status": "available",
+    "price": 24.99,
     "supplierVerified": true,
     "img": "images/cases/sunflower-garden-case.png",
     "alt": "Design preview: Sunflower Garden artwork for this slim snap phone case. Final product photo coming soon.",
     "blurb": "A slim, lightweight case in Mary's design.",
-    "description": "A slim snap-on phone case printed with Mary's Sunflower Garden design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Exact phone models are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "description": "A slim snap-on phone case printed with Mary's Sunflower Garden design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Pick your exact phone model at checkout.",
     "specs": [
       "Slim single-piece snap-on shell",
       "Raised bezel screen protection",
@@ -135118,12 +135121,13 @@ const PRODUCTS = [
     "name": "ASURAE Maria Snap Phone Case – Tulip Field",
     "category": "phone",
     "line": "ASURAE Maria",
-    "status": "coming-soon",
+    "status": "available",
+    "price": 24.99,
     "supplierVerified": true,
     "img": "images/cases/tulip-field-case.png",
     "alt": "Design preview: Tulip Field artwork for this slim snap phone case. Final product photo coming soon.",
     "blurb": "A slim, lightweight case in Mary's design.",
-    "description": "A slim snap-on phone case printed with Mary's Tulip Field design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Exact phone models are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "description": "A slim snap-on phone case printed with Mary's Tulip Field design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Pick your exact phone model at checkout.",
     "specs": [
       "Slim single-piece snap-on shell",
       "Raised bezel screen protection",
@@ -135143,12 +135147,13 @@ const PRODUCTS = [
     "name": "ASURAE Maria Snap Phone Case – Lavender Field",
     "category": "phone",
     "line": "ASURAE Maria",
-    "status": "coming-soon",
+    "status": "available",
+    "price": 24.99,
     "supplierVerified": true,
     "img": "images/cases/lavender-field-case.png",
     "alt": "Design preview: Lavender Field artwork for this slim snap phone case. Final product photo coming soon.",
     "blurb": "A slim, lightweight case in Mary's design.",
-    "description": "A slim snap-on phone case printed with Mary's Lavender Field design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Exact phone models are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "description": "A slim snap-on phone case printed with Mary's Lavender Field design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Pick your exact phone model at checkout.",
     "specs": [
       "Slim single-piece snap-on shell",
       "Raised bezel screen protection",
@@ -135168,12 +135173,13 @@ const PRODUCTS = [
     "name": "ASURAE Maria Snap Phone Case – Appaloosa Meadow Golden Hour",
     "category": "phone",
     "line": "ASURAE Maria",
-    "status": "coming-soon",
+    "status": "available",
+    "price": 24.99,
     "supplierVerified": true,
     "img": "images/cases/appaloosa-meadow-golden-hour-case.png",
     "alt": "Design preview: Appaloosa Meadow Golden Hour artwork for this slim snap phone case. Final product photo coming soon.",
     "blurb": "A slim, lightweight case in Mary's design.",
-    "description": "A slim snap-on phone case printed with Mary's Appaloosa Meadow Golden Hour design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Exact phone models are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "description": "A slim snap-on phone case printed with Mary's Appaloosa Meadow Golden Hour design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Pick your exact phone model at checkout.",
     "specs": [
       "Slim single-piece snap-on shell",
       "Raised bezel screen protection",
@@ -135193,12 +135199,13 @@ const PRODUCTS = [
     "name": "ASURAE Maria Snap Phone Case – Appaloosa Field Blue Sky",
     "category": "phone",
     "line": "ASURAE Maria",
-    "status": "coming-soon",
+    "status": "available",
+    "price": 24.99,
     "supplierVerified": true,
     "img": "images/cases/appaloosa-field-blue-sky-case.png",
     "alt": "Design preview: Appaloosa Field Blue Sky artwork for this slim snap phone case. Final product photo coming soon.",
     "blurb": "A slim, lightweight case in Mary's design.",
-    "description": "A slim snap-on phone case printed with Mary's Appaloosa Field Blue Sky design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Exact phone models are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "description": "A slim snap-on phone case printed with Mary's Appaloosa Field Blue Sky design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Pick your exact phone model at checkout.",
     "specs": [
       "Slim single-piece snap-on shell",
       "Raised bezel screen protection",
@@ -135218,12 +135225,13 @@ const PRODUCTS = [
     "name": "ASURAE Maria Snap Phone Case – Appaloosa Field Sunset",
     "category": "phone",
     "line": "ASURAE Maria",
-    "status": "coming-soon",
+    "status": "available",
+    "price": 24.99,
     "supplierVerified": true,
     "img": "images/cases/appaloosa-field-sunset-case.png",
     "alt": "Design preview: Appaloosa Field Sunset artwork for this slim snap phone case. Final product photo coming soon.",
     "blurb": "A slim, lightweight case in Mary's design.",
-    "description": "A slim snap-on phone case printed with Mary's Appaloosa Field Sunset design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Exact phone models are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "description": "A slim snap-on phone case printed with Mary's Appaloosa Field Sunset design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Pick your exact phone model at checkout.",
     "specs": [
       "Slim single-piece snap-on shell",
       "Raised bezel screen protection",
@@ -135243,12 +135251,13 @@ const PRODUCTS = [
     "name": "ASURAE Maria Snap Phone Case – Kittens",
     "category": "phone",
     "line": "ASURAE Maria",
-    "status": "coming-soon",
+    "status": "available",
+    "price": 24.99,
     "supplierVerified": true,
     "img": "images/cases/kittens-case.png",
     "alt": "Design preview: Kittens artwork for this slim snap phone case. Final product photo coming soon.",
     "blurb": "A slim, lightweight case in Mary's design.",
-    "description": "A slim snap-on phone case printed with Mary's Kittens design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Exact phone models are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "description": "A slim snap-on phone case printed with Mary's Kittens design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Pick your exact phone model at checkout.",
     "specs": [
       "Slim single-piece snap-on shell",
       "Raised bezel screen protection",
@@ -135268,12 +135277,13 @@ const PRODUCTS = [
     "name": "ASURAE Maria Snap Phone Case – Princess",
     "category": "phone",
     "line": "ASURAE Maria",
-    "status": "coming-soon",
+    "status": "available",
+    "price": 24.99,
     "supplierVerified": true,
     "img": "images/cases/princess-case.png",
     "alt": "Design preview: Princess artwork for this slim snap phone case. Final product photo coming soon.",
     "blurb": "A slim, lightweight case in Mary's design.",
-    "description": "A slim snap-on phone case printed with Mary's Princess design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Exact phone models are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "description": "A slim snap-on phone case printed with Mary's Princess design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Pick your exact phone model at checkout.",
     "specs": [
       "Slim single-piece snap-on shell",
       "Raised bezel screen protection",
@@ -135293,12 +135303,13 @@ const PRODUCTS = [
     "name": "ASURAE Maria Snap Phone Case – Clouds",
     "category": "phone",
     "line": "ASURAE Maria",
-    "status": "coming-soon",
+    "status": "available",
+    "price": 24.99,
     "supplierVerified": true,
     "img": "images/cases/clouds-case.png",
     "alt": "Design preview: Clouds artwork for this slim snap phone case. Final product photo coming soon.",
     "blurb": "A slim, lightweight case in Mary's design.",
-    "description": "A slim snap-on phone case printed with Mary's Clouds design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Exact phone models are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "description": "A slim snap-on phone case printed with Mary's Clouds design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Pick your exact phone model at checkout.",
     "specs": [
       "Slim single-piece snap-on shell",
       "Raised bezel screen protection",
@@ -135318,12 +135329,13 @@ const PRODUCTS = [
     "name": "ASURAE Maria Snap Phone Case – Snowy Owl",
     "category": "phone",
     "line": "ASURAE Maria",
-    "status": "coming-soon",
+    "status": "available",
+    "price": 24.99,
     "supplierVerified": true,
     "img": "images/cases/snowy-owl.png",
     "alt": "Design preview: Snowy Owl artwork for this slim snap phone case. Final product photo coming soon.",
     "blurb": "A slim, lightweight case in Mary's design.",
-    "description": "A slim snap-on phone case printed with Mary's Snowy Owl design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Exact phone models are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "description": "A slim snap-on phone case printed with Mary's Snowy Owl design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Pick your exact phone model at checkout.",
     "specs": [
       "Slim single-piece snap-on shell",
       "Raised bezel screen protection",
@@ -135343,12 +135355,13 @@ const PRODUCTS = [
     "name": "ASURAE Maria Snap Phone Case – Winter Dream",
     "category": "phone",
     "line": "ASURAE Maria",
-    "status": "coming-soon",
+    "status": "available",
+    "price": 24.99,
     "supplierVerified": true,
     "img": "images/cases/winter-dream-case.png",
     "alt": "Design preview: Winter Dream artwork for this slim snap phone case. Final product photo coming soon.",
     "blurb": "A slim, lightweight case in Mary's design.",
-    "description": "A slim snap-on phone case printed with Mary's Winter Dream design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Exact phone models are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "description": "A slim snap-on phone case printed with Mary's Winter Dream design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Pick your exact phone model at checkout.",
     "specs": [
       "Slim single-piece snap-on shell",
       "Raised bezel screen protection",
@@ -135368,12 +135381,13 @@ const PRODUCTS = [
     "name": "ASURAE Maria Snap Phone Case – Midnight Dream",
     "category": "phone",
     "line": "ASURAE Maria",
-    "status": "coming-soon",
+    "status": "available",
+    "price": 24.99,
     "supplierVerified": true,
     "img": "images/cases/midnight-dream-case.png",
     "alt": "Design preview: Midnight Dream artwork for this slim snap phone case. Final product photo coming soon.",
     "blurb": "A slim, lightweight case in Mary's design.",
-    "description": "A slim snap-on phone case printed with Mary's Midnight Dream design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Exact phone models are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "description": "A slim snap-on phone case printed with Mary's Midnight Dream design. The single-piece shell keeps the phone's shape without extra bulk, with a raised edge to help guard the screen when the phone is set face-down. Pick your exact phone model at checkout.",
     "specs": [
       "Slim single-piece snap-on shell",
       "Raised bezel screen protection",
@@ -135393,11 +135407,12 @@ const PRODUCTS = [
     "name": "ASURAE Maria Classic Phone Strap – Crossbody",
     "category": "phone",
     "line": "ASURAE Maria",
-    "status": "coming-soon",
+    "status": "available",
+    "price": 21.99,
     "supplierVerified": true,
     "alt": "Placeholder: an adjustable crossbody phone strap. Final product photo coming soon.",
     "blurb": "Wear your phone hands-free, crossbody style.",
-    "description": "An adjustable crossbody phone strap in durable nylon that locks into your phone case in seconds and leaves the charging port open, so you can charge without taking it off. It works with all phone models and cases. Colors are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "description": "An adjustable crossbody phone strap in durable nylon that locks into your phone case in seconds and leaves the charging port open, so you can charge without taking it off. It works with all phone models and cases. ",
     "specs": [
       "Adjustable crossbody length",
       "Durable nylon",
@@ -135416,11 +135431,12 @@ const PRODUCTS = [
     "name": "ASURAE Maria Classic Phone Strap – Wrist",
     "category": "phone",
     "line": "ASURAE Maria",
-    "status": "coming-soon",
+    "status": "available",
+    "price": 21.99,
     "supplierVerified": true,
     "alt": "Placeholder: a wrist phone strap. Final product photo coming soon.",
     "blurb": "Keep your phone secure on your wrist.",
-    "description": "A wrist phone strap in durable nylon that locks into your phone case in seconds and leaves the charging port open, so you can charge without taking it off. It works with all phone models and cases. Colors are being confirmed before launch — tap Notify me and we'll email you the moment it drops.",
+    "description": "A wrist phone strap in durable nylon that locks into your phone case in seconds and leaves the charging port open, so you can charge without taking it off. It works with all phone models and cases. ",
     "specs": [
       "Wrist length",
       "Durable nylon",
@@ -135463,7 +135479,8 @@ const PRODUCTS = [
     "name": "ASURAE Maria Magnetic Wallet – MagSafe Compatible",
     "category": "phone",
     "line": "ASURAE Maria",
-    "status": "coming-soon",
+    "status": "available",
+    "price": 34.99,
     "supplierVerified": true,
     "alt": "Placeholder: a slim magnetic phone wallet. Final product photo coming soon.",
     "blurb": "Cards on your phone, and it folds into a stand.",
@@ -135486,7 +135503,8 @@ const PRODUCTS = [
     "name": "ASURAE Maria Magnetic Grip – MagSafe Compatible",
     "category": "phone",
     "line": "ASURAE Maria",
-    "status": "coming-soon",
+    "status": "available",
+    "price": 27.99,
     "supplierVerified": true,
     "alt": "Placeholder: a round magnetic phone grip. Final product photo coming soon.",
     "blurb": "A magnetic grip that doubles as a stand.",
@@ -135509,7 +135527,8 @@ const PRODUCTS = [
     "name": "ASURAE Maria Magnetic Ring Holder – MagSafe Compatible",
     "category": "phone",
     "line": "ASURAE Maria",
-    "status": "coming-soon",
+    "status": "available",
+    "price": 29.99,
     "supplierVerified": true,
     "alt": "Placeholder: a magnetic ring phone holder. Final product photo coming soon.",
     "blurb": "A rotating ring grip and stand in one.",
@@ -135619,7 +135638,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Snap Phone Case \u2013 Black Hydrangea Snowball",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 24.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Snap Phone Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "Snap Phone Case in Mary's Black Hydrangea Snowball design.",
@@ -135628,7 +135648,7 @@ const BUNDLES = [
     "Slim single-piece snap-on shell, matte or glossy finish",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -135641,7 +135661,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Snap Phone Case \u2013 Black Marigolds",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 24.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Snap Phone Case \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "Snap Phone Case in Mary's Black Marigolds design.",
@@ -135650,7 +135671,7 @@ const BUNDLES = [
     "Slim single-piece snap-on shell, matte or glossy finish",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -135663,7 +135684,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Snap Phone Case \u2013 Appaloosa Logo",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 24.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Snap Phone Case \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "Snap Phone Case in Mary's Appaloosa Logo design.",
@@ -135672,7 +135694,7 @@ const BUNDLES = [
     "Slim single-piece snap-on shell, matte or glossy finish",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -135685,7 +135707,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Snap Phone Case \u2013 Appaloosa Logo White",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 24.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Snap Phone Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "Snap Phone Case in Mary's Appaloosa Logo White design.",
@@ -135694,7 +135717,7 @@ const BUNDLES = [
     "Slim single-piece snap-on shell, matte or glossy finish",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -135707,7 +135730,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Snap Phone Case \u2013 My Life Coffee My Heart Lattes",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 24.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Snap Phone Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "Snap Phone Case in Mary's My Life Coffee My Heart Lattes design.",
@@ -135716,7 +135740,7 @@ const BUNDLES = [
     "Slim single-piece snap-on shell, matte or glossy finish",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -135729,7 +135753,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Tough Phone Case \u2013 Daffodil Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Daffodil Field. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Daffodil Field design.",
@@ -135738,7 +135763,7 @@ const BUNDLES = [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -135751,7 +135776,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Tough Phone Case \u2013 Rose Garden",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Rose Garden. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Rose Garden design.",
@@ -135760,7 +135786,7 @@ const BUNDLES = [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -135773,7 +135799,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Tough Phone Case \u2013 Sunflower Garden",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Sunflower Garden. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Sunflower Garden design.",
@@ -135782,7 +135809,7 @@ const BUNDLES = [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -135795,7 +135822,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Tough Phone Case \u2013 Tulip Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Tulip Field. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Tulip Field design.",
@@ -135804,7 +135832,7 @@ const BUNDLES = [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -135817,7 +135845,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Tough Phone Case \u2013 Lavender Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Lavender Field. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Lavender Field design.",
@@ -135826,7 +135855,7 @@ const BUNDLES = [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -135839,7 +135868,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Tough Phone Case \u2013 Appaloosa Meadow Golden Hour",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Appaloosa Meadow Golden Hour design.",
@@ -135848,7 +135878,7 @@ const BUNDLES = [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -135861,7 +135891,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Tough Phone Case \u2013 Appaloosa Field Blue Sky",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Appaloosa Field Blue Sky design.",
@@ -135870,7 +135901,7 @@ const BUNDLES = [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -135883,7 +135914,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Tough Phone Case \u2013 Appaloosa Field Sunset",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Appaloosa Field Sunset design.",
@@ -135892,7 +135924,7 @@ const BUNDLES = [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -135905,7 +135937,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Tough Phone Case \u2013 Kittens",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Kittens. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Kittens design.",
@@ -135914,7 +135947,7 @@ const BUNDLES = [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -135927,7 +135960,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Tough Phone Case \u2013 Princess",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Princess. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Princess design.",
@@ -135936,7 +135970,7 @@ const BUNDLES = [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -135949,7 +135983,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Tough Phone Case \u2013 Clouds",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Clouds. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Clouds design.",
@@ -135958,7 +135993,7 @@ const BUNDLES = [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -135971,7 +136006,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Tough Phone Case \u2013 Snowy Owl",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Snowy Owl. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Snowy Owl design.",
@@ -135980,7 +136016,7 @@ const BUNDLES = [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -135993,7 +136029,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Tough Phone Case \u2013 Winter Dream",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Winter Dream. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Winter Dream design.",
@@ -136002,7 +136039,7 @@ const BUNDLES = [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136015,7 +136052,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Tough Phone Case \u2013 Midnight Dream",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Midnight Dream. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Midnight Dream design.",
@@ -136024,7 +136062,7 @@ const BUNDLES = [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136037,7 +136075,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Tough Phone Case \u2013 Black Hydrangea Snowball",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Black Hydrangea Snowball design.",
@@ -136046,7 +136085,7 @@ const BUNDLES = [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136059,7 +136098,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Tough Phone Case \u2013 Black Marigolds",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Black Marigolds design.",
@@ -136068,7 +136108,7 @@ const BUNDLES = [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136081,7 +136121,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Tough Phone Case \u2013 Appaloosa Logo",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Appaloosa Logo design.",
@@ -136090,7 +136131,7 @@ const BUNDLES = [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136103,7 +136144,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Tough Phone Case \u2013 Appaloosa Logo White",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's Appaloosa Logo White design.",
@@ -136112,7 +136154,7 @@ const BUNDLES = [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136125,7 +136167,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Tough Phone Case \u2013 My Life Coffee My Heart Lattes",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Tough Phone Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "Tough Phone Case in Mary's My Life Coffee My Heart Lattes design.",
@@ -136134,7 +136177,7 @@ const BUNDLES = [
     "Dual-layer shell with shock-absorbing liner, glossy full-wrap print",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136147,7 +136190,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Clear Phone Case \u2013 Daffodil Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 24.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Daffodil Field. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Daffodil Field design.",
@@ -136156,7 +136200,7 @@ const BUNDLES = [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136169,7 +136213,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Clear Phone Case \u2013 Rose Garden",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 24.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Rose Garden. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Rose Garden design.",
@@ -136178,7 +136223,7 @@ const BUNDLES = [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136191,7 +136236,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Clear Phone Case \u2013 Sunflower Garden",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 24.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Sunflower Garden. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Sunflower Garden design.",
@@ -136200,7 +136246,7 @@ const BUNDLES = [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136213,7 +136259,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Clear Phone Case \u2013 Tulip Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 24.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Tulip Field. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Tulip Field design.",
@@ -136222,7 +136269,7 @@ const BUNDLES = [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136235,7 +136282,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Clear Phone Case \u2013 Lavender Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 24.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Lavender Field. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Lavender Field design.",
@@ -136244,7 +136292,7 @@ const BUNDLES = [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136257,7 +136305,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Clear Phone Case \u2013 Appaloosa Meadow Golden Hour",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 24.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Appaloosa Meadow Golden Hour design.",
@@ -136266,7 +136315,7 @@ const BUNDLES = [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136279,7 +136328,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Clear Phone Case \u2013 Appaloosa Field Blue Sky",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 24.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Appaloosa Field Blue Sky design.",
@@ -136288,7 +136338,7 @@ const BUNDLES = [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136301,7 +136351,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Clear Phone Case \u2013 Appaloosa Field Sunset",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 24.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Appaloosa Field Sunset design.",
@@ -136310,7 +136361,7 @@ const BUNDLES = [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136323,7 +136374,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Clear Phone Case \u2013 Kittens",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 24.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Kittens. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Kittens design.",
@@ -136332,7 +136384,7 @@ const BUNDLES = [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136345,7 +136397,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Clear Phone Case \u2013 Princess",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 24.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Princess. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Princess design.",
@@ -136354,7 +136407,7 @@ const BUNDLES = [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136367,7 +136420,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Clear Phone Case \u2013 Clouds",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 24.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Clouds. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Clouds design.",
@@ -136376,7 +136430,7 @@ const BUNDLES = [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136389,7 +136443,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Clear Phone Case \u2013 Snowy Owl",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 24.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Snowy Owl. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Snowy Owl design.",
@@ -136398,7 +136453,7 @@ const BUNDLES = [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136411,7 +136466,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Clear Phone Case \u2013 Winter Dream",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 24.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Winter Dream. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Winter Dream design.",
@@ -136420,7 +136476,7 @@ const BUNDLES = [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136433,7 +136489,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Clear Phone Case \u2013 Midnight Dream",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 24.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Midnight Dream. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Midnight Dream design.",
@@ -136442,7 +136499,7 @@ const BUNDLES = [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136455,7 +136512,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Clear Phone Case \u2013 Black Hydrangea Snowball",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 24.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Black Hydrangea Snowball design.",
@@ -136464,7 +136522,7 @@ const BUNDLES = [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136477,7 +136535,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Clear Phone Case \u2013 Black Marigolds",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 24.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Black Marigolds design.",
@@ -136486,7 +136545,7 @@ const BUNDLES = [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136499,7 +136558,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Clear Phone Case \u2013 Appaloosa Logo",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 24.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Appaloosa Logo design.",
@@ -136508,7 +136568,7 @@ const BUNDLES = [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136521,7 +136581,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Clear Phone Case \u2013 Appaloosa Logo White",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 24.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's Appaloosa Logo White design.",
@@ -136530,7 +136591,7 @@ const BUNDLES = [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136543,7 +136604,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Clear Phone Case \u2013 My Life Coffee My Heart Lattes",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 24.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Clear Phone Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "Clear Phone Case in Mary's My Life Coffee My Heart Lattes design.",
@@ -136552,7 +136614,7 @@ const BUNDLES = [
     "Clear body with flexible sides, phone color shows through",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136565,7 +136627,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Daffodil Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Daffodil Field. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Daffodil Field design.",
@@ -136574,7 +136637,7 @@ const BUNDLES = [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136587,7 +136650,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Rose Garden",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Rose Garden. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Rose Garden design.",
@@ -136596,7 +136660,7 @@ const BUNDLES = [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136609,7 +136673,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Sunflower Garden",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Sunflower Garden. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Sunflower Garden design.",
@@ -136618,7 +136683,7 @@ const BUNDLES = [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136631,7 +136696,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Tulip Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Tulip Field. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Tulip Field design.",
@@ -136640,7 +136706,7 @@ const BUNDLES = [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136653,7 +136719,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Lavender Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Lavender Field. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Lavender Field design.",
@@ -136662,7 +136729,7 @@ const BUNDLES = [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136675,7 +136742,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Appaloosa Meadow Golden Hour",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Appaloosa Meadow Golden Hour design.",
@@ -136684,7 +136752,7 @@ const BUNDLES = [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136697,7 +136765,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Appaloosa Field Blue Sky",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Appaloosa Field Blue Sky design.",
@@ -136706,7 +136775,7 @@ const BUNDLES = [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136719,7 +136788,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Appaloosa Field Sunset",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Appaloosa Field Sunset design.",
@@ -136728,7 +136798,7 @@ const BUNDLES = [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136741,7 +136811,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Kittens",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Kittens. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Kittens design.",
@@ -136750,7 +136821,7 @@ const BUNDLES = [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136763,7 +136834,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Princess",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Princess. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Princess design.",
@@ -136772,7 +136844,7 @@ const BUNDLES = [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136785,7 +136857,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Clouds",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Clouds. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Clouds design.",
@@ -136794,7 +136867,7 @@ const BUNDLES = [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136807,7 +136880,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Snowy Owl",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Snowy Owl. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Snowy Owl design.",
@@ -136816,7 +136890,7 @@ const BUNDLES = [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136829,7 +136903,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Winter Dream",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Winter Dream. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Winter Dream design.",
@@ -136838,7 +136913,7 @@ const BUNDLES = [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136851,7 +136926,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Midnight Dream",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Midnight Dream. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Midnight Dream design.",
@@ -136860,7 +136936,7 @@ const BUNDLES = [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136873,7 +136949,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Black Hydrangea Snowball",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Black Hydrangea Snowball design.",
@@ -136882,7 +136959,7 @@ const BUNDLES = [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136895,7 +136972,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Black Marigolds",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Black Marigolds design.",
@@ -136904,7 +136982,7 @@ const BUNDLES = [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136917,7 +136995,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Appaloosa Logo",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Appaloosa Logo design.",
@@ -136926,7 +137005,7 @@ const BUNDLES = [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136939,7 +137018,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 Appaloosa Logo White",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's Appaloosa Logo White design.",
@@ -136948,7 +137028,7 @@ const BUNDLES = [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136961,7 +137041,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Tough Phone Case \u2013 My Life Coffee My Heart Lattes",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Tough Phone Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "MagSafe Tough Phone Case in Mary's My Life Coffee My Heart Lattes design.",
@@ -136970,7 +137051,7 @@ const BUNDLES = [
     "Dual-layer protection with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -136983,7 +137064,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Daffodil Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Daffodil Field. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Daffodil Field design.",
@@ -136992,7 +137074,7 @@ const BUNDLES = [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137005,7 +137087,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Rose Garden",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Rose Garden. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Rose Garden design.",
@@ -137014,7 +137097,7 @@ const BUNDLES = [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137027,7 +137110,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Sunflower Garden",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Sunflower Garden. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Sunflower Garden design.",
@@ -137036,7 +137120,7 @@ const BUNDLES = [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137049,7 +137133,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Tulip Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Tulip Field. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Tulip Field design.",
@@ -137058,7 +137143,7 @@ const BUNDLES = [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137071,7 +137156,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Lavender Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Lavender Field. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Lavender Field design.",
@@ -137080,7 +137166,7 @@ const BUNDLES = [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137093,7 +137179,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Appaloosa Meadow Golden Hour",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Appaloosa Meadow Golden Hour design.",
@@ -137102,7 +137189,7 @@ const BUNDLES = [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137115,7 +137202,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Appaloosa Field Blue Sky",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Appaloosa Field Blue Sky design.",
@@ -137124,7 +137212,7 @@ const BUNDLES = [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137137,7 +137225,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Appaloosa Field Sunset",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Appaloosa Field Sunset design.",
@@ -137146,7 +137235,7 @@ const BUNDLES = [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137159,7 +137248,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Kittens",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Kittens. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Kittens design.",
@@ -137168,7 +137258,7 @@ const BUNDLES = [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137181,7 +137271,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Princess",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Princess. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Princess design.",
@@ -137190,7 +137281,7 @@ const BUNDLES = [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137203,7 +137294,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Clouds",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Clouds. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Clouds design.",
@@ -137212,7 +137304,7 @@ const BUNDLES = [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137225,7 +137317,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Snowy Owl",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Snowy Owl. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Snowy Owl design.",
@@ -137234,7 +137327,7 @@ const BUNDLES = [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137247,7 +137340,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Winter Dream",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Winter Dream. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Winter Dream design.",
@@ -137256,7 +137350,7 @@ const BUNDLES = [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137269,7 +137363,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Midnight Dream",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Midnight Dream. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Midnight Dream design.",
@@ -137278,7 +137373,7 @@ const BUNDLES = [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137291,7 +137386,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Black Hydrangea Snowball",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Black Hydrangea Snowball design.",
@@ -137300,7 +137396,7 @@ const BUNDLES = [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137313,7 +137409,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Black Marigolds",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Black Marigolds design.",
@@ -137322,7 +137419,7 @@ const BUNDLES = [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137335,7 +137432,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Appaloosa Logo",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Appaloosa Logo design.",
@@ -137344,7 +137442,7 @@ const BUNDLES = [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137357,7 +137455,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 Appaloosa Logo White",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's Appaloosa Logo White design.",
@@ -137366,7 +137465,7 @@ const BUNDLES = [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137379,7 +137478,8 @@ const BUNDLES = [
   "name": "ASURAE Maria MagSafe Clear Phone Case \u2013 My Life Coffee My Heart Lattes",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MagSafe Clear Phone Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "MagSafe Clear Phone Case in Mary's My Life Coffee My Heart Lattes design.",
@@ -137388,7 +137488,7 @@ const BUNDLES = [
     "Clear case with built-in magnetic module for iPhone",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137401,7 +137501,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Daffodil Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Daffodil Field. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Daffodil Field design.",
@@ -137410,7 +137511,7 @@ const BUNDLES = [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137423,7 +137524,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Rose Garden",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Rose Garden. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Rose Garden design.",
@@ -137432,7 +137534,7 @@ const BUNDLES = [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137445,7 +137547,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Sunflower Garden",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Sunflower Garden. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Sunflower Garden design.",
@@ -137454,7 +137557,7 @@ const BUNDLES = [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137467,7 +137570,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Tulip Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Tulip Field. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Tulip Field design.",
@@ -137476,7 +137580,7 @@ const BUNDLES = [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137489,7 +137593,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Lavender Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Lavender Field. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Lavender Field design.",
@@ -137498,7 +137603,7 @@ const BUNDLES = [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137511,7 +137616,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Appaloosa Meadow Golden Hour",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Appaloosa Meadow Golden Hour design.",
@@ -137520,7 +137626,7 @@ const BUNDLES = [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137533,7 +137639,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Appaloosa Field Blue Sky",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Appaloosa Field Blue Sky design.",
@@ -137542,7 +137649,7 @@ const BUNDLES = [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137555,7 +137662,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Appaloosa Field Sunset",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Appaloosa Field Sunset design.",
@@ -137564,7 +137672,7 @@ const BUNDLES = [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137577,7 +137685,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Kittens",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Kittens. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Kittens design.",
@@ -137586,7 +137695,7 @@ const BUNDLES = [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137599,7 +137708,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Princess",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Princess. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Princess design.",
@@ -137608,7 +137718,7 @@ const BUNDLES = [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137621,7 +137731,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Clouds",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Clouds. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Clouds design.",
@@ -137630,7 +137741,7 @@ const BUNDLES = [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137643,7 +137754,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Snowy Owl",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Snowy Owl. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Snowy Owl design.",
@@ -137652,7 +137764,7 @@ const BUNDLES = [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137665,7 +137777,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Winter Dream",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Winter Dream. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Winter Dream design.",
@@ -137674,7 +137787,7 @@ const BUNDLES = [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137687,7 +137800,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Midnight Dream",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Midnight Dream. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Midnight Dream design.",
@@ -137696,7 +137810,7 @@ const BUNDLES = [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137709,7 +137823,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Black Hydrangea Snowball",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Black Hydrangea Snowball design.",
@@ -137718,7 +137833,7 @@ const BUNDLES = [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137731,7 +137846,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Black Marigolds",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Black Marigolds design.",
@@ -137740,7 +137856,7 @@ const BUNDLES = [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137753,7 +137869,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Appaloosa Logo",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Appaloosa Logo design.",
@@ -137762,7 +137879,7 @@ const BUNDLES = [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137775,7 +137892,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 Appaloosa Logo White",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's Appaloosa Logo White design.",
@@ -137784,7 +137902,7 @@ const BUNDLES = [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137797,7 +137915,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Tough Phone Case \u2013 My Life Coffee My Heart Lattes",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Tough Phone Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "Magnetic Tough Phone Case in Mary's My Life Coffee My Heart Lattes design.",
@@ -137806,7 +137925,7 @@ const BUNDLES = [
     "Dual-layer protection with magnetic ring for Samsung and Pixel",
     "Every supported model, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137819,7 +137938,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Wallet \u2013 Daffodil Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Daffodil Field. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
@@ -137828,7 +137948,7 @@ const BUNDLES = [
     "Holds 2\u20133 cards",
     "Folds into a stand",
     "Magnetic attachment",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137841,7 +137961,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Grip \u2013 Daffodil Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Daffodil Field. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
@@ -137849,7 +137970,7 @@ const BUNDLES = [
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137982,7 +138103,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Wallet \u2013 Rose Garden",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Rose Garden. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
@@ -137991,7 +138113,7 @@ const BUNDLES = [
     "Holds 2\u20133 cards",
     "Folds into a stand",
     "Magnetic attachment",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138004,7 +138126,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Grip \u2013 Rose Garden",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Rose Garden. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
@@ -138012,7 +138135,7 @@ const BUNDLES = [
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138145,7 +138268,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Wallet \u2013 Sunflower Garden",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Sunflower Garden. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
@@ -138154,7 +138278,7 @@ const BUNDLES = [
     "Holds 2\u20133 cards",
     "Folds into a stand",
     "Magnetic attachment",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138167,7 +138291,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Grip \u2013 Sunflower Garden",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Sunflower Garden. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
@@ -138175,7 +138300,7 @@ const BUNDLES = [
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138308,7 +138433,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Wallet \u2013 Tulip Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Tulip Field. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
@@ -138317,7 +138443,7 @@ const BUNDLES = [
     "Holds 2\u20133 cards",
     "Folds into a stand",
     "Magnetic attachment",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138330,7 +138456,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Grip \u2013 Tulip Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Tulip Field. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
@@ -138338,7 +138465,7 @@ const BUNDLES = [
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138471,7 +138598,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Wallet \u2013 Lavender Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Lavender Field. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
@@ -138480,7 +138608,7 @@ const BUNDLES = [
     "Holds 2\u20133 cards",
     "Folds into a stand",
     "Magnetic attachment",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138493,7 +138621,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Grip \u2013 Lavender Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Lavender Field. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
@@ -138501,7 +138630,7 @@ const BUNDLES = [
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138634,7 +138763,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Wallet \u2013 Appaloosa Meadow Golden Hour",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
@@ -138643,7 +138773,7 @@ const BUNDLES = [
     "Holds 2\u20133 cards",
     "Folds into a stand",
     "Magnetic attachment",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138656,7 +138786,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Grip \u2013 Appaloosa Meadow Golden Hour",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
@@ -138664,7 +138795,7 @@ const BUNDLES = [
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138797,7 +138928,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Wallet \u2013 Appaloosa Field Blue Sky",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
@@ -138806,7 +138938,7 @@ const BUNDLES = [
     "Holds 2\u20133 cards",
     "Folds into a stand",
     "Magnetic attachment",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138819,7 +138951,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Grip \u2013 Appaloosa Field Blue Sky",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
@@ -138827,7 +138960,7 @@ const BUNDLES = [
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138960,7 +139093,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Wallet \u2013 Appaloosa Field Sunset",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
@@ -138969,7 +139103,7 @@ const BUNDLES = [
     "Holds 2\u20133 cards",
     "Folds into a stand",
     "Magnetic attachment",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138982,7 +139116,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Grip \u2013 Appaloosa Field Sunset",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
@@ -138990,7 +139125,7 @@ const BUNDLES = [
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139123,7 +139258,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Wallet \u2013 Kittens",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Kittens. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
@@ -139132,7 +139268,7 @@ const BUNDLES = [
     "Holds 2\u20133 cards",
     "Folds into a stand",
     "Magnetic attachment",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139145,7 +139281,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Grip \u2013 Kittens",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Kittens. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
@@ -139153,7 +139290,7 @@ const BUNDLES = [
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139286,7 +139423,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Wallet \u2013 Princess",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Princess. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
@@ -139295,7 +139433,7 @@ const BUNDLES = [
     "Holds 2\u20133 cards",
     "Folds into a stand",
     "Magnetic attachment",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139308,7 +139446,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Grip \u2013 Princess",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Princess. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
@@ -139316,7 +139455,7 @@ const BUNDLES = [
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139449,7 +139588,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Wallet \u2013 Clouds",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Clouds. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
@@ -139458,7 +139598,7 @@ const BUNDLES = [
     "Holds 2\u20133 cards",
     "Folds into a stand",
     "Magnetic attachment",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139471,7 +139611,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Grip \u2013 Clouds",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Clouds. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
@@ -139479,7 +139620,7 @@ const BUNDLES = [
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139612,7 +139753,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Wallet \u2013 Snowy Owl",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Snowy Owl. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
@@ -139621,7 +139763,7 @@ const BUNDLES = [
     "Holds 2\u20133 cards",
     "Folds into a stand",
     "Magnetic attachment",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139634,7 +139776,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Grip \u2013 Snowy Owl",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Snowy Owl. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
@@ -139642,7 +139785,7 @@ const BUNDLES = [
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139775,7 +139918,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Wallet \u2013 Winter Dream",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Winter Dream. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
@@ -139784,7 +139928,7 @@ const BUNDLES = [
     "Holds 2\u20133 cards",
     "Folds into a stand",
     "Magnetic attachment",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139797,7 +139941,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Grip \u2013 Winter Dream",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Winter Dream. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
@@ -139805,7 +139950,7 @@ const BUNDLES = [
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139938,7 +140083,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Wallet \u2013 Midnight Dream",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Midnight Dream. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
@@ -139947,7 +140093,7 @@ const BUNDLES = [
     "Holds 2\u20133 cards",
     "Folds into a stand",
     "Magnetic attachment",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139960,7 +140106,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Grip \u2013 Midnight Dream",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Midnight Dream. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
@@ -139968,7 +140115,7 @@ const BUNDLES = [
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140101,7 +140248,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Wallet \u2013 Black Hydrangea Snowball",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
@@ -140110,7 +140258,7 @@ const BUNDLES = [
     "Holds 2\u20133 cards",
     "Folds into a stand",
     "Magnetic attachment",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140123,7 +140271,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Grip \u2013 Black Hydrangea Snowball",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
@@ -140131,7 +140280,7 @@ const BUNDLES = [
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140264,7 +140413,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Wallet \u2013 Black Marigolds",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
@@ -140273,7 +140423,7 @@ const BUNDLES = [
     "Holds 2\u20133 cards",
     "Folds into a stand",
     "Magnetic attachment",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140286,7 +140436,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Grip \u2013 Black Marigolds",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
@@ -140294,7 +140445,7 @@ const BUNDLES = [
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140427,7 +140578,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Wallet \u2013 Appaloosa Logo",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
@@ -140436,7 +140588,7 @@ const BUNDLES = [
     "Holds 2\u20133 cards",
     "Folds into a stand",
     "Magnetic attachment",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140449,7 +140601,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Grip \u2013 Appaloosa Logo",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
@@ -140457,7 +140610,7 @@ const BUNDLES = [
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140590,7 +140743,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Wallet \u2013 Appaloosa Logo White",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
@@ -140599,7 +140753,7 @@ const BUNDLES = [
     "Holds 2\u20133 cards",
     "Folds into a stand",
     "Magnetic attachment",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140612,7 +140766,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Grip \u2013 Appaloosa Logo White",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
@@ -140620,7 +140775,7 @@ const BUNDLES = [
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140753,7 +140908,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Wallet \u2013 My Life Coffee My Heart Lattes",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Wallet \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "Magnetic wallet that folds into a stand.",
@@ -140762,7 +140918,7 @@ const BUNDLES = [
     "Holds 2\u20133 cards",
     "Folds into a stand",
     "Magnetic attachment",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140775,7 +140931,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Grip \u2013 My Life Coffee My Heart Lattes",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Grip \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "Magnetic grip in Mary's design.",
@@ -140783,7 +140940,7 @@ const BUNDLES = [
   "specs": [
     "Magnetic attachment",
     "Secure one-hand grip",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144108,7 +144265,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Classic Phone Strap \u2013 Crossbody, Beige",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 21.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Classic Phone Strap \u2013 Crossbody, Beige. Final product photo coming soon.",
   "blurb": "Beige crossbody phone strap.",
@@ -144118,7 +144276,7 @@ const BUNDLES = [
     "Crossbody length",
     "Durable nylon",
     "Works with all phones",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144130,7 +144288,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Classic Phone Strap \u2013 Wrist, Beige",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 21.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Classic Phone Strap \u2013 Wrist, Beige. Final product photo coming soon.",
   "blurb": "Beige wrist phone strap.",
@@ -144140,7 +144299,7 @@ const BUNDLES = [
     "Wrist length",
     "Durable nylon",
     "Works with all phones",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144152,7 +144311,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Classic Phone Strap \u2013 Crossbody, Black",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 21.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Classic Phone Strap \u2013 Crossbody, Black. Final product photo coming soon.",
   "blurb": "Black crossbody phone strap.",
@@ -144162,7 +144322,7 @@ const BUNDLES = [
     "Crossbody length",
     "Durable nylon",
     "Works with all phones",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144174,7 +144334,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Classic Phone Strap \u2013 Wrist, Black",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 21.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Classic Phone Strap \u2013 Wrist, Black. Final product photo coming soon.",
   "blurb": "Black wrist phone strap.",
@@ -144184,7 +144345,7 @@ const BUNDLES = [
     "Wrist length",
     "Durable nylon",
     "Works with all phones",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144215,7 +144376,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Ring Holder \u2013 White",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Ring Holder \u2013 White. Final product photo coming soon.",
   "blurb": "White magnetic ring holder with metal mount ring.",
@@ -144223,7 +144385,7 @@ const BUNDLES = [
   "specs": [
     "White",
     "Metal mount ring included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144235,7 +144397,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Magnetic Ring Holder \u2013 Black",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Ring Holder \u2013 Black. Final product photo coming soon.",
   "blurb": "Black magnetic ring holder with metal mount ring.",
@@ -144243,7 +144406,7 @@ const BUNDLES = [
   "specs": [
     "Black",
     "Metal mount ring included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144255,7 +144418,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 11, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 11, single.",
@@ -144265,7 +144429,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144277,7 +144441,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 11, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 11, 2-pack.",
@@ -144287,7 +144452,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144299,7 +144464,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 11, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 11, 3-pack.",
@@ -144309,7 +144475,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144321,7 +144487,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 11, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 11, 5-pack.",
@@ -144331,7 +144498,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144365,7 +144532,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 11 Pro, single.",
@@ -144375,7 +144543,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144387,7 +144555,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 11 Pro, 2-pack.",
@@ -144397,7 +144566,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144409,7 +144578,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 11 Pro, 3-pack.",
@@ -144419,7 +144589,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144431,7 +144601,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 11 Pro, 5-pack.",
@@ -144441,7 +144612,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144475,7 +144646,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro Max, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro Max, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 11 Pro Max, single.",
@@ -144485,7 +144657,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144497,7 +144669,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro Max, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro Max, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 11 Pro Max, 2-pack.",
@@ -144507,7 +144680,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144519,7 +144692,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro Max, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro Max, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 11 Pro Max, 3-pack.",
@@ -144529,7 +144703,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144541,7 +144715,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro Max, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro Max, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 11 Pro Max, 5-pack.",
@@ -144551,7 +144726,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144585,7 +144760,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12, single.",
@@ -144595,7 +144771,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144607,7 +144783,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12, 2-pack.",
@@ -144617,7 +144794,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144629,7 +144806,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12, 3-pack.",
@@ -144639,7 +144817,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144651,7 +144829,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12, 5-pack.",
@@ -144661,7 +144840,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144695,7 +144874,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12 mini, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 mini, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12 mini, single.",
@@ -144705,7 +144885,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144717,7 +144897,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12 mini, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 mini, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12 mini, 2-pack.",
@@ -144727,7 +144908,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144739,7 +144920,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12 mini, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 mini, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12 mini, 3-pack.",
@@ -144749,7 +144931,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144761,7 +144943,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12 mini, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 mini, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12 mini, 5-pack.",
@@ -144771,7 +144954,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144805,7 +144988,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12 Pro, single.",
@@ -144815,7 +144999,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144827,7 +145011,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12 Pro, 2-pack.",
@@ -144837,7 +145022,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144849,7 +145034,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12 Pro, 3-pack.",
@@ -144859,7 +145045,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144871,7 +145057,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12 Pro, 5-pack.",
@@ -144881,7 +145068,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144915,7 +145102,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro Max, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro Max, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12 Pro Max, single.",
@@ -144925,7 +145113,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144937,7 +145125,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro Max, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro Max, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12 Pro Max, 2-pack.",
@@ -144947,7 +145136,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144959,7 +145148,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro Max, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro Max, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12 Pro Max, 3-pack.",
@@ -144969,7 +145159,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144981,7 +145171,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro Max, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro Max, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12 Pro Max, 5-pack.",
@@ -144991,7 +145182,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145025,7 +145216,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13, single.",
@@ -145035,7 +145227,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145047,7 +145239,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13, 2-pack.",
@@ -145057,7 +145250,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145069,7 +145262,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13, 3-pack.",
@@ -145079,7 +145273,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145091,7 +145285,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13, 5-pack.",
@@ -145101,7 +145296,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145135,7 +145330,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13 mini, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 mini, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13 mini, single.",
@@ -145145,7 +145341,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145157,7 +145353,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13 mini, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 mini, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13 mini, 2-pack.",
@@ -145167,7 +145364,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145179,7 +145376,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13 mini, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 mini, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13 mini, 3-pack.",
@@ -145189,7 +145387,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145201,7 +145399,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13 mini, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 mini, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13 mini, 5-pack.",
@@ -145211,7 +145410,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145245,7 +145444,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13 Pro, single.",
@@ -145255,7 +145455,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145267,7 +145467,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13 Pro, 2-pack.",
@@ -145277,7 +145478,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145289,7 +145490,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13 Pro, 3-pack.",
@@ -145299,7 +145501,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145311,7 +145513,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13 Pro, 5-pack.",
@@ -145321,7 +145524,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145355,7 +145558,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro Max, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro Max, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13 Pro Max, single.",
@@ -145365,7 +145569,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145377,7 +145581,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro Max, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro Max, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13 Pro Max, 2-pack.",
@@ -145387,7 +145592,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145399,7 +145604,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro Max, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro Max, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13 Pro Max, 3-pack.",
@@ -145409,7 +145615,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145421,7 +145627,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro Max, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro Max, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13 Pro Max, 5-pack.",
@@ -145431,7 +145638,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145465,7 +145672,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14, single.",
@@ -145475,7 +145683,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145487,7 +145695,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14, 2-pack.",
@@ -145497,7 +145706,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145509,7 +145718,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14, 3-pack.",
@@ -145519,7 +145729,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145531,7 +145741,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14, 5-pack.",
@@ -145541,7 +145752,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145575,7 +145786,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Plus, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Plus, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14 Plus, single.",
@@ -145585,7 +145797,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145597,7 +145809,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Plus, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Plus, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14 Plus, 2-pack.",
@@ -145607,7 +145820,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145619,7 +145832,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Plus, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Plus, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14 Plus, 3-pack.",
@@ -145629,7 +145843,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145641,7 +145855,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Plus, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Plus, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14 Plus, 5-pack.",
@@ -145651,7 +145866,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145685,7 +145900,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14 Pro, single.",
@@ -145695,7 +145911,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145707,7 +145923,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14 Pro, 2-pack.",
@@ -145717,7 +145934,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145729,7 +145946,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14 Pro, 3-pack.",
@@ -145739,7 +145957,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145751,7 +145969,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14 Pro, 5-pack.",
@@ -145761,7 +145980,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145795,7 +146014,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro Max, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro Max, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14 Pro Max, single.",
@@ -145805,7 +146025,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145817,7 +146037,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro Max, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro Max, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14 Pro Max, 2-pack.",
@@ -145827,7 +146048,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145839,7 +146060,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro Max, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro Max, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14 Pro Max, 3-pack.",
@@ -145849,7 +146071,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145861,7 +146083,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro Max, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro Max, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14 Pro Max, 5-pack.",
@@ -145871,7 +146094,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145905,7 +146128,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15, single.",
@@ -145915,7 +146139,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145927,7 +146151,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15, 2-pack.",
@@ -145937,7 +146162,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145949,7 +146174,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15, 3-pack.",
@@ -145959,7 +146185,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145971,7 +146197,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15, 5-pack.",
@@ -145981,7 +146208,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146015,7 +146242,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Plus, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Plus, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15 Plus, single.",
@@ -146025,7 +146253,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146037,7 +146265,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Plus, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Plus, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15 Plus, 2-pack.",
@@ -146047,7 +146276,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146059,7 +146288,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Plus, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Plus, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15 Plus, 3-pack.",
@@ -146069,7 +146299,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146081,7 +146311,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Plus, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Plus, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15 Plus, 5-pack.",
@@ -146091,7 +146322,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146125,7 +146356,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15 Pro, single.",
@@ -146135,7 +146367,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146147,7 +146379,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15 Pro, 2-pack.",
@@ -146157,7 +146390,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146169,7 +146402,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15 Pro, 3-pack.",
@@ -146179,7 +146413,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146191,7 +146425,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15 Pro, 5-pack.",
@@ -146201,7 +146436,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146235,7 +146470,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro Max, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro Max, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15 Pro Max, single.",
@@ -146245,7 +146481,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146257,7 +146493,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro Max, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro Max, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15 Pro Max, 2-pack.",
@@ -146267,7 +146504,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146279,7 +146516,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro Max, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro Max, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15 Pro Max, 3-pack.",
@@ -146289,7 +146527,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146301,7 +146539,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro Max, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro Max, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15 Pro Max, 5-pack.",
@@ -146311,7 +146550,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146345,7 +146584,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16, single.",
@@ -146355,7 +146595,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146367,7 +146607,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16, 2-pack.",
@@ -146377,7 +146618,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146389,7 +146630,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16, 3-pack.",
@@ -146399,7 +146641,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146411,7 +146653,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16, 5-pack.",
@@ -146421,7 +146664,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146455,7 +146698,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Plus, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Plus, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16 Plus, single.",
@@ -146465,7 +146709,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146477,7 +146721,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Plus, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Plus, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16 Plus, 2-pack.",
@@ -146487,7 +146732,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146499,7 +146744,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Plus, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Plus, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16 Plus, 3-pack.",
@@ -146509,7 +146755,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146521,7 +146767,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Plus, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Plus, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16 Plus, 5-pack.",
@@ -146531,7 +146778,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146565,7 +146812,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16 Pro, single.",
@@ -146575,7 +146823,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146587,7 +146835,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16 Pro, 2-pack.",
@@ -146597,7 +146846,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146609,7 +146858,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16 Pro, 3-pack.",
@@ -146619,7 +146869,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146631,7 +146881,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16 Pro, 5-pack.",
@@ -146641,7 +146892,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146675,7 +146926,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro Max, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro Max, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16 Pro Max, single.",
@@ -146685,7 +146937,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146697,7 +146949,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro Max, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro Max, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16 Pro Max, 2-pack.",
@@ -146707,7 +146960,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146719,7 +146972,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro Max, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro Max, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16 Pro Max, 3-pack.",
@@ -146729,7 +146983,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146741,7 +146995,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro Max, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro Max, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16 Pro Max, 5-pack.",
@@ -146751,7 +147006,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146785,7 +147040,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16e, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16e, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16e, single.",
@@ -146795,7 +147051,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146807,7 +147063,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16e, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16e, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16e, 2-pack.",
@@ -146817,7 +147074,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146829,7 +147086,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16e, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16e, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16e, 3-pack.",
@@ -146839,7 +147097,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146851,7 +147109,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16e, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16e, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16e, 5-pack.",
@@ -146861,7 +147120,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146895,7 +147154,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17, single.",
@@ -146905,7 +147165,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146917,7 +147177,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17, 2-pack.",
@@ -146927,7 +147188,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146939,7 +147200,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17, 3-pack.",
@@ -146949,7 +147211,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146961,7 +147223,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17, 5-pack.",
@@ -146971,7 +147234,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147005,7 +147268,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Air, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Air, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17 Air, single.",
@@ -147015,7 +147279,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147027,7 +147291,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Air, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Air, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17 Air, 2-pack.",
@@ -147037,7 +147302,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147049,7 +147314,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Air, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Air, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17 Air, 3-pack.",
@@ -147059,7 +147325,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147071,7 +147337,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Air, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Air, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17 Air, 5-pack.",
@@ -147081,7 +147348,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147115,7 +147382,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17 Pro, single.",
@@ -147125,7 +147393,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147137,7 +147405,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17 Pro, 2-pack.",
@@ -147147,7 +147416,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147159,7 +147428,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17 Pro, 3-pack.",
@@ -147169,7 +147439,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147181,7 +147451,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17 Pro, 5-pack.",
@@ -147191,7 +147462,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147225,7 +147496,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro Max, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro Max, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17 Pro Max, single.",
@@ -147235,7 +147507,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147247,7 +147519,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro Max, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro Max, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17 Pro Max, 2-pack.",
@@ -147257,7 +147530,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147269,7 +147542,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro Max, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro Max, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17 Pro Max, 3-pack.",
@@ -147279,7 +147553,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147291,7 +147565,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro Max, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro Max, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17 Pro Max, 5-pack.",
@@ -147301,7 +147576,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147335,7 +147610,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17e, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17e, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17e, single.",
@@ -147345,7 +147621,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147357,7 +147633,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17e, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17e, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17e, 2-pack.",
@@ -147367,7 +147644,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147379,7 +147656,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17e, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17e, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17e, 3-pack.",
@@ -147389,7 +147667,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147401,7 +147679,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17e, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17e, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17e, 5-pack.",
@@ -147411,7 +147690,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147445,7 +147724,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 18 Pro, single.",
@@ -147455,7 +147735,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147467,7 +147747,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 18 Pro, 2-pack.",
@@ -147477,7 +147758,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147489,7 +147770,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 18 Pro, 3-pack.",
@@ -147499,7 +147781,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147511,7 +147793,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 18 Pro, 5-pack.",
@@ -147521,7 +147804,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147555,7 +147838,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro Max, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro Max, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 18 Pro Max, single.",
@@ -147565,7 +147849,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147577,7 +147861,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro Max, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro Max, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 18 Pro Max, 2-pack.",
@@ -147587,7 +147872,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147599,7 +147884,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro Max, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro Max, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 18 Pro Max, 3-pack.",
@@ -147609,7 +147895,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147621,7 +147907,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro Max, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro Max, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 18 Pro Max, 5-pack.",
@@ -147631,7 +147918,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147665,7 +147952,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S20, single.",
@@ -147675,7 +147963,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147687,7 +147975,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S20, 2-pack.",
@@ -147697,7 +147986,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147709,7 +147998,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S20, 3-pack.",
@@ -147719,7 +148009,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147731,7 +148021,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S20, 5-pack.",
@@ -147741,7 +148032,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147775,7 +148066,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Plus, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Plus, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S20 Plus, single.",
@@ -147785,7 +148077,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147797,7 +148089,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Plus, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Plus, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S20 Plus, 2-pack.",
@@ -147807,7 +148100,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147819,7 +148112,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Plus, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Plus, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S20 Plus, 3-pack.",
@@ -147829,7 +148123,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147841,7 +148135,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Plus, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Plus, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S20 Plus, 5-pack.",
@@ -147851,7 +148146,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147885,7 +148180,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Ultra, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Ultra, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S20 Ultra, single.",
@@ -147895,7 +148191,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147907,7 +148203,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Ultra, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Ultra, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S20 Ultra, 2-pack.",
@@ -147917,7 +148214,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147929,7 +148226,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Ultra, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Ultra, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S20 Ultra, 3-pack.",
@@ -147939,7 +148237,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147951,7 +148249,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Ultra, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Ultra, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S20 Ultra, 5-pack.",
@@ -147961,7 +148260,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147995,7 +148294,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S21, single.",
@@ -148005,7 +148305,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148017,7 +148317,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S21, 2-pack.",
@@ -148027,7 +148328,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148039,7 +148340,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S21, 3-pack.",
@@ -148049,7 +148351,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148061,7 +148363,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S21, 5-pack.",
@@ -148071,7 +148374,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148105,7 +148408,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Plus, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Plus, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S21 Plus, single.",
@@ -148115,7 +148419,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148127,7 +148431,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Plus, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Plus, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S21 Plus, 2-pack.",
@@ -148137,7 +148442,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148149,7 +148454,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Plus, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Plus, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S21 Plus, 3-pack.",
@@ -148159,7 +148465,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148171,7 +148477,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Plus, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Plus, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S21 Plus, 5-pack.",
@@ -148181,7 +148488,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148215,7 +148522,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Ultra, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Ultra, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S21 Ultra, single.",
@@ -148225,7 +148533,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148237,7 +148545,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Ultra, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Ultra, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S21 Ultra, 2-pack.",
@@ -148247,7 +148556,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148259,7 +148568,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Ultra, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Ultra, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S21 Ultra, 3-pack.",
@@ -148269,7 +148579,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148281,7 +148591,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Ultra, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Ultra, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S21 Ultra, 5-pack.",
@@ -148291,7 +148602,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148325,7 +148636,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S22, single.",
@@ -148335,7 +148647,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148347,7 +148659,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S22, 2-pack.",
@@ -148357,7 +148670,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148369,7 +148682,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S22, 3-pack.",
@@ -148379,7 +148693,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148391,7 +148705,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S22, 5-pack.",
@@ -148401,7 +148716,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148435,7 +148750,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Plus, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Plus, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S22 Plus, single.",
@@ -148445,7 +148761,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148457,7 +148773,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Plus, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Plus, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S22 Plus, 2-pack.",
@@ -148467,7 +148784,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148479,7 +148796,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Plus, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Plus, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S22 Plus, 3-pack.",
@@ -148489,7 +148807,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148501,7 +148819,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Plus, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Plus, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S22 Plus, 5-pack.",
@@ -148511,7 +148830,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148545,7 +148864,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Ultra, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Ultra, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S22 Ultra, single.",
@@ -148555,7 +148875,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148567,7 +148887,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Ultra, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Ultra, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S22 Ultra, 2-pack.",
@@ -148577,7 +148898,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148589,7 +148910,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Ultra, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Ultra, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S22 Ultra, 3-pack.",
@@ -148599,7 +148921,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148611,7 +148933,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Ultra, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Ultra, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S22 Ultra, 5-pack.",
@@ -148621,7 +148944,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148655,7 +148978,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S23, single.",
@@ -148665,7 +148989,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148677,7 +149001,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S23, 2-pack.",
@@ -148687,7 +149012,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148699,7 +149024,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S23, 3-pack.",
@@ -148709,7 +149035,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148721,7 +149047,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S23, 5-pack.",
@@ -148731,7 +149058,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148765,7 +149092,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Plus, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Plus, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S23 Plus, single.",
@@ -148775,7 +149103,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148787,7 +149115,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Plus, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Plus, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S23 Plus, 2-pack.",
@@ -148797,7 +149126,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148809,7 +149138,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Plus, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Plus, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S23 Plus, 3-pack.",
@@ -148819,7 +149149,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148831,7 +149161,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Plus, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Plus, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S23 Plus, 5-pack.",
@@ -148841,7 +149172,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148875,7 +149206,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Ultra, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Ultra, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S23 Ultra, single.",
@@ -148885,7 +149217,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148897,7 +149229,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Ultra, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Ultra, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S23 Ultra, 2-pack.",
@@ -148907,7 +149240,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148919,7 +149252,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Ultra, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Ultra, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S23 Ultra, 3-pack.",
@@ -148929,7 +149263,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148941,7 +149275,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Ultra, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Ultra, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S23 Ultra, 5-pack.",
@@ -148951,7 +149286,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148985,7 +149320,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S24, single.",
@@ -148995,7 +149331,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149007,7 +149343,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S24, 2-pack.",
@@ -149017,7 +149354,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149029,7 +149366,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S24, 3-pack.",
@@ -149039,7 +149377,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149051,7 +149389,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S24, 5-pack.",
@@ -149061,7 +149400,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149095,7 +149434,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Plus, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Plus, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S24 Plus, single.",
@@ -149105,7 +149445,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149117,7 +149457,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Plus, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Plus, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S24 Plus, 2-pack.",
@@ -149127,7 +149468,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149139,7 +149480,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Plus, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Plus, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S24 Plus, 3-pack.",
@@ -149149,7 +149491,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149161,7 +149503,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Plus, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Plus, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S24 Plus, 5-pack.",
@@ -149171,7 +149514,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149205,7 +149548,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Ultra, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Ultra, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S24 Ultra, single.",
@@ -149215,7 +149559,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149227,7 +149571,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Ultra, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Ultra, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S24 Ultra, 2-pack.",
@@ -149237,7 +149582,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149249,7 +149594,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Ultra, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Ultra, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S24 Ultra, 3-pack.",
@@ -149259,7 +149605,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149271,7 +149617,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Ultra, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Ultra, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S24 Ultra, 5-pack.",
@@ -149281,7 +149628,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149315,7 +149662,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25, single.",
@@ -149325,7 +149673,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149337,7 +149685,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25, 2-pack.",
@@ -149347,7 +149696,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149359,7 +149708,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25, 3-pack.",
@@ -149369,7 +149719,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149381,7 +149731,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25, 5-pack.",
@@ -149391,7 +149742,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149425,7 +149776,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Plus, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Plus, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25 Plus, single.",
@@ -149435,7 +149787,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149447,7 +149799,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Plus, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Plus, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25 Plus, 2-pack.",
@@ -149457,7 +149810,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149469,7 +149822,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Plus, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Plus, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25 Plus, 3-pack.",
@@ -149479,7 +149833,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149491,7 +149845,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Plus, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Plus, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25 Plus, 5-pack.",
@@ -149501,7 +149856,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149535,7 +149890,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Ultra, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Ultra, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25 Ultra, single.",
@@ -149545,7 +149901,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149557,7 +149913,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Ultra, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Ultra, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25 Ultra, 2-pack.",
@@ -149567,7 +149924,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149579,7 +149936,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Ultra, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Ultra, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25 Ultra, 3-pack.",
@@ -149589,7 +149947,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149601,7 +149959,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Ultra, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Ultra, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25 Ultra, 5-pack.",
@@ -149611,7 +149970,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149645,7 +150004,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Edge, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Edge, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25 Edge, single.",
@@ -149655,7 +150015,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149667,7 +150027,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Edge, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Edge, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25 Edge, 2-pack.",
@@ -149677,7 +150038,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149689,7 +150050,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Edge, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Edge, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25 Edge, 3-pack.",
@@ -149699,7 +150061,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149711,7 +150073,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Edge, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Edge, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25 Edge, 5-pack.",
@@ -149721,7 +150084,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149755,7 +150118,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26, single.",
@@ -149765,7 +150129,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149777,7 +150141,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26, 2-pack.",
@@ -149787,7 +150152,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149799,7 +150164,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26, 3-pack.",
@@ -149809,7 +150175,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149821,7 +150187,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26, 5-pack.",
@@ -149831,7 +150198,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149865,7 +150232,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Plus, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Plus, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26 Plus, single.",
@@ -149875,7 +150243,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149887,7 +150255,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Plus, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Plus, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26 Plus, 2-pack.",
@@ -149897,7 +150266,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149909,7 +150278,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Plus, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Plus, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26 Plus, 3-pack.",
@@ -149919,7 +150289,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149931,7 +150301,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Plus, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Plus, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26 Plus, 5-pack.",
@@ -149941,7 +150312,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149975,7 +150346,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Ultra, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Ultra, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26 Ultra, single.",
@@ -149985,7 +150357,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149997,7 +150369,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Ultra, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Ultra, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26 Ultra, 2-pack.",
@@ -150007,7 +150380,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150019,7 +150392,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Ultra, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Ultra, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26 Ultra, 3-pack.",
@@ -150029,7 +150403,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150041,7 +150415,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Ultra, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Ultra, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26 Ultra, 5-pack.",
@@ -150051,7 +150426,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150085,7 +150460,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 FE, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 FE, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26 FE, single.",
@@ -150095,7 +150471,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150107,7 +150483,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 FE, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 FE, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26 FE, 2-pack.",
@@ -150117,7 +150494,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150129,7 +150506,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 FE, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 FE, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26 FE, 3-pack.",
@@ -150139,7 +150517,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150151,7 +150529,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 FE, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 FE, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26 FE, 5-pack.",
@@ -150161,7 +150540,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150195,7 +150574,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A15, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A15, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A15, single.",
@@ -150205,7 +150585,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150217,7 +150597,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A15, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A15, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A15, 2-pack.",
@@ -150227,7 +150608,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150239,7 +150620,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A15, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A15, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A15, 3-pack.",
@@ -150249,7 +150631,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150261,7 +150643,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A15, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A15, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A15, 5-pack.",
@@ -150271,7 +150654,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150305,7 +150688,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A17, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A17, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A17, single.",
@@ -150315,7 +150699,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150327,7 +150711,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A17, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A17, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A17, 2-pack.",
@@ -150337,7 +150722,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150349,7 +150734,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A17, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A17, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A17, 3-pack.",
@@ -150359,7 +150745,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150371,7 +150757,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A17, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A17, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A17, 5-pack.",
@@ -150381,7 +150768,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150415,7 +150802,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A25, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A25, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A25, single.",
@@ -150425,7 +150813,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150437,7 +150825,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A25, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A25, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A25, 2-pack.",
@@ -150447,7 +150836,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150459,7 +150848,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A25, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A25, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A25, 3-pack.",
@@ -150469,7 +150859,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150481,7 +150871,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A25, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A25, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A25, 5-pack.",
@@ -150491,7 +150882,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150525,7 +150916,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A26, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A26, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A26, single.",
@@ -150535,7 +150927,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150547,7 +150939,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A26, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A26, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A26, 2-pack.",
@@ -150557,7 +150950,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150569,7 +150962,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A26, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A26, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A26, 3-pack.",
@@ -150579,7 +150973,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150591,7 +150985,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A26, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A26, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A26, 5-pack.",
@@ -150601,7 +150996,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150635,7 +151030,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A35, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A35, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A35, single.",
@@ -150645,7 +151041,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150657,7 +151053,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A35, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A35, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A35, 2-pack.",
@@ -150667,7 +151064,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150679,7 +151076,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A35, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A35, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A35, 3-pack.",
@@ -150689,7 +151087,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150701,7 +151099,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A35, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A35, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A35, 5-pack.",
@@ -150711,7 +151110,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150745,7 +151144,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A56, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A56, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A56, single.",
@@ -150755,7 +151155,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150767,7 +151167,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A56, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A56, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A56, 2-pack.",
@@ -150777,7 +151178,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150789,7 +151190,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A56, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A56, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A56, 3-pack.",
@@ -150799,7 +151201,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150811,7 +151213,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A56, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A56, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A56, 5-pack.",
@@ -150821,7 +151224,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150855,7 +151258,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 5, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 5, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 5, single.",
@@ -150865,7 +151269,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150877,7 +151281,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 5, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 5, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 5, 2-pack.",
@@ -150887,7 +151292,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150899,7 +151304,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 5, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 5, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 5, 3-pack.",
@@ -150909,7 +151315,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150921,7 +151327,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 5, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 5, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 5, 5-pack.",
@@ -150931,7 +151338,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150965,7 +151372,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 6, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 6, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 6, single.",
@@ -150975,7 +151383,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150987,7 +151395,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 6, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 6, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 6, 2-pack.",
@@ -150997,7 +151406,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151009,7 +151418,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 6, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 6, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 6, 3-pack.",
@@ -151019,7 +151429,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151031,7 +151441,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 6, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 6, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 6, 5-pack.",
@@ -151041,7 +151452,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151075,7 +151486,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 7, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 7, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 7, single.",
@@ -151085,7 +151497,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151097,7 +151509,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 7, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 7, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 7, 2-pack.",
@@ -151107,7 +151520,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151119,7 +151532,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 7, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 7, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 7, 3-pack.",
@@ -151129,7 +151543,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151141,7 +151555,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 7, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 7, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 7, 5-pack.",
@@ -151151,7 +151566,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151185,7 +151600,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 8, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 8, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 8, single.",
@@ -151195,7 +151611,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151207,7 +151623,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 8, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 8, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 8, 2-pack.",
@@ -151217,7 +151634,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151229,7 +151646,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 8, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 8, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 8, 3-pack.",
@@ -151239,7 +151657,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151251,7 +151669,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 8, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 8, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 8, 5-pack.",
@@ -151261,7 +151680,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151295,7 +151714,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 5, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 5, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 5, single.",
@@ -151305,7 +151725,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151317,7 +151737,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 5, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 5, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 5, 2-pack.",
@@ -151327,7 +151748,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151339,7 +151760,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 5, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 5, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 5, 3-pack.",
@@ -151349,7 +151771,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151361,7 +151783,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 5, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 5, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 5, 5-pack.",
@@ -151371,7 +151794,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151405,7 +151828,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 6, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 6, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 6, single.",
@@ -151415,7 +151839,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151427,7 +151851,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 6, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 6, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 6, 2-pack.",
@@ -151437,7 +151862,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151449,7 +151874,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 6, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 6, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 6, 3-pack.",
@@ -151459,7 +151885,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151471,7 +151897,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 6, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 6, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 6, 5-pack.",
@@ -151481,7 +151908,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151515,7 +151942,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 7, Single",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 19.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 7, Single. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 7, single.",
@@ -151525,7 +151953,7 @@ const BUNDLES = [
     "Single",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151537,7 +151965,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 7, 2-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 29.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 7, 2-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 7, 2-pack.",
@@ -151547,7 +151976,7 @@ const BUNDLES = [
     "2-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151559,7 +151988,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 7, 3-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 7, 3-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 7, 3-pack.",
@@ -151569,7 +151999,7 @@ const BUNDLES = [
     "3-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151581,7 +152011,8 @@ const BUNDLES = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 7, 5-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 54.99,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 7, 5-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 7, 5-pack.",
@@ -151591,7 +152022,7 @@ const BUNDLES = [
     "5-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
