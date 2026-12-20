@@ -107,7 +107,8 @@ function promoRate() {
   const code = getPromoCode();
   return code && PROMO_CODES[code] ? PROMO_CODES[code] : 0;
 }
-function promoUnitPrice(price) {
+function promoUnitPrice(price, product) {
+  if (product && product.saleExcluded) return price; // no-sale-below-cost (Mary, Dec 20 2026)
   const rate = promoRate();
   if (!rate) return price;
   return Math.round(price * (1 - rate) * 100) / 100;
@@ -158,7 +159,7 @@ function shippingFee() { return getShippingSpeed() === "express" && expressEligi
 function payableTotal() {
   return getCart().reduce((sum, i) => {
     const p = getLine(i.id);
-    return sum + (p ? promoUnitPrice(p.price) * i.qty : 0);
+    return sum + (p ? promoUnitPrice(p.price, p) * i.qty : 0);
   }, 0) + shippingFee();
 }
 function promoDiscountAmount() {
@@ -347,7 +348,7 @@ function buildPaypalCartForm() {
     /* Promo-discounted unit price, so PayPal charges exactly the total
      * shown on screen — never the pre-discount price. */
     html += '<input type="hidden" name="item_name_' + n + '" value="' + p.name.replace(/"/g, "&quot;") + '">' +
-      '<input type="hidden" name="amount_' + n + '" value="' + promoUnitPrice(p.price).toFixed(2) + '">' +
+      '<input type="hidden" name="amount_' + n + '" value="' + promoUnitPrice(p.price, p).toFixed(2) + '">' +
       '<input type="hidden" name="quantity_' + n + '" value="' + i.qty + '">';
   });
   if (shippingFee()) {
@@ -557,7 +558,7 @@ function openCheckout() {
   if (!cart.length) return;
   const lines = cart.map(i => {
     const p = getLine(i.id);
-    return '<li><span>' + p.name + " × " + i.qty + "</span><span>" + money(promoUnitPrice(p.price) * i.qty) + "</span></li>";
+    return '<li><span>' + p.name + " × " + i.qty + "</span><span>" + money(promoUnitPrice(p.price, p) * i.qty) + "</span></li>";
   }).join("");
   document.getElementById("order-lines").innerHTML = lines;
   const orderNum = orderNumber();

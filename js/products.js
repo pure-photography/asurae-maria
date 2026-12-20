@@ -137897,14 +137897,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Daffodil Field",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Daffodil Field. Final product photo coming soon.",
   "blurb": "Medium desk mat in Mary's design.",
-  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Daffodil Field design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Daffodil Field design.",
   "specs": [
     "70 x 40 cm / 28 x 16 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137917,14 +137919,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Daffodil Field",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Daffodil Field. Final product photo coming soon.",
   "blurb": "Large desk mat in Mary's design.",
-  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Daffodil Field design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Daffodil Field design.",
   "specs": [
     "90 x 45 cm / 36 x 18 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137939,6 +137943,7 @@ const PRODUCTS = [
   "line": "ASURAE Maria",
   "status": "available",
     "price": 20,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Daffodil Field. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
@@ -137958,14 +137963,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Daffodil Field",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Daffodil Field. Final product photo coming soon.",
   "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
-  "description": "A straw lid water bottle 17 oz printed with Mary's Daffodil Field design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Daffodil Field design.",
   "specs": [
     "Straw Lid Water Bottle 17 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137978,14 +137985,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Daffodil Field",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Daffodil Field. Final product photo coming soon.",
   "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A sport lid water bottle 24 oz printed with Mary's Daffodil Field design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Daffodil Field design.",
   "specs": [
     "Sport Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -137998,14 +138007,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Daffodil Field",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 49.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Daffodil Field. Final product photo coming soon.",
   "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A magnetic lid water bottle 24 oz printed with Mary's Daffodil Field design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Daffodil Field design.",
   "specs": [
     "Magnetic Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138063,14 +138074,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Rose Garden",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Rose Garden. Final product photo coming soon.",
   "blurb": "Medium desk mat in Mary's design.",
-  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Rose Garden design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Rose Garden design.",
   "specs": [
     "70 x 40 cm / 28 x 16 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138083,14 +138096,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Rose Garden",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Rose Garden. Final product photo coming soon.",
   "blurb": "Large desk mat in Mary's design.",
-  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Rose Garden design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Rose Garden design.",
   "specs": [
     "90 x 45 cm / 36 x 18 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138105,6 +138120,7 @@ const PRODUCTS = [
   "line": "ASURAE Maria",
   "status": "available",
     "price": 20,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Rose Garden. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
@@ -138124,14 +138140,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Rose Garden",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Rose Garden. Final product photo coming soon.",
   "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
-  "description": "A straw lid water bottle 17 oz printed with Mary's Rose Garden design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Rose Garden design.",
   "specs": [
     "Straw Lid Water Bottle 17 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138144,14 +138162,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Rose Garden",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Rose Garden. Final product photo coming soon.",
   "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A sport lid water bottle 24 oz printed with Mary's Rose Garden design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Rose Garden design.",
   "specs": [
     "Sport Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138164,14 +138184,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Rose Garden",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 49.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Rose Garden. Final product photo coming soon.",
   "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A magnetic lid water bottle 24 oz printed with Mary's Rose Garden design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Rose Garden design.",
   "specs": [
     "Magnetic Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138229,14 +138251,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Sunflower Garden",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Sunflower Garden. Final product photo coming soon.",
   "blurb": "Medium desk mat in Mary's design.",
-  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Sunflower Garden design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Sunflower Garden design.",
   "specs": [
     "70 x 40 cm / 28 x 16 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138249,14 +138273,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Sunflower Garden",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Sunflower Garden. Final product photo coming soon.",
   "blurb": "Large desk mat in Mary's design.",
-  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Sunflower Garden design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Sunflower Garden design.",
   "specs": [
     "90 x 45 cm / 36 x 18 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138271,6 +138297,7 @@ const PRODUCTS = [
   "line": "ASURAE Maria",
   "status": "available",
     "price": 20,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Sunflower Garden. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
@@ -138290,14 +138317,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Sunflower Garden",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Sunflower Garden. Final product photo coming soon.",
   "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
-  "description": "A straw lid water bottle 17 oz printed with Mary's Sunflower Garden design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Sunflower Garden design.",
   "specs": [
     "Straw Lid Water Bottle 17 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138310,14 +138339,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Sunflower Garden",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Sunflower Garden. Final product photo coming soon.",
   "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A sport lid water bottle 24 oz printed with Mary's Sunflower Garden design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Sunflower Garden design.",
   "specs": [
     "Sport Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138330,14 +138361,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Sunflower Garden",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 49.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Sunflower Garden. Final product photo coming soon.",
   "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A magnetic lid water bottle 24 oz printed with Mary's Sunflower Garden design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Sunflower Garden design.",
   "specs": [
     "Magnetic Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138395,14 +138428,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Tulip Field",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Tulip Field. Final product photo coming soon.",
   "blurb": "Medium desk mat in Mary's design.",
-  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Tulip Field design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Tulip Field design.",
   "specs": [
     "70 x 40 cm / 28 x 16 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138415,14 +138450,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Tulip Field",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Tulip Field. Final product photo coming soon.",
   "blurb": "Large desk mat in Mary's design.",
-  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Tulip Field design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Tulip Field design.",
   "specs": [
     "90 x 45 cm / 36 x 18 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138437,6 +138474,7 @@ const PRODUCTS = [
   "line": "ASURAE Maria",
   "status": "available",
     "price": 20,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Tulip Field. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
@@ -138456,14 +138494,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Tulip Field",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Tulip Field. Final product photo coming soon.",
   "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
-  "description": "A straw lid water bottle 17 oz printed with Mary's Tulip Field design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Tulip Field design.",
   "specs": [
     "Straw Lid Water Bottle 17 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138476,14 +138516,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Tulip Field",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Tulip Field. Final product photo coming soon.",
   "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A sport lid water bottle 24 oz printed with Mary's Tulip Field design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Tulip Field design.",
   "specs": [
     "Sport Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138496,14 +138538,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Tulip Field",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 49.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Tulip Field. Final product photo coming soon.",
   "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A magnetic lid water bottle 24 oz printed with Mary's Tulip Field design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Tulip Field design.",
   "specs": [
     "Magnetic Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138561,14 +138605,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Lavender Field",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Lavender Field. Final product photo coming soon.",
   "blurb": "Medium desk mat in Mary's design.",
-  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Lavender Field design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Lavender Field design.",
   "specs": [
     "70 x 40 cm / 28 x 16 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138581,14 +138627,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Lavender Field",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Lavender Field. Final product photo coming soon.",
   "blurb": "Large desk mat in Mary's design.",
-  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Lavender Field design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Lavender Field design.",
   "specs": [
     "90 x 45 cm / 36 x 18 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138603,6 +138651,7 @@ const PRODUCTS = [
   "line": "ASURAE Maria",
   "status": "available",
     "price": 20,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Lavender Field. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
@@ -138622,14 +138671,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Lavender Field",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Lavender Field. Final product photo coming soon.",
   "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
-  "description": "A straw lid water bottle 17 oz printed with Mary's Lavender Field design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Lavender Field design.",
   "specs": [
     "Straw Lid Water Bottle 17 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138642,14 +138693,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Lavender Field",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Lavender Field. Final product photo coming soon.",
   "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A sport lid water bottle 24 oz printed with Mary's Lavender Field design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Lavender Field design.",
   "specs": [
     "Sport Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138662,14 +138715,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Lavender Field",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 49.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Lavender Field. Final product photo coming soon.",
   "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A magnetic lid water bottle 24 oz printed with Mary's Lavender Field design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Lavender Field design.",
   "specs": [
     "Magnetic Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138727,14 +138782,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Appaloosa Meadow Golden Hour",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
   "blurb": "Medium desk mat in Mary's design.",
-  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Appaloosa Meadow Golden Hour design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Appaloosa Meadow Golden Hour design.",
   "specs": [
     "70 x 40 cm / 28 x 16 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138747,14 +138804,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Appaloosa Meadow Golden Hour",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
   "blurb": "Large desk mat in Mary's design.",
-  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Appaloosa Meadow Golden Hour design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Appaloosa Meadow Golden Hour design.",
   "specs": [
     "90 x 45 cm / 36 x 18 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138769,6 +138828,7 @@ const PRODUCTS = [
   "line": "ASURAE Maria",
   "status": "available",
     "price": 20,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
@@ -138788,14 +138848,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Appaloosa Meadow Golden Hour",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
   "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
-  "description": "A straw lid water bottle 17 oz printed with Mary's Appaloosa Meadow Golden Hour design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Appaloosa Meadow Golden Hour design.",
   "specs": [
     "Straw Lid Water Bottle 17 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138808,14 +138870,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Appaloosa Meadow Golden Hour",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
   "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A sport lid water bottle 24 oz printed with Mary's Appaloosa Meadow Golden Hour design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Appaloosa Meadow Golden Hour design.",
   "specs": [
     "Sport Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138828,14 +138892,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Appaloosa Meadow Golden Hour",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 49.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
   "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A magnetic lid water bottle 24 oz printed with Mary's Appaloosa Meadow Golden Hour design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Appaloosa Meadow Golden Hour design.",
   "specs": [
     "Magnetic Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138893,14 +138959,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Appaloosa Field Blue Sky",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
   "blurb": "Medium desk mat in Mary's design.",
-  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Appaloosa Field Blue Sky design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Appaloosa Field Blue Sky design.",
   "specs": [
     "70 x 40 cm / 28 x 16 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138913,14 +138981,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Appaloosa Field Blue Sky",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
   "blurb": "Large desk mat in Mary's design.",
-  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Appaloosa Field Blue Sky design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Appaloosa Field Blue Sky design.",
   "specs": [
     "90 x 45 cm / 36 x 18 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138935,6 +139005,7 @@ const PRODUCTS = [
   "line": "ASURAE Maria",
   "status": "available",
     "price": 20,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
@@ -138954,14 +139025,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Appaloosa Field Blue Sky",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
   "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
-  "description": "A straw lid water bottle 17 oz printed with Mary's Appaloosa Field Blue Sky design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Appaloosa Field Blue Sky design.",
   "specs": [
     "Straw Lid Water Bottle 17 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138974,14 +139047,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Appaloosa Field Blue Sky",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
   "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A sport lid water bottle 24 oz printed with Mary's Appaloosa Field Blue Sky design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Appaloosa Field Blue Sky design.",
   "specs": [
     "Sport Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -138994,14 +139069,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Appaloosa Field Blue Sky",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 49.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
   "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A magnetic lid water bottle 24 oz printed with Mary's Appaloosa Field Blue Sky design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Appaloosa Field Blue Sky design.",
   "specs": [
     "Magnetic Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139059,14 +139136,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Appaloosa Field Sunset",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
   "blurb": "Medium desk mat in Mary's design.",
-  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Appaloosa Field Sunset design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Appaloosa Field Sunset design.",
   "specs": [
     "70 x 40 cm / 28 x 16 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139079,14 +139158,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Appaloosa Field Sunset",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
   "blurb": "Large desk mat in Mary's design.",
-  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Appaloosa Field Sunset design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Appaloosa Field Sunset design.",
   "specs": [
     "90 x 45 cm / 36 x 18 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139101,6 +139182,7 @@ const PRODUCTS = [
   "line": "ASURAE Maria",
   "status": "available",
     "price": 20,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
@@ -139120,14 +139202,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Appaloosa Field Sunset",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
   "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
-  "description": "A straw lid water bottle 17 oz printed with Mary's Appaloosa Field Sunset design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Appaloosa Field Sunset design.",
   "specs": [
     "Straw Lid Water Bottle 17 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139140,14 +139224,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Appaloosa Field Sunset",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
   "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A sport lid water bottle 24 oz printed with Mary's Appaloosa Field Sunset design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Appaloosa Field Sunset design.",
   "specs": [
     "Sport Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139160,14 +139246,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Appaloosa Field Sunset",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 49.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
   "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A magnetic lid water bottle 24 oz printed with Mary's Appaloosa Field Sunset design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Appaloosa Field Sunset design.",
   "specs": [
     "Magnetic Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139225,14 +139313,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Kittens",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Kittens. Final product photo coming soon.",
   "blurb": "Medium desk mat in Mary's design.",
-  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Kittens design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Kittens design.",
   "specs": [
     "70 x 40 cm / 28 x 16 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139245,14 +139335,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Kittens",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Kittens. Final product photo coming soon.",
   "blurb": "Large desk mat in Mary's design.",
-  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Kittens design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Kittens design.",
   "specs": [
     "90 x 45 cm / 36 x 18 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139267,6 +139359,7 @@ const PRODUCTS = [
   "line": "ASURAE Maria",
   "status": "available",
     "price": 20,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Kittens. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
@@ -139286,14 +139379,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Kittens",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Kittens. Final product photo coming soon.",
   "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
-  "description": "A straw lid water bottle 17 oz printed with Mary's Kittens design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Kittens design.",
   "specs": [
     "Straw Lid Water Bottle 17 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139306,14 +139401,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Kittens",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Kittens. Final product photo coming soon.",
   "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A sport lid water bottle 24 oz printed with Mary's Kittens design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Kittens design.",
   "specs": [
     "Sport Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139326,14 +139423,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Kittens",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 49.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Kittens. Final product photo coming soon.",
   "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A magnetic lid water bottle 24 oz printed with Mary's Kittens design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Kittens design.",
   "specs": [
     "Magnetic Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139391,14 +139490,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Princess",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Princess. Final product photo coming soon.",
   "blurb": "Medium desk mat in Mary's design.",
-  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Princess design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Princess design.",
   "specs": [
     "70 x 40 cm / 28 x 16 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139411,14 +139512,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Princess",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Princess. Final product photo coming soon.",
   "blurb": "Large desk mat in Mary's design.",
-  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Princess design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Princess design.",
   "specs": [
     "90 x 45 cm / 36 x 18 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139433,6 +139536,7 @@ const PRODUCTS = [
   "line": "ASURAE Maria",
   "status": "available",
     "price": 20,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Princess. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
@@ -139452,14 +139556,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Princess",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Princess. Final product photo coming soon.",
   "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
-  "description": "A straw lid water bottle 17 oz printed with Mary's Princess design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Princess design.",
   "specs": [
     "Straw Lid Water Bottle 17 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139472,14 +139578,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Princess",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Princess. Final product photo coming soon.",
   "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A sport lid water bottle 24 oz printed with Mary's Princess design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Princess design.",
   "specs": [
     "Sport Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139492,14 +139600,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Princess",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 49.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Princess. Final product photo coming soon.",
   "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A magnetic lid water bottle 24 oz printed with Mary's Princess design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Princess design.",
   "specs": [
     "Magnetic Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139557,14 +139667,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Clouds",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Clouds. Final product photo coming soon.",
   "blurb": "Medium desk mat in Mary's design.",
-  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Clouds design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Clouds design.",
   "specs": [
     "70 x 40 cm / 28 x 16 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139577,14 +139689,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Clouds",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Clouds. Final product photo coming soon.",
   "blurb": "Large desk mat in Mary's design.",
-  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Clouds design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Clouds design.",
   "specs": [
     "90 x 45 cm / 36 x 18 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139599,6 +139713,7 @@ const PRODUCTS = [
   "line": "ASURAE Maria",
   "status": "available",
     "price": 20,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Clouds. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
@@ -139618,14 +139733,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Clouds",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Clouds. Final product photo coming soon.",
   "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
-  "description": "A straw lid water bottle 17 oz printed with Mary's Clouds design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Clouds design.",
   "specs": [
     "Straw Lid Water Bottle 17 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139638,14 +139755,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Clouds",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Clouds. Final product photo coming soon.",
   "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A sport lid water bottle 24 oz printed with Mary's Clouds design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Clouds design.",
   "specs": [
     "Sport Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139658,14 +139777,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Clouds",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 49.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Clouds. Final product photo coming soon.",
   "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A magnetic lid water bottle 24 oz printed with Mary's Clouds design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Clouds design.",
   "specs": [
     "Magnetic Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139723,14 +139844,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Snowy Owl",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Snowy Owl. Final product photo coming soon.",
   "blurb": "Medium desk mat in Mary's design.",
-  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Snowy Owl design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Snowy Owl design.",
   "specs": [
     "70 x 40 cm / 28 x 16 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139743,14 +139866,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Snowy Owl",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Snowy Owl. Final product photo coming soon.",
   "blurb": "Large desk mat in Mary's design.",
-  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Snowy Owl design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Snowy Owl design.",
   "specs": [
     "90 x 45 cm / 36 x 18 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139765,6 +139890,7 @@ const PRODUCTS = [
   "line": "ASURAE Maria",
   "status": "available",
     "price": 20,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Snowy Owl. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
@@ -139784,14 +139910,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Snowy Owl",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Snowy Owl. Final product photo coming soon.",
   "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
-  "description": "A straw lid water bottle 17 oz printed with Mary's Snowy Owl design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Snowy Owl design.",
   "specs": [
     "Straw Lid Water Bottle 17 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139804,14 +139932,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Snowy Owl",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Snowy Owl. Final product photo coming soon.",
   "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A sport lid water bottle 24 oz printed with Mary's Snowy Owl design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Snowy Owl design.",
   "specs": [
     "Sport Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139824,14 +139954,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Snowy Owl",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 49.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Snowy Owl. Final product photo coming soon.",
   "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A magnetic lid water bottle 24 oz printed with Mary's Snowy Owl design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Snowy Owl design.",
   "specs": [
     "Magnetic Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139889,14 +140021,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Winter Dream",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Winter Dream. Final product photo coming soon.",
   "blurb": "Medium desk mat in Mary's design.",
-  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Winter Dream design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Winter Dream design.",
   "specs": [
     "70 x 40 cm / 28 x 16 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139909,14 +140043,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Winter Dream",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Winter Dream. Final product photo coming soon.",
   "blurb": "Large desk mat in Mary's design.",
-  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Winter Dream design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Winter Dream design.",
   "specs": [
     "90 x 45 cm / 36 x 18 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139931,6 +140067,7 @@ const PRODUCTS = [
   "line": "ASURAE Maria",
   "status": "available",
     "price": 20,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Winter Dream. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
@@ -139950,14 +140087,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Winter Dream",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Winter Dream. Final product photo coming soon.",
   "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
-  "description": "A straw lid water bottle 17 oz printed with Mary's Winter Dream design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Winter Dream design.",
   "specs": [
     "Straw Lid Water Bottle 17 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139970,14 +140109,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Winter Dream",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Winter Dream. Final product photo coming soon.",
   "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A sport lid water bottle 24 oz printed with Mary's Winter Dream design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Winter Dream design.",
   "specs": [
     "Sport Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -139990,14 +140131,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Winter Dream",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 49.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Winter Dream. Final product photo coming soon.",
   "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A magnetic lid water bottle 24 oz printed with Mary's Winter Dream design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Winter Dream design.",
   "specs": [
     "Magnetic Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140055,14 +140198,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Midnight Dream",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Midnight Dream. Final product photo coming soon.",
   "blurb": "Medium desk mat in Mary's design.",
-  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Midnight Dream design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Midnight Dream design.",
   "specs": [
     "70 x 40 cm / 28 x 16 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140075,14 +140220,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Midnight Dream",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Midnight Dream. Final product photo coming soon.",
   "blurb": "Large desk mat in Mary's design.",
-  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Midnight Dream design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Midnight Dream design.",
   "specs": [
     "90 x 45 cm / 36 x 18 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140097,6 +140244,7 @@ const PRODUCTS = [
   "line": "ASURAE Maria",
   "status": "available",
     "price": 20,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Midnight Dream. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
@@ -140116,14 +140264,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Midnight Dream",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Midnight Dream. Final product photo coming soon.",
   "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
-  "description": "A straw lid water bottle 17 oz printed with Mary's Midnight Dream design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Midnight Dream design.",
   "specs": [
     "Straw Lid Water Bottle 17 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140136,14 +140286,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Midnight Dream",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Midnight Dream. Final product photo coming soon.",
   "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A sport lid water bottle 24 oz printed with Mary's Midnight Dream design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Midnight Dream design.",
   "specs": [
     "Sport Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140156,14 +140308,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Midnight Dream",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 49.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Midnight Dream. Final product photo coming soon.",
   "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A magnetic lid water bottle 24 oz printed with Mary's Midnight Dream design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Midnight Dream design.",
   "specs": [
     "Magnetic Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140221,14 +140375,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Black Hydrangea Snowball",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "Medium desk mat in Mary's design.",
-  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Black Hydrangea Snowball design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Black Hydrangea Snowball design.",
   "specs": [
     "70 x 40 cm / 28 x 16 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140241,14 +140397,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Black Hydrangea Snowball",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "Large desk mat in Mary's design.",
-  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Black Hydrangea Snowball design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Black Hydrangea Snowball design.",
   "specs": [
     "90 x 45 cm / 36 x 18 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140263,6 +140421,7 @@ const PRODUCTS = [
   "line": "ASURAE Maria",
   "status": "available",
     "price": 20,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
@@ -140282,14 +140441,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Black Hydrangea Snowball",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
-  "description": "A straw lid water bottle 17 oz printed with Mary's Black Hydrangea Snowball design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Black Hydrangea Snowball design.",
   "specs": [
     "Straw Lid Water Bottle 17 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140302,14 +140463,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Black Hydrangea Snowball",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A sport lid water bottle 24 oz printed with Mary's Black Hydrangea Snowball design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Black Hydrangea Snowball design.",
   "specs": [
     "Sport Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140322,14 +140485,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Black Hydrangea Snowball",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 49.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A magnetic lid water bottle 24 oz printed with Mary's Black Hydrangea Snowball design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Black Hydrangea Snowball design.",
   "specs": [
     "Magnetic Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140387,14 +140552,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Black Marigolds",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "Medium desk mat in Mary's design.",
-  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Black Marigolds design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Black Marigolds design.",
   "specs": [
     "70 x 40 cm / 28 x 16 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140407,14 +140574,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Black Marigolds",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "Large desk mat in Mary's design.",
-  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Black Marigolds design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Black Marigolds design.",
   "specs": [
     "90 x 45 cm / 36 x 18 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140429,6 +140598,7 @@ const PRODUCTS = [
   "line": "ASURAE Maria",
   "status": "available",
     "price": 20,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
@@ -140448,14 +140618,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Black Marigolds",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
-  "description": "A straw lid water bottle 17 oz printed with Mary's Black Marigolds design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Black Marigolds design.",
   "specs": [
     "Straw Lid Water Bottle 17 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140468,14 +140640,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Black Marigolds",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A sport lid water bottle 24 oz printed with Mary's Black Marigolds design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Black Marigolds design.",
   "specs": [
     "Sport Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140488,14 +140662,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Black Marigolds",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 49.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A magnetic lid water bottle 24 oz printed with Mary's Black Marigolds design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Black Marigolds design.",
   "specs": [
     "Magnetic Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140553,14 +140729,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Appaloosa Logo",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "Medium desk mat in Mary's design.",
-  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Appaloosa Logo design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Appaloosa Logo design.",
   "specs": [
     "70 x 40 cm / 28 x 16 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140573,14 +140751,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Appaloosa Logo",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "Large desk mat in Mary's design.",
-  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Appaloosa Logo design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Appaloosa Logo design.",
   "specs": [
     "90 x 45 cm / 36 x 18 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140595,6 +140775,7 @@ const PRODUCTS = [
   "line": "ASURAE Maria",
   "status": "available",
     "price": 20,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
@@ -140614,14 +140795,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Appaloosa Logo",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
-  "description": "A straw lid water bottle 17 oz printed with Mary's Appaloosa Logo design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Appaloosa Logo design.",
   "specs": [
     "Straw Lid Water Bottle 17 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140634,14 +140817,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Appaloosa Logo",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A sport lid water bottle 24 oz printed with Mary's Appaloosa Logo design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Appaloosa Logo design.",
   "specs": [
     "Sport Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140654,14 +140839,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Appaloosa Logo",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 49.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A magnetic lid water bottle 24 oz printed with Mary's Appaloosa Logo design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Appaloosa Logo design.",
   "specs": [
     "Magnetic Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140719,14 +140906,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 Appaloosa Logo White",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "Medium desk mat in Mary's design.",
-  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Appaloosa Logo White design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's Appaloosa Logo White design.",
   "specs": [
     "70 x 40 cm / 28 x 16 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140739,14 +140928,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 Appaloosa Logo White",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "Large desk mat in Mary's design.",
-  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Appaloosa Logo White design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's Appaloosa Logo White design.",
   "specs": [
     "90 x 45 cm / 36 x 18 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140761,6 +140952,7 @@ const PRODUCTS = [
   "line": "ASURAE Maria",
   "status": "available",
     "price": 20,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
@@ -140780,14 +140972,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Appaloosa Logo White",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
-  "description": "A straw lid water bottle 17 oz printed with Mary's Appaloosa Logo White design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's Appaloosa Logo White design.",
   "specs": [
     "Straw Lid Water Bottle 17 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140800,14 +140994,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Appaloosa Logo White",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A sport lid water bottle 24 oz printed with Mary's Appaloosa Logo White design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's Appaloosa Logo White design.",
   "specs": [
     "Sport Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140820,14 +141016,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Appaloosa Logo White",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 49.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A magnetic lid water bottle 24 oz printed with Mary's Appaloosa Logo White design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's Appaloosa Logo White design.",
   "specs": [
     "Magnetic Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140885,14 +141083,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Medium 28x16 \u2013 My Life Coffee My Heart Lattes",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Medium 28x16 \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "Medium desk mat in Mary's design.",
-  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's My Life Coffee My Heart Lattes design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A medium 70 x 40 cm (28 x 16 in) desk mat printed with Mary's My Life Coffee My Heart Lattes design.",
   "specs": [
     "70 x 40 cm / 28 x 16 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140905,14 +141105,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Desk Mat Large 36x18 \u2013 My Life Coffee My Heart Lattes",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Desk Mat Large 36x18 \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "Large desk mat in Mary's design.",
-  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's My Life Coffee My Heart Lattes design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A large 90 x 45 cm (36 x 18 in) desk mat printed with Mary's My Life Coffee My Heart Lattes design.",
   "specs": [
     "90 x 45 cm / 36 x 18 in",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140927,6 +141129,7 @@ const PRODUCTS = [
   "line": "ASURAE Maria",
   "status": "available",
     "price": 20,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria White Glossy Mug \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "White glossy mug in Mary's design.",
@@ -140946,14 +141149,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 My Life Coffee My Heart Lattes",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 39.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Straw Lid Water Bottle 17 oz \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "Straw Lid Water Bottle 17 oz in Mary's design.",
-  "description": "A straw lid water bottle 17 oz printed with Mary's My Life Coffee My Heart Lattes design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A straw lid water bottle 17 oz printed with Mary's My Life Coffee My Heart Lattes design.",
   "specs": [
     "Straw Lid Water Bottle 17 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140966,14 +141171,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 My Life Coffee My Heart Lattes",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Sport Lid Water Bottle 24 oz \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "Sport Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A sport lid water bottle 24 oz printed with Mary's My Life Coffee My Heart Lattes design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A sport lid water bottle 24 oz printed with Mary's My Life Coffee My Heart Lattes design.",
   "specs": [
     "Sport Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -140986,14 +141193,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 My Life Coffee My Heart Lattes",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 49.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Magnetic Lid Water Bottle 24 oz \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "Magnetic Lid Water Bottle 24 oz in Mary's design.",
-  "description": "A magnetic lid water bottle 24 oz printed with Mary's My Life Coffee My Heart Lattes design. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A magnetic lid water bottle 24 oz printed with Mary's My Life Coffee My Heart Lattes design.",
   "specs": [
     "Magnetic Lid Water Bottle 24 oz",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141006,15 +141215,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria iPad Case \u2013 Daffodil Field",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria iPad Case \u2013 Daffodil Field. Final product photo coming soon.",
   "blurb": "iPad Case in Mary's Daffodil Field design.",
-  "description": "A ipad case printed with Mary's Daffodil Field design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A ipad case printed with Mary's Daffodil Field design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141027,15 +141238,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria iPad Case \u2013 Rose Garden",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria iPad Case \u2013 Rose Garden. Final product photo coming soon.",
   "blurb": "iPad Case in Mary's Rose Garden design.",
-  "description": "A ipad case printed with Mary's Rose Garden design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A ipad case printed with Mary's Rose Garden design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141048,15 +141261,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria iPad Case \u2013 Sunflower Garden",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria iPad Case \u2013 Sunflower Garden. Final product photo coming soon.",
   "blurb": "iPad Case in Mary's Sunflower Garden design.",
-  "description": "A ipad case printed with Mary's Sunflower Garden design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A ipad case printed with Mary's Sunflower Garden design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141069,15 +141284,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria iPad Case \u2013 Tulip Field",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria iPad Case \u2013 Tulip Field. Final product photo coming soon.",
   "blurb": "iPad Case in Mary's Tulip Field design.",
-  "description": "A ipad case printed with Mary's Tulip Field design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A ipad case printed with Mary's Tulip Field design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141090,15 +141307,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria iPad Case \u2013 Lavender Field",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria iPad Case \u2013 Lavender Field. Final product photo coming soon.",
   "blurb": "iPad Case in Mary's Lavender Field design.",
-  "description": "A ipad case printed with Mary's Lavender Field design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A ipad case printed with Mary's Lavender Field design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141111,15 +141330,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria iPad Case \u2013 Appaloosa Meadow Golden Hour",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria iPad Case \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
   "blurb": "iPad Case in Mary's Appaloosa Meadow Golden Hour design.",
-  "description": "A ipad case printed with Mary's Appaloosa Meadow Golden Hour design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A ipad case printed with Mary's Appaloosa Meadow Golden Hour design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141132,15 +141353,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria iPad Case \u2013 Appaloosa Field Blue Sky",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria iPad Case \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
   "blurb": "iPad Case in Mary's Appaloosa Field Blue Sky design.",
-  "description": "A ipad case printed with Mary's Appaloosa Field Blue Sky design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A ipad case printed with Mary's Appaloosa Field Blue Sky design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141153,15 +141376,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria iPad Case \u2013 Appaloosa Field Sunset",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria iPad Case \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
   "blurb": "iPad Case in Mary's Appaloosa Field Sunset design.",
-  "description": "A ipad case printed with Mary's Appaloosa Field Sunset design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A ipad case printed with Mary's Appaloosa Field Sunset design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141174,15 +141399,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria iPad Case \u2013 Kittens",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria iPad Case \u2013 Kittens. Final product photo coming soon.",
   "blurb": "iPad Case in Mary's Kittens design.",
-  "description": "A ipad case printed with Mary's Kittens design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A ipad case printed with Mary's Kittens design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141195,15 +141422,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria iPad Case \u2013 Princess",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria iPad Case \u2013 Princess. Final product photo coming soon.",
   "blurb": "iPad Case in Mary's Princess design.",
-  "description": "A ipad case printed with Mary's Princess design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A ipad case printed with Mary's Princess design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141216,15 +141445,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria iPad Case \u2013 Clouds",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria iPad Case \u2013 Clouds. Final product photo coming soon.",
   "blurb": "iPad Case in Mary's Clouds design.",
-  "description": "A ipad case printed with Mary's Clouds design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A ipad case printed with Mary's Clouds design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141237,15 +141468,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria iPad Case \u2013 Snowy Owl",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria iPad Case \u2013 Snowy Owl. Final product photo coming soon.",
   "blurb": "iPad Case in Mary's Snowy Owl design.",
-  "description": "A ipad case printed with Mary's Snowy Owl design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A ipad case printed with Mary's Snowy Owl design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141258,15 +141491,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria iPad Case \u2013 Winter Dream",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria iPad Case \u2013 Winter Dream. Final product photo coming soon.",
   "blurb": "iPad Case in Mary's Winter Dream design.",
-  "description": "A ipad case printed with Mary's Winter Dream design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A ipad case printed with Mary's Winter Dream design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141279,15 +141514,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria iPad Case \u2013 Midnight Dream",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria iPad Case \u2013 Midnight Dream. Final product photo coming soon.",
   "blurb": "iPad Case in Mary's Midnight Dream design.",
-  "description": "A ipad case printed with Mary's Midnight Dream design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A ipad case printed with Mary's Midnight Dream design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141300,15 +141537,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria iPad Case \u2013 Black Hydrangea Snowball",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria iPad Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "iPad Case in Mary's Black Hydrangea Snowball design.",
-  "description": "A ipad case printed with Mary's Black Hydrangea Snowball design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A ipad case printed with Mary's Black Hydrangea Snowball design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141321,15 +141560,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria iPad Case \u2013 Black Marigolds",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria iPad Case \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "iPad Case in Mary's Black Marigolds design.",
-  "description": "A ipad case printed with Mary's Black Marigolds design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A ipad case printed with Mary's Black Marigolds design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141342,15 +141583,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria iPad Case \u2013 Appaloosa Logo",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria iPad Case \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "iPad Case in Mary's Appaloosa Logo design.",
-  "description": "A ipad case printed with Mary's Appaloosa Logo design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A ipad case printed with Mary's Appaloosa Logo design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141363,15 +141606,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria iPad Case \u2013 Appaloosa Logo White",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria iPad Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "iPad Case in Mary's Appaloosa Logo White design.",
-  "description": "A ipad case printed with Mary's Appaloosa Logo White design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A ipad case printed with Mary's Appaloosa Logo White design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141384,15 +141629,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria iPad Case \u2013 My Life Coffee My Heart Lattes",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 44.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria iPad Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "iPad Case in Mary's My Life Coffee My Heart Lattes design.",
-  "description": "A ipad case printed with Mary's My Life Coffee My Heart Lattes design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A ipad case printed with Mary's My Life Coffee My Heart Lattes design. Supported models: iPad 10.9 (10th Gen), iPad 11 A16 (11th Gen), iPad Air 11 (6th/7th Gen), iPad Air 13, iPad Pro 11 (8th Gen), iPad Pro 13 (8th Gen), and older supported iPad models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141405,15 +141652,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria MacBook Case \u2013 Daffodil Field",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Daffodil Field. Final product photo coming soon.",
   "blurb": "MacBook Case in Mary's Daffodil Field design.",
-  "description": "A macbook case printed with Mary's Daffodil Field design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A macbook case printed with Mary's Daffodil Field design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141426,15 +141675,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria MacBook Case \u2013 Rose Garden",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Rose Garden. Final product photo coming soon.",
   "blurb": "MacBook Case in Mary's Rose Garden design.",
-  "description": "A macbook case printed with Mary's Rose Garden design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A macbook case printed with Mary's Rose Garden design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141447,15 +141698,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria MacBook Case \u2013 Sunflower Garden",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Sunflower Garden. Final product photo coming soon.",
   "blurb": "MacBook Case in Mary's Sunflower Garden design.",
-  "description": "A macbook case printed with Mary's Sunflower Garden design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A macbook case printed with Mary's Sunflower Garden design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141468,15 +141721,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria MacBook Case \u2013 Tulip Field",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Tulip Field. Final product photo coming soon.",
   "blurb": "MacBook Case in Mary's Tulip Field design.",
-  "description": "A macbook case printed with Mary's Tulip Field design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A macbook case printed with Mary's Tulip Field design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141489,15 +141744,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria MacBook Case \u2013 Lavender Field",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Lavender Field. Final product photo coming soon.",
   "blurb": "MacBook Case in Mary's Lavender Field design.",
-  "description": "A macbook case printed with Mary's Lavender Field design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A macbook case printed with Mary's Lavender Field design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141510,15 +141767,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria MacBook Case \u2013 Appaloosa Meadow Golden Hour",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
   "blurb": "MacBook Case in Mary's Appaloosa Meadow Golden Hour design.",
-  "description": "A macbook case printed with Mary's Appaloosa Meadow Golden Hour design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A macbook case printed with Mary's Appaloosa Meadow Golden Hour design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141531,15 +141790,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria MacBook Case \u2013 Appaloosa Field Blue Sky",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
   "blurb": "MacBook Case in Mary's Appaloosa Field Blue Sky design.",
-  "description": "A macbook case printed with Mary's Appaloosa Field Blue Sky design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A macbook case printed with Mary's Appaloosa Field Blue Sky design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141552,15 +141813,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria MacBook Case \u2013 Appaloosa Field Sunset",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
   "blurb": "MacBook Case in Mary's Appaloosa Field Sunset design.",
-  "description": "A macbook case printed with Mary's Appaloosa Field Sunset design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A macbook case printed with Mary's Appaloosa Field Sunset design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141573,15 +141836,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria MacBook Case \u2013 Kittens",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Kittens. Final product photo coming soon.",
   "blurb": "MacBook Case in Mary's Kittens design.",
-  "description": "A macbook case printed with Mary's Kittens design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A macbook case printed with Mary's Kittens design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141594,15 +141859,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria MacBook Case \u2013 Princess",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Princess. Final product photo coming soon.",
   "blurb": "MacBook Case in Mary's Princess design.",
-  "description": "A macbook case printed with Mary's Princess design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A macbook case printed with Mary's Princess design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141615,15 +141882,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria MacBook Case \u2013 Clouds",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Clouds. Final product photo coming soon.",
   "blurb": "MacBook Case in Mary's Clouds design.",
-  "description": "A macbook case printed with Mary's Clouds design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A macbook case printed with Mary's Clouds design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141636,15 +141905,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria MacBook Case \u2013 Snowy Owl",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Snowy Owl. Final product photo coming soon.",
   "blurb": "MacBook Case in Mary's Snowy Owl design.",
-  "description": "A macbook case printed with Mary's Snowy Owl design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A macbook case printed with Mary's Snowy Owl design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141657,15 +141928,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria MacBook Case \u2013 Winter Dream",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Winter Dream. Final product photo coming soon.",
   "blurb": "MacBook Case in Mary's Winter Dream design.",
-  "description": "A macbook case printed with Mary's Winter Dream design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A macbook case printed with Mary's Winter Dream design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141678,15 +141951,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria MacBook Case \u2013 Midnight Dream",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Midnight Dream. Final product photo coming soon.",
   "blurb": "MacBook Case in Mary's Midnight Dream design.",
-  "description": "A macbook case printed with Mary's Midnight Dream design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A macbook case printed with Mary's Midnight Dream design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141699,15 +141974,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria MacBook Case \u2013 Black Hydrangea Snowball",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "MacBook Case in Mary's Black Hydrangea Snowball design.",
-  "description": "A macbook case printed with Mary's Black Hydrangea Snowball design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A macbook case printed with Mary's Black Hydrangea Snowball design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141720,15 +141997,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria MacBook Case \u2013 Black Marigolds",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "MacBook Case in Mary's Black Marigolds design.",
-  "description": "A macbook case printed with Mary's Black Marigolds design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A macbook case printed with Mary's Black Marigolds design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141741,15 +142020,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria MacBook Case \u2013 Appaloosa Logo",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "MacBook Case in Mary's Appaloosa Logo design.",
-  "description": "A macbook case printed with Mary's Appaloosa Logo design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A macbook case printed with Mary's Appaloosa Logo design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141762,15 +142043,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria MacBook Case \u2013 Appaloosa Logo White",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MacBook Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "MacBook Case in Mary's Appaloosa Logo White design.",
-  "description": "A macbook case printed with Mary's Appaloosa Logo White design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A macbook case printed with Mary's Appaloosa Logo White design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141783,15 +142066,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria MacBook Case \u2013 My Life Coffee My Heart Lattes",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 42.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria MacBook Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "MacBook Case in Mary's My Life Coffee My Heart Lattes design.",
-  "description": "A macbook case printed with Mary's My Life Coffee My Heart Lattes design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A macbook case printed with Mary's My Life Coffee My Heart Lattes design. Supported models: MacBook Neo 13, MacBook Air 13, MacBook Air 15, MacBook Pro 13, MacBook Pro 14, MacBook Pro 16, and older supported MacBook models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141804,15 +142089,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Daffodil Field",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 64.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Daffodil Field. Final product photo coming soon.",
   "blurb": "Premium Laptop Sleeve in Mary's Daffodil Field design.",
-  "description": "A premium laptop sleeve printed with Mary's Daffodil Field design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A premium laptop sleeve printed with Mary's Daffodil Field design. Supported models: 13 inch, 15 inch, and other supported sizes.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141825,15 +142112,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Rose Garden",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 64.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Rose Garden. Final product photo coming soon.",
   "blurb": "Premium Laptop Sleeve in Mary's Rose Garden design.",
-  "description": "A premium laptop sleeve printed with Mary's Rose Garden design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A premium laptop sleeve printed with Mary's Rose Garden design. Supported models: 13 inch, 15 inch, and other supported sizes.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141846,15 +142135,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Sunflower Garden",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 64.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Sunflower Garden. Final product photo coming soon.",
   "blurb": "Premium Laptop Sleeve in Mary's Sunflower Garden design.",
-  "description": "A premium laptop sleeve printed with Mary's Sunflower Garden design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A premium laptop sleeve printed with Mary's Sunflower Garden design. Supported models: 13 inch, 15 inch, and other supported sizes.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141867,15 +142158,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Tulip Field",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 64.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Tulip Field. Final product photo coming soon.",
   "blurb": "Premium Laptop Sleeve in Mary's Tulip Field design.",
-  "description": "A premium laptop sleeve printed with Mary's Tulip Field design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A premium laptop sleeve printed with Mary's Tulip Field design. Supported models: 13 inch, 15 inch, and other supported sizes.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141888,15 +142181,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Lavender Field",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 64.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Lavender Field. Final product photo coming soon.",
   "blurb": "Premium Laptop Sleeve in Mary's Lavender Field design.",
-  "description": "A premium laptop sleeve printed with Mary's Lavender Field design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A premium laptop sleeve printed with Mary's Lavender Field design. Supported models: 13 inch, 15 inch, and other supported sizes.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141909,15 +142204,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Appaloosa Meadow Golden Hour",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 64.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
   "blurb": "Premium Laptop Sleeve in Mary's Appaloosa Meadow Golden Hour design.",
-  "description": "A premium laptop sleeve printed with Mary's Appaloosa Meadow Golden Hour design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A premium laptop sleeve printed with Mary's Appaloosa Meadow Golden Hour design. Supported models: 13 inch, 15 inch, and other supported sizes.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141930,15 +142227,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Appaloosa Field Blue Sky",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 64.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
   "blurb": "Premium Laptop Sleeve in Mary's Appaloosa Field Blue Sky design.",
-  "description": "A premium laptop sleeve printed with Mary's Appaloosa Field Blue Sky design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A premium laptop sleeve printed with Mary's Appaloosa Field Blue Sky design. Supported models: 13 inch, 15 inch, and other supported sizes.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141951,15 +142250,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Appaloosa Field Sunset",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 64.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
   "blurb": "Premium Laptop Sleeve in Mary's Appaloosa Field Sunset design.",
-  "description": "A premium laptop sleeve printed with Mary's Appaloosa Field Sunset design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A premium laptop sleeve printed with Mary's Appaloosa Field Sunset design. Supported models: 13 inch, 15 inch, and other supported sizes.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141972,15 +142273,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Kittens",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 64.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Kittens. Final product photo coming soon.",
   "blurb": "Premium Laptop Sleeve in Mary's Kittens design.",
-  "description": "A premium laptop sleeve printed with Mary's Kittens design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A premium laptop sleeve printed with Mary's Kittens design. Supported models: 13 inch, 15 inch, and other supported sizes.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -141993,15 +142296,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Princess",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 64.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Princess. Final product photo coming soon.",
   "blurb": "Premium Laptop Sleeve in Mary's Princess design.",
-  "description": "A premium laptop sleeve printed with Mary's Princess design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A premium laptop sleeve printed with Mary's Princess design. Supported models: 13 inch, 15 inch, and other supported sizes.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142014,15 +142319,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Clouds",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 64.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Clouds. Final product photo coming soon.",
   "blurb": "Premium Laptop Sleeve in Mary's Clouds design.",
-  "description": "A premium laptop sleeve printed with Mary's Clouds design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A premium laptop sleeve printed with Mary's Clouds design. Supported models: 13 inch, 15 inch, and other supported sizes.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142035,15 +142342,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Snowy Owl",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 64.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Snowy Owl. Final product photo coming soon.",
   "blurb": "Premium Laptop Sleeve in Mary's Snowy Owl design.",
-  "description": "A premium laptop sleeve printed with Mary's Snowy Owl design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A premium laptop sleeve printed with Mary's Snowy Owl design. Supported models: 13 inch, 15 inch, and other supported sizes.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142056,15 +142365,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Winter Dream",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 64.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Winter Dream. Final product photo coming soon.",
   "blurb": "Premium Laptop Sleeve in Mary's Winter Dream design.",
-  "description": "A premium laptop sleeve printed with Mary's Winter Dream design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A premium laptop sleeve printed with Mary's Winter Dream design. Supported models: 13 inch, 15 inch, and other supported sizes.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142077,15 +142388,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Midnight Dream",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 64.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Midnight Dream. Final product photo coming soon.",
   "blurb": "Premium Laptop Sleeve in Mary's Midnight Dream design.",
-  "description": "A premium laptop sleeve printed with Mary's Midnight Dream design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A premium laptop sleeve printed with Mary's Midnight Dream design. Supported models: 13 inch, 15 inch, and other supported sizes.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142098,15 +142411,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Black Hydrangea Snowball",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 64.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "Premium Laptop Sleeve in Mary's Black Hydrangea Snowball design.",
-  "description": "A premium laptop sleeve printed with Mary's Black Hydrangea Snowball design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A premium laptop sleeve printed with Mary's Black Hydrangea Snowball design. Supported models: 13 inch, 15 inch, and other supported sizes.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142119,15 +142434,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Black Marigolds",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 64.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "Premium Laptop Sleeve in Mary's Black Marigolds design.",
-  "description": "A premium laptop sleeve printed with Mary's Black Marigolds design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A premium laptop sleeve printed with Mary's Black Marigolds design. Supported models: 13 inch, 15 inch, and other supported sizes.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142140,15 +142457,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Appaloosa Logo",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 64.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "Premium Laptop Sleeve in Mary's Appaloosa Logo design.",
-  "description": "A premium laptop sleeve printed with Mary's Appaloosa Logo design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A premium laptop sleeve printed with Mary's Appaloosa Logo design. Supported models: 13 inch, 15 inch, and other supported sizes.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142161,15 +142480,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Laptop Sleeve \u2013 Appaloosa Logo White",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 64.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "Premium Laptop Sleeve in Mary's Appaloosa Logo White design.",
-  "description": "A premium laptop sleeve printed with Mary's Appaloosa Logo White design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A premium laptop sleeve printed with Mary's Appaloosa Logo White design. Supported models: 13 inch, 15 inch, and other supported sizes.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142182,15 +142503,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Laptop Sleeve \u2013 My Life Coffee My Heart Lattes",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 64.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Laptop Sleeve \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "Premium Laptop Sleeve in Mary's My Life Coffee My Heart Lattes design.",
-  "description": "A premium laptop sleeve printed with Mary's My Life Coffee My Heart Lattes design. Supported models: 13 inch, 15 inch, and other supported sizes. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A premium laptop sleeve printed with Mary's My Life Coffee My Heart Lattes design. Supported models: 13 inch, 15 inch, and other supported sizes.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142203,15 +142526,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Kindle Case \u2013 Daffodil Field",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Daffodil Field. Final product photo coming soon.",
   "blurb": "Kindle Case in Mary's Daffodil Field design.",
-  "description": "A kindle case printed with Mary's Daffodil Field design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A kindle case printed with Mary's Daffodil Field design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142224,15 +142549,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Kindle Case \u2013 Rose Garden",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Rose Garden. Final product photo coming soon.",
   "blurb": "Kindle Case in Mary's Rose Garden design.",
-  "description": "A kindle case printed with Mary's Rose Garden design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A kindle case printed with Mary's Rose Garden design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142245,15 +142572,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Kindle Case \u2013 Sunflower Garden",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Sunflower Garden. Final product photo coming soon.",
   "blurb": "Kindle Case in Mary's Sunflower Garden design.",
-  "description": "A kindle case printed with Mary's Sunflower Garden design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A kindle case printed with Mary's Sunflower Garden design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142266,15 +142595,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Kindle Case \u2013 Tulip Field",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Tulip Field. Final product photo coming soon.",
   "blurb": "Kindle Case in Mary's Tulip Field design.",
-  "description": "A kindle case printed with Mary's Tulip Field design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A kindle case printed with Mary's Tulip Field design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142287,15 +142618,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Kindle Case \u2013 Lavender Field",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Lavender Field. Final product photo coming soon.",
   "blurb": "Kindle Case in Mary's Lavender Field design.",
-  "description": "A kindle case printed with Mary's Lavender Field design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A kindle case printed with Mary's Lavender Field design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142308,15 +142641,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Kindle Case \u2013 Appaloosa Meadow Golden Hour",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
   "blurb": "Kindle Case in Mary's Appaloosa Meadow Golden Hour design.",
-  "description": "A kindle case printed with Mary's Appaloosa Meadow Golden Hour design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A kindle case printed with Mary's Appaloosa Meadow Golden Hour design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142329,15 +142664,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Kindle Case \u2013 Appaloosa Field Blue Sky",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
   "blurb": "Kindle Case in Mary's Appaloosa Field Blue Sky design.",
-  "description": "A kindle case printed with Mary's Appaloosa Field Blue Sky design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A kindle case printed with Mary's Appaloosa Field Blue Sky design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142350,15 +142687,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Kindle Case \u2013 Appaloosa Field Sunset",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
   "blurb": "Kindle Case in Mary's Appaloosa Field Sunset design.",
-  "description": "A kindle case printed with Mary's Appaloosa Field Sunset design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A kindle case printed with Mary's Appaloosa Field Sunset design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142371,15 +142710,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Kindle Case \u2013 Kittens",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Kittens. Final product photo coming soon.",
   "blurb": "Kindle Case in Mary's Kittens design.",
-  "description": "A kindle case printed with Mary's Kittens design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A kindle case printed with Mary's Kittens design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142392,15 +142733,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Kindle Case \u2013 Princess",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Princess. Final product photo coming soon.",
   "blurb": "Kindle Case in Mary's Princess design.",
-  "description": "A kindle case printed with Mary's Princess design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A kindle case printed with Mary's Princess design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142413,15 +142756,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Kindle Case \u2013 Clouds",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Clouds. Final product photo coming soon.",
   "blurb": "Kindle Case in Mary's Clouds design.",
-  "description": "A kindle case printed with Mary's Clouds design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A kindle case printed with Mary's Clouds design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142434,15 +142779,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Kindle Case \u2013 Snowy Owl",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Snowy Owl. Final product photo coming soon.",
   "blurb": "Kindle Case in Mary's Snowy Owl design.",
-  "description": "A kindle case printed with Mary's Snowy Owl design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A kindle case printed with Mary's Snowy Owl design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142455,15 +142802,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Kindle Case \u2013 Winter Dream",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Winter Dream. Final product photo coming soon.",
   "blurb": "Kindle Case in Mary's Winter Dream design.",
-  "description": "A kindle case printed with Mary's Winter Dream design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A kindle case printed with Mary's Winter Dream design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142476,15 +142825,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Kindle Case \u2013 Midnight Dream",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Midnight Dream. Final product photo coming soon.",
   "blurb": "Kindle Case in Mary's Midnight Dream design.",
-  "description": "A kindle case printed with Mary's Midnight Dream design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A kindle case printed with Mary's Midnight Dream design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142497,15 +142848,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Kindle Case \u2013 Black Hydrangea Snowball",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "Kindle Case in Mary's Black Hydrangea Snowball design.",
-  "description": "A kindle case printed with Mary's Black Hydrangea Snowball design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A kindle case printed with Mary's Black Hydrangea Snowball design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142518,15 +142871,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Kindle Case \u2013 Black Marigolds",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "Kindle Case in Mary's Black Marigolds design.",
-  "description": "A kindle case printed with Mary's Black Marigolds design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A kindle case printed with Mary's Black Marigolds design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142539,15 +142894,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Kindle Case \u2013 Appaloosa Logo",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "Kindle Case in Mary's Appaloosa Logo design.",
-  "description": "A kindle case printed with Mary's Appaloosa Logo design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A kindle case printed with Mary's Appaloosa Logo design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142560,15 +142917,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Kindle Case \u2013 Appaloosa Logo White",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Kindle Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "Kindle Case in Mary's Appaloosa Logo White design.",
-  "description": "A kindle case printed with Mary's Appaloosa Logo White design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A kindle case printed with Mary's Appaloosa Logo White design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142581,15 +142940,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Kindle Case \u2013 My Life Coffee My Heart Lattes",
   "category": "home",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Kindle Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "Kindle Case in Mary's My Life Coffee My Heart Lattes design.",
-  "description": "A kindle case printed with Mary's My Life Coffee My Heart Lattes design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A kindle case printed with Mary's My Life Coffee My Heart Lattes design. Supported models: Paperwhite 5 (11th Gen), Paperwhite 6 (12th Gen), Paperwhite 6 Signature Edition, Kindle Colorsoft, Kindle Colorsoft Signature Edition, and older supported Kindle models.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142602,15 +142963,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Tough Case \u2013 Daffodil Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Daffodil Field. Final product photo coming soon.",
   "blurb": "AirPods Tough Case in Mary's Daffodil Field design.",
-  "description": "A airpods tough case printed with Mary's Daffodil Field design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods tough case printed with Mary's Daffodil Field design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142623,15 +142986,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Tough Case \u2013 Rose Garden",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Rose Garden. Final product photo coming soon.",
   "blurb": "AirPods Tough Case in Mary's Rose Garden design.",
-  "description": "A airpods tough case printed with Mary's Rose Garden design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods tough case printed with Mary's Rose Garden design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142644,15 +143009,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Tough Case \u2013 Sunflower Garden",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Sunflower Garden. Final product photo coming soon.",
   "blurb": "AirPods Tough Case in Mary's Sunflower Garden design.",
-  "description": "A airpods tough case printed with Mary's Sunflower Garden design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods tough case printed with Mary's Sunflower Garden design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142665,15 +143032,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Tough Case \u2013 Tulip Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Tulip Field. Final product photo coming soon.",
   "blurb": "AirPods Tough Case in Mary's Tulip Field design.",
-  "description": "A airpods tough case printed with Mary's Tulip Field design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods tough case printed with Mary's Tulip Field design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142686,15 +143055,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Tough Case \u2013 Lavender Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Lavender Field. Final product photo coming soon.",
   "blurb": "AirPods Tough Case in Mary's Lavender Field design.",
-  "description": "A airpods tough case printed with Mary's Lavender Field design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods tough case printed with Mary's Lavender Field design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142707,15 +143078,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Tough Case \u2013 Appaloosa Meadow Golden Hour",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
   "blurb": "AirPods Tough Case in Mary's Appaloosa Meadow Golden Hour design.",
-  "description": "A airpods tough case printed with Mary's Appaloosa Meadow Golden Hour design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods tough case printed with Mary's Appaloosa Meadow Golden Hour design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142728,15 +143101,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Tough Case \u2013 Appaloosa Field Blue Sky",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
   "blurb": "AirPods Tough Case in Mary's Appaloosa Field Blue Sky design.",
-  "description": "A airpods tough case printed with Mary's Appaloosa Field Blue Sky design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods tough case printed with Mary's Appaloosa Field Blue Sky design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142749,15 +143124,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Tough Case \u2013 Appaloosa Field Sunset",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
   "blurb": "AirPods Tough Case in Mary's Appaloosa Field Sunset design.",
-  "description": "A airpods tough case printed with Mary's Appaloosa Field Sunset design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods tough case printed with Mary's Appaloosa Field Sunset design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142770,15 +143147,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Tough Case \u2013 Kittens",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Kittens. Final product photo coming soon.",
   "blurb": "AirPods Tough Case in Mary's Kittens design.",
-  "description": "A airpods tough case printed with Mary's Kittens design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods tough case printed with Mary's Kittens design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142791,15 +143170,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Tough Case \u2013 Princess",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Princess. Final product photo coming soon.",
   "blurb": "AirPods Tough Case in Mary's Princess design.",
-  "description": "A airpods tough case printed with Mary's Princess design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods tough case printed with Mary's Princess design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142812,15 +143193,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Tough Case \u2013 Clouds",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Clouds. Final product photo coming soon.",
   "blurb": "AirPods Tough Case in Mary's Clouds design.",
-  "description": "A airpods tough case printed with Mary's Clouds design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods tough case printed with Mary's Clouds design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142833,15 +143216,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Tough Case \u2013 Snowy Owl",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Snowy Owl. Final product photo coming soon.",
   "blurb": "AirPods Tough Case in Mary's Snowy Owl design.",
-  "description": "A airpods tough case printed with Mary's Snowy Owl design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods tough case printed with Mary's Snowy Owl design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142854,15 +143239,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Tough Case \u2013 Winter Dream",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Winter Dream. Final product photo coming soon.",
   "blurb": "AirPods Tough Case in Mary's Winter Dream design.",
-  "description": "A airpods tough case printed with Mary's Winter Dream design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods tough case printed with Mary's Winter Dream design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142875,15 +143262,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Tough Case \u2013 Midnight Dream",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Midnight Dream. Final product photo coming soon.",
   "blurb": "AirPods Tough Case in Mary's Midnight Dream design.",
-  "description": "A airpods tough case printed with Mary's Midnight Dream design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods tough case printed with Mary's Midnight Dream design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142896,15 +143285,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Tough Case \u2013 Black Hydrangea Snowball",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "AirPods Tough Case in Mary's Black Hydrangea Snowball design.",
-  "description": "A airpods tough case printed with Mary's Black Hydrangea Snowball design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods tough case printed with Mary's Black Hydrangea Snowball design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142917,15 +143308,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Tough Case \u2013 Black Marigolds",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "AirPods Tough Case in Mary's Black Marigolds design.",
-  "description": "A airpods tough case printed with Mary's Black Marigolds design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods tough case printed with Mary's Black Marigolds design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142938,15 +143331,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Tough Case \u2013 Appaloosa Logo",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "AirPods Tough Case in Mary's Appaloosa Logo design.",
-  "description": "A airpods tough case printed with Mary's Appaloosa Logo design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods tough case printed with Mary's Appaloosa Logo design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142959,15 +143354,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Tough Case \u2013 Appaloosa Logo White",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "AirPods Tough Case in Mary's Appaloosa Logo White design.",
-  "description": "A airpods tough case printed with Mary's Appaloosa Logo White design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods tough case printed with Mary's Appaloosa Logo White design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -142980,15 +143377,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Tough Case \u2013 My Life Coffee My Heart Lattes",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Tough Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "AirPods Tough Case in Mary's My Life Coffee My Heart Lattes design.",
-  "description": "A airpods tough case printed with Mary's My Life Coffee My Heart Lattes design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods tough case printed with Mary's My Life Coffee My Heart Lattes design. Supported models: AirPods 1, 2, 3, 4, 5, AirPods Pro 1, Pro 2, Pro 3.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143001,15 +143400,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Max Tough Case \u2013 Daffodil Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Daffodil Field. Final product photo coming soon.",
   "blurb": "AirPods Max Tough Case in Mary's Daffodil Field design.",
-  "description": "A airpods max tough case printed with Mary's Daffodil Field design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods max tough case printed with Mary's Daffodil Field design. Supported models: AirPods Max and AirPods Max 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143022,15 +143423,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Max Tough Case \u2013 Rose Garden",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Rose Garden. Final product photo coming soon.",
   "blurb": "AirPods Max Tough Case in Mary's Rose Garden design.",
-  "description": "A airpods max tough case printed with Mary's Rose Garden design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods max tough case printed with Mary's Rose Garden design. Supported models: AirPods Max and AirPods Max 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143043,15 +143446,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Max Tough Case \u2013 Sunflower Garden",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Sunflower Garden. Final product photo coming soon.",
   "blurb": "AirPods Max Tough Case in Mary's Sunflower Garden design.",
-  "description": "A airpods max tough case printed with Mary's Sunflower Garden design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods max tough case printed with Mary's Sunflower Garden design. Supported models: AirPods Max and AirPods Max 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143064,15 +143469,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Max Tough Case \u2013 Tulip Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Tulip Field. Final product photo coming soon.",
   "blurb": "AirPods Max Tough Case in Mary's Tulip Field design.",
-  "description": "A airpods max tough case printed with Mary's Tulip Field design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods max tough case printed with Mary's Tulip Field design. Supported models: AirPods Max and AirPods Max 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143085,15 +143492,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Max Tough Case \u2013 Lavender Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Lavender Field. Final product photo coming soon.",
   "blurb": "AirPods Max Tough Case in Mary's Lavender Field design.",
-  "description": "A airpods max tough case printed with Mary's Lavender Field design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods max tough case printed with Mary's Lavender Field design. Supported models: AirPods Max and AirPods Max 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143106,15 +143515,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Max Tough Case \u2013 Appaloosa Meadow Golden Hour",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
   "blurb": "AirPods Max Tough Case in Mary's Appaloosa Meadow Golden Hour design.",
-  "description": "A airpods max tough case printed with Mary's Appaloosa Meadow Golden Hour design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods max tough case printed with Mary's Appaloosa Meadow Golden Hour design. Supported models: AirPods Max and AirPods Max 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143127,15 +143538,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Max Tough Case \u2013 Appaloosa Field Blue Sky",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
   "blurb": "AirPods Max Tough Case in Mary's Appaloosa Field Blue Sky design.",
-  "description": "A airpods max tough case printed with Mary's Appaloosa Field Blue Sky design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods max tough case printed with Mary's Appaloosa Field Blue Sky design. Supported models: AirPods Max and AirPods Max 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143148,15 +143561,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Max Tough Case \u2013 Appaloosa Field Sunset",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
   "blurb": "AirPods Max Tough Case in Mary's Appaloosa Field Sunset design.",
-  "description": "A airpods max tough case printed with Mary's Appaloosa Field Sunset design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods max tough case printed with Mary's Appaloosa Field Sunset design. Supported models: AirPods Max and AirPods Max 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143169,15 +143584,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Max Tough Case \u2013 Kittens",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Kittens. Final product photo coming soon.",
   "blurb": "AirPods Max Tough Case in Mary's Kittens design.",
-  "description": "A airpods max tough case printed with Mary's Kittens design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods max tough case printed with Mary's Kittens design. Supported models: AirPods Max and AirPods Max 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143190,15 +143607,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Max Tough Case \u2013 Princess",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Princess. Final product photo coming soon.",
   "blurb": "AirPods Max Tough Case in Mary's Princess design.",
-  "description": "A airpods max tough case printed with Mary's Princess design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods max tough case printed with Mary's Princess design. Supported models: AirPods Max and AirPods Max 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143211,15 +143630,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Max Tough Case \u2013 Clouds",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Clouds. Final product photo coming soon.",
   "blurb": "AirPods Max Tough Case in Mary's Clouds design.",
-  "description": "A airpods max tough case printed with Mary's Clouds design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods max tough case printed with Mary's Clouds design. Supported models: AirPods Max and AirPods Max 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143232,15 +143653,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Max Tough Case \u2013 Snowy Owl",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Snowy Owl. Final product photo coming soon.",
   "blurb": "AirPods Max Tough Case in Mary's Snowy Owl design.",
-  "description": "A airpods max tough case printed with Mary's Snowy Owl design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods max tough case printed with Mary's Snowy Owl design. Supported models: AirPods Max and AirPods Max 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143253,15 +143676,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Max Tough Case \u2013 Winter Dream",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Winter Dream. Final product photo coming soon.",
   "blurb": "AirPods Max Tough Case in Mary's Winter Dream design.",
-  "description": "A airpods max tough case printed with Mary's Winter Dream design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods max tough case printed with Mary's Winter Dream design. Supported models: AirPods Max and AirPods Max 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143274,15 +143699,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Max Tough Case \u2013 Midnight Dream",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Midnight Dream. Final product photo coming soon.",
   "blurb": "AirPods Max Tough Case in Mary's Midnight Dream design.",
-  "description": "A airpods max tough case printed with Mary's Midnight Dream design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods max tough case printed with Mary's Midnight Dream design. Supported models: AirPods Max and AirPods Max 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143295,15 +143722,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Max Tough Case \u2013 Black Hydrangea Snowball",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "AirPods Max Tough Case in Mary's Black Hydrangea Snowball design.",
-  "description": "A airpods max tough case printed with Mary's Black Hydrangea Snowball design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods max tough case printed with Mary's Black Hydrangea Snowball design. Supported models: AirPods Max and AirPods Max 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143316,15 +143745,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Max Tough Case \u2013 Black Marigolds",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "AirPods Max Tough Case in Mary's Black Marigolds design.",
-  "description": "A airpods max tough case printed with Mary's Black Marigolds design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods max tough case printed with Mary's Black Marigolds design. Supported models: AirPods Max and AirPods Max 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143337,15 +143768,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Max Tough Case \u2013 Appaloosa Logo",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "AirPods Max Tough Case in Mary's Appaloosa Logo design.",
-  "description": "A airpods max tough case printed with Mary's Appaloosa Logo design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods max tough case printed with Mary's Appaloosa Logo design. Supported models: AirPods Max and AirPods Max 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143358,15 +143791,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Max Tough Case \u2013 Appaloosa Logo White",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "AirPods Max Tough Case in Mary's Appaloosa Logo White design.",
-  "description": "A airpods max tough case printed with Mary's Appaloosa Logo White design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods max tough case printed with Mary's Appaloosa Logo White design. Supported models: AirPods Max and AirPods Max 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143379,15 +143814,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria AirPods Max Tough Case \u2013 My Life Coffee My Heart Lattes",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 34.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria AirPods Max Tough Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "AirPods Max Tough Case in Mary's My Life Coffee My Heart Lattes design.",
-  "description": "A airpods max tough case printed with Mary's My Life Coffee My Heart Lattes design. Supported models: AirPods Max and AirPods Max 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A airpods max tough case printed with Mary's My Life Coffee My Heart Lattes design. Supported models: AirPods Max and AirPods Max 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143400,15 +143837,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Daffodil Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Daffodil Field. Final product photo coming soon.",
   "blurb": "Samsung Buds Tough Case in Mary's Daffodil Field design.",
-  "description": "A samsung buds tough case printed with Mary's Daffodil Field design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A samsung buds tough case printed with Mary's Daffodil Field design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143421,15 +143860,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Rose Garden",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Rose Garden. Final product photo coming soon.",
   "blurb": "Samsung Buds Tough Case in Mary's Rose Garden design.",
-  "description": "A samsung buds tough case printed with Mary's Rose Garden design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A samsung buds tough case printed with Mary's Rose Garden design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143442,15 +143883,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Sunflower Garden",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Sunflower Garden. Final product photo coming soon.",
   "blurb": "Samsung Buds Tough Case in Mary's Sunflower Garden design.",
-  "description": "A samsung buds tough case printed with Mary's Sunflower Garden design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A samsung buds tough case printed with Mary's Sunflower Garden design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143463,15 +143906,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Tulip Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Tulip Field. Final product photo coming soon.",
   "blurb": "Samsung Buds Tough Case in Mary's Tulip Field design.",
-  "description": "A samsung buds tough case printed with Mary's Tulip Field design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A samsung buds tough case printed with Mary's Tulip Field design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143484,15 +143929,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Lavender Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Lavender Field. Final product photo coming soon.",
   "blurb": "Samsung Buds Tough Case in Mary's Lavender Field design.",
-  "description": "A samsung buds tough case printed with Mary's Lavender Field design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A samsung buds tough case printed with Mary's Lavender Field design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143505,15 +143952,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Appaloosa Meadow Golden Hour",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
   "blurb": "Samsung Buds Tough Case in Mary's Appaloosa Meadow Golden Hour design.",
-  "description": "A samsung buds tough case printed with Mary's Appaloosa Meadow Golden Hour design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A samsung buds tough case printed with Mary's Appaloosa Meadow Golden Hour design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143526,15 +143975,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Appaloosa Field Blue Sky",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
   "blurb": "Samsung Buds Tough Case in Mary's Appaloosa Field Blue Sky design.",
-  "description": "A samsung buds tough case printed with Mary's Appaloosa Field Blue Sky design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A samsung buds tough case printed with Mary's Appaloosa Field Blue Sky design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143547,15 +143998,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Appaloosa Field Sunset",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
   "blurb": "Samsung Buds Tough Case in Mary's Appaloosa Field Sunset design.",
-  "description": "A samsung buds tough case printed with Mary's Appaloosa Field Sunset design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A samsung buds tough case printed with Mary's Appaloosa Field Sunset design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143568,15 +144021,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Kittens",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Kittens. Final product photo coming soon.",
   "blurb": "Samsung Buds Tough Case in Mary's Kittens design.",
-  "description": "A samsung buds tough case printed with Mary's Kittens design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A samsung buds tough case printed with Mary's Kittens design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143589,15 +144044,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Princess",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Princess. Final product photo coming soon.",
   "blurb": "Samsung Buds Tough Case in Mary's Princess design.",
-  "description": "A samsung buds tough case printed with Mary's Princess design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A samsung buds tough case printed with Mary's Princess design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143610,15 +144067,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Clouds",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Clouds. Final product photo coming soon.",
   "blurb": "Samsung Buds Tough Case in Mary's Clouds design.",
-  "description": "A samsung buds tough case printed with Mary's Clouds design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A samsung buds tough case printed with Mary's Clouds design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143631,15 +144090,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Snowy Owl",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Snowy Owl. Final product photo coming soon.",
   "blurb": "Samsung Buds Tough Case in Mary's Snowy Owl design.",
-  "description": "A samsung buds tough case printed with Mary's Snowy Owl design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A samsung buds tough case printed with Mary's Snowy Owl design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143652,15 +144113,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Winter Dream",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Winter Dream. Final product photo coming soon.",
   "blurb": "Samsung Buds Tough Case in Mary's Winter Dream design.",
-  "description": "A samsung buds tough case printed with Mary's Winter Dream design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A samsung buds tough case printed with Mary's Winter Dream design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143673,15 +144136,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Midnight Dream",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Midnight Dream. Final product photo coming soon.",
   "blurb": "Samsung Buds Tough Case in Mary's Midnight Dream design.",
-  "description": "A samsung buds tough case printed with Mary's Midnight Dream design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A samsung buds tough case printed with Mary's Midnight Dream design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143694,15 +144159,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Black Hydrangea Snowball",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "Samsung Buds Tough Case in Mary's Black Hydrangea Snowball design.",
-  "description": "A samsung buds tough case printed with Mary's Black Hydrangea Snowball design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A samsung buds tough case printed with Mary's Black Hydrangea Snowball design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143715,15 +144182,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Black Marigolds",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "Samsung Buds Tough Case in Mary's Black Marigolds design.",
-  "description": "A samsung buds tough case printed with Mary's Black Marigolds design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A samsung buds tough case printed with Mary's Black Marigolds design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143736,15 +144205,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Appaloosa Logo",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "Samsung Buds Tough Case in Mary's Appaloosa Logo design.",
-  "description": "A samsung buds tough case printed with Mary's Appaloosa Logo design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A samsung buds tough case printed with Mary's Appaloosa Logo design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143757,15 +144228,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Samsung Buds Tough Case \u2013 Appaloosa Logo White",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "Samsung Buds Tough Case in Mary's Appaloosa Logo White design.",
-  "description": "A samsung buds tough case printed with Mary's Appaloosa Logo White design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A samsung buds tough case printed with Mary's Appaloosa Logo White design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143778,15 +144251,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Samsung Buds Tough Case \u2013 My Life Coffee My Heart Lattes",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Samsung Buds Tough Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "Samsung Buds Tough Case in Mary's My Life Coffee My Heart Lattes design.",
-  "description": "A samsung buds tough case printed with Mary's My Life Coffee My Heart Lattes design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A samsung buds tough case printed with Mary's My Life Coffee My Heart Lattes design. Supported models: Galaxy Buds, Buds 2, Buds 2 Pro, Buds 3, Buds 3 Pro, Buds FE.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143799,15 +144274,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Daffodil Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Daffodil Field. Final product photo coming soon.",
   "blurb": "Google Pixel Buds Tough Case in Mary's Daffodil Field design.",
-  "description": "A google pixel buds tough case printed with Mary's Daffodil Field design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A google pixel buds tough case printed with Mary's Daffodil Field design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143820,15 +144297,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Rose Garden",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Rose Garden. Final product photo coming soon.",
   "blurb": "Google Pixel Buds Tough Case in Mary's Rose Garden design.",
-  "description": "A google pixel buds tough case printed with Mary's Rose Garden design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A google pixel buds tough case printed with Mary's Rose Garden design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143841,15 +144320,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Sunflower Garden",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Sunflower Garden. Final product photo coming soon.",
   "blurb": "Google Pixel Buds Tough Case in Mary's Sunflower Garden design.",
-  "description": "A google pixel buds tough case printed with Mary's Sunflower Garden design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A google pixel buds tough case printed with Mary's Sunflower Garden design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143862,15 +144343,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Tulip Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Tulip Field. Final product photo coming soon.",
   "blurb": "Google Pixel Buds Tough Case in Mary's Tulip Field design.",
-  "description": "A google pixel buds tough case printed with Mary's Tulip Field design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A google pixel buds tough case printed with Mary's Tulip Field design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143883,15 +144366,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Lavender Field",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Lavender Field. Final product photo coming soon.",
   "blurb": "Google Pixel Buds Tough Case in Mary's Lavender Field design.",
-  "description": "A google pixel buds tough case printed with Mary's Lavender Field design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A google pixel buds tough case printed with Mary's Lavender Field design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143904,15 +144389,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Appaloosa Meadow Golden Hour",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Appaloosa Meadow Golden Hour. Final product photo coming soon.",
   "blurb": "Google Pixel Buds Tough Case in Mary's Appaloosa Meadow Golden Hour design.",
-  "description": "A google pixel buds tough case printed with Mary's Appaloosa Meadow Golden Hour design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A google pixel buds tough case printed with Mary's Appaloosa Meadow Golden Hour design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143925,15 +144412,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Appaloosa Field Blue Sky",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Appaloosa Field Blue Sky. Final product photo coming soon.",
   "blurb": "Google Pixel Buds Tough Case in Mary's Appaloosa Field Blue Sky design.",
-  "description": "A google pixel buds tough case printed with Mary's Appaloosa Field Blue Sky design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A google pixel buds tough case printed with Mary's Appaloosa Field Blue Sky design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143946,15 +144435,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Appaloosa Field Sunset",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Appaloosa Field Sunset. Final product photo coming soon.",
   "blurb": "Google Pixel Buds Tough Case in Mary's Appaloosa Field Sunset design.",
-  "description": "A google pixel buds tough case printed with Mary's Appaloosa Field Sunset design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A google pixel buds tough case printed with Mary's Appaloosa Field Sunset design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143967,15 +144458,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Kittens",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Kittens. Final product photo coming soon.",
   "blurb": "Google Pixel Buds Tough Case in Mary's Kittens design.",
-  "description": "A google pixel buds tough case printed with Mary's Kittens design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A google pixel buds tough case printed with Mary's Kittens design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -143988,15 +144481,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Princess",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Princess. Final product photo coming soon.",
   "blurb": "Google Pixel Buds Tough Case in Mary's Princess design.",
-  "description": "A google pixel buds tough case printed with Mary's Princess design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A google pixel buds tough case printed with Mary's Princess design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144009,15 +144504,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Clouds",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Clouds. Final product photo coming soon.",
   "blurb": "Google Pixel Buds Tough Case in Mary's Clouds design.",
-  "description": "A google pixel buds tough case printed with Mary's Clouds design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A google pixel buds tough case printed with Mary's Clouds design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144030,15 +144527,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Snowy Owl",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Snowy Owl. Final product photo coming soon.",
   "blurb": "Google Pixel Buds Tough Case in Mary's Snowy Owl design.",
-  "description": "A google pixel buds tough case printed with Mary's Snowy Owl design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A google pixel buds tough case printed with Mary's Snowy Owl design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144051,15 +144550,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Winter Dream",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Winter Dream. Final product photo coming soon.",
   "blurb": "Google Pixel Buds Tough Case in Mary's Winter Dream design.",
-  "description": "A google pixel buds tough case printed with Mary's Winter Dream design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A google pixel buds tough case printed with Mary's Winter Dream design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144072,15 +144573,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Midnight Dream",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Midnight Dream. Final product photo coming soon.",
   "blurb": "Google Pixel Buds Tough Case in Mary's Midnight Dream design.",
-  "description": "A google pixel buds tough case printed with Mary's Midnight Dream design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A google pixel buds tough case printed with Mary's Midnight Dream design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144093,15 +144596,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Black Hydrangea Snowball",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Black Hydrangea Snowball. Final product photo coming soon.",
   "blurb": "Google Pixel Buds Tough Case in Mary's Black Hydrangea Snowball design.",
-  "description": "A google pixel buds tough case printed with Mary's Black Hydrangea Snowball design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A google pixel buds tough case printed with Mary's Black Hydrangea Snowball design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144114,15 +144619,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Black Marigolds",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Black Marigolds. Final product photo coming soon.",
   "blurb": "Google Pixel Buds Tough Case in Mary's Black Marigolds design.",
-  "description": "A google pixel buds tough case printed with Mary's Black Marigolds design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A google pixel buds tough case printed with Mary's Black Marigolds design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144135,15 +144642,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Appaloosa Logo",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Appaloosa Logo. Final product photo coming soon.",
   "blurb": "Google Pixel Buds Tough Case in Mary's Appaloosa Logo design.",
-  "description": "A google pixel buds tough case printed with Mary's Appaloosa Logo design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A google pixel buds tough case printed with Mary's Appaloosa Logo design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144156,15 +144665,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 Appaloosa Logo White",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 Appaloosa Logo White. Final product photo coming soon.",
   "blurb": "Google Pixel Buds Tough Case in Mary's Appaloosa Logo White design.",
-  "description": "A google pixel buds tough case printed with Mary's Appaloosa Logo White design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A google pixel buds tough case printed with Mary's Appaloosa Logo White design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144177,15 +144688,17 @@ const PRODUCTS = [
   "name": "ASURAE Maria Google Pixel Buds Tough Case \u2013 My Life Coffee My Heart Lattes",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 27.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Google Pixel Buds Tough Case \u2013 My Life Coffee My Heart Lattes. Final product photo coming soon.",
   "blurb": "Google Pixel Buds Tough Case in Mary's My Life Coffee My Heart Lattes design.",
-  "description": "A google pixel buds tough case printed with Mary's My Life Coffee My Heart Lattes design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A google pixel buds tough case printed with Mary's My Life Coffee My Heart Lattes design. Supported models: Pixel Buds, Pixel Buds A-Series, Pixel Buds Pro, Pixel Buds Pro 2.",
   "specs": [
     "All supported models, current and older",
     "Made to order \u2014 no stock held",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144290,14 +144803,16 @@ const PRODUCTS = [
   "name": "ASURAE Maria Phone Strap Adapter",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 9.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Phone Strap Adapter. Final product photo coming soon.",
   "blurb": "Adapter tab for phone straps.",
-  "description": "A phone strap adapter tab that lets a strap attach securely inside your case. Tap Notify me and we'll email you the moment it drops.",
+  "description": "A phone strap adapter tab that lets a strap attach securely inside your case.",
   "specs": [
     "Works with most cases",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144443,17 +144958,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 11, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 11, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 11, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 11, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 11",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144557,17 +145074,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 11 Pro, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 11 Pro, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 11 Pro, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 11 Pro",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144671,17 +145190,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro Max, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 11 Pro Max, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 11 Pro Max, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 11 Pro Max, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 11 Pro Max, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 11 Pro Max",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144785,17 +145306,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 12, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 12, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 12",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -144899,17 +145422,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12 mini, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 mini, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12 mini, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 12 mini, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 12 mini, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 12 mini",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145013,17 +145538,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12 Pro, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 12 Pro, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 12 Pro, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 12 Pro",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145127,17 +145654,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro Max, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 12 Pro Max, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 12 Pro Max, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 12 Pro Max, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 12 Pro Max, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 12 Pro Max",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145241,17 +145770,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 13, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 13, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 13",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145355,17 +145886,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13 mini, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 mini, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13 mini, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 13 mini, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 13 mini, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 13 mini",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145469,17 +146002,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13 Pro, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 13 Pro, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 13 Pro, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 13 Pro",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145583,17 +146118,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro Max, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 13 Pro Max, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 13 Pro Max, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 13 Pro Max, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 13 Pro Max, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 13 Pro Max",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145697,17 +146234,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 14, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 14, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 14",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145811,17 +146350,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Plus, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Plus, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14 Plus, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 14 Plus, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 14 Plus, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 14 Plus",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -145925,17 +146466,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14 Pro, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 14 Pro, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 14 Pro, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 14 Pro",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146039,17 +146582,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro Max, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 14 Pro Max, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 14 Pro Max, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 14 Pro Max, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 14 Pro Max, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 14 Pro Max",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146153,17 +146698,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 15, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 15, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 15",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146267,17 +146814,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Plus, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Plus, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15 Plus, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 15 Plus, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 15 Plus, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 15 Plus",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146381,17 +146930,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15 Pro, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 15 Pro, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 15 Pro, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 15 Pro",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146495,17 +147046,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro Max, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 15 Pro Max, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 15 Pro Max, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 15 Pro Max, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 15 Pro Max, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 15 Pro Max",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146609,17 +147162,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 16, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 16, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 16",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146723,17 +147278,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Plus, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Plus, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16 Plus, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 16 Plus, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 16 Plus, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 16 Plus",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146837,17 +147394,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16 Pro, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 16 Pro, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 16 Pro, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 16 Pro",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -146951,17 +147510,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro Max, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16 Pro Max, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16 Pro Max, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 16 Pro Max, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 16 Pro Max, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 16 Pro Max",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147065,17 +147626,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 16e, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 16e, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 16e, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 16e, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 16e, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 16e",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147179,17 +147742,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 17, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 17, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 17",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147293,17 +147858,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Air, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Air, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17 Air, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 17 Air, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 17 Air, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 17 Air",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147407,17 +147974,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17 Pro, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 17 Pro, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 17 Pro, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 17 Pro",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147521,17 +148090,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro Max, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17 Pro Max, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17 Pro Max, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 17 Pro Max, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 17 Pro Max, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 17 Pro Max",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147635,17 +148206,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 17e, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 17e, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 17e, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 17e, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 17e, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 17e",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147749,17 +148322,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 18 Pro, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 18 Pro, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 18 Pro, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 18 Pro",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147863,17 +148438,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro Max, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 iPhone 18 Pro Max, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for iPhone 18 Pro Max, 10-pack.",
-  "description": "Premium full-cover screen protector for iPhone 18 Pro Max, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for iPhone 18 Pro Max, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits iPhone 18 Pro Max",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -147977,17 +148554,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S20, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S20, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S20, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S20",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148091,17 +148670,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Plus, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Plus, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S20 Plus, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S20 Plus, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S20 Plus, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S20 Plus",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148205,17 +148786,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Ultra, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S20 Ultra, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S20 Ultra, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S20 Ultra, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S20 Ultra, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S20 Ultra",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148319,17 +148902,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S21, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S21, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S21, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S21",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148433,17 +149018,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Plus, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Plus, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S21 Plus, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S21 Plus, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S21 Plus, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S21 Plus",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148547,17 +149134,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Ultra, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S21 Ultra, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S21 Ultra, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S21 Ultra, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S21 Ultra, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S21 Ultra",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148661,17 +149250,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S22, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S22, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S22, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S22",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148775,17 +149366,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Plus, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Plus, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S22 Plus, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S22 Plus, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S22 Plus, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S22 Plus",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -148889,17 +149482,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Ultra, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S22 Ultra, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S22 Ultra, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S22 Ultra, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S22 Ultra, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S22 Ultra",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149003,17 +149598,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S23, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S23, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S23, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S23",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149117,17 +149714,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Plus, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Plus, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S23 Plus, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S23 Plus, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S23 Plus, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S23 Plus",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149231,17 +149830,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Ultra, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S23 Ultra, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S23 Ultra, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S23 Ultra, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S23 Ultra, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S23 Ultra",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149345,17 +149946,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S24, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S24, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S24, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S24",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149459,17 +150062,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Plus, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Plus, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S24 Plus, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S24 Plus, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S24 Plus, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S24 Plus",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149573,17 +150178,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Ultra, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S24 Ultra, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S24 Ultra, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S24 Ultra, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S24 Ultra, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S24 Ultra",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149687,17 +150294,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S25, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S25",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149801,17 +150410,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Plus, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Plus, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25 Plus, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Plus, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Plus, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S25 Plus",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -149915,17 +150526,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Ultra, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Ultra, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25 Ultra, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Ultra, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Ultra, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S25 Ultra",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150029,17 +150642,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Edge, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S25 Edge, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S25 Edge, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Edge, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S25 Edge, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S25 Edge",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150143,17 +150758,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S26, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S26",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150257,17 +150874,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Plus, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Plus, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26 Plus, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S26 Plus, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26 Plus, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S26 Plus",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150371,17 +150990,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Ultra, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 Ultra, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26 Ultra, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S26 Ultra, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26 Ultra, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S26 Ultra",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150485,17 +151106,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 FE, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy S26 FE, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy S26 FE, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy S26 FE, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy S26 FE, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy S26 FE",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150599,17 +151222,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A15, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A15, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A15, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy A15, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A15, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy A15",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150713,17 +151338,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A17, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A17, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A17, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy A17, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A17, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy A17",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150827,17 +151454,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A25, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A25, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A25, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy A25, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A25, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy A25",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -150941,17 +151570,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A26, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A26, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A26, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy A26, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A26, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy A26",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151055,17 +151686,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A35, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A35, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A35, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy A35, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A35, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy A35",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151169,17 +151802,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A56, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy A56, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy A56, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy A56, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy A56, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy A56",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151283,17 +151918,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 5, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 5, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 5, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 5, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 5, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Flip 5",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151397,17 +152034,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 6, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 6, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 6, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 6, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 6, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Flip 6",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151511,17 +152150,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 7, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 7, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 7, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 7, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 7, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Flip 7",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151625,17 +152266,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 8, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Flip 8, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Flip 8, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 8, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Flip 8, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Flip 8",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151739,17 +152382,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 5, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 5, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 5, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 5, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 5, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Fold 5",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151853,17 +152498,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 6, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 6, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 6, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 6, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 6, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Fold 6",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
@@ -151967,17 +152614,19 @@ const PRODUCTS = [
   "name": "ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 7, 10-Pack",
   "category": "phone",
   "line": "ASURAE Maria",
-  "status": "coming-soon",
+  "status": "available",
+    "price": 89.99,
+    "saleExcluded": true,
   "supplierVerified": true,
   "alt": "Design preview for ASURAE Maria Premium Screen Protector \u2013 Samsung Galaxy Z Fold 7, 10-Pack. Final product photo coming soon.",
   "blurb": "Full-cover screen protector for Samsung Galaxy Z Fold 7, 10-pack.",
-  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 7, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare. Tap Notify me and we'll email you the moment it drops.",
+  "description": "Premium full-cover screen protector for Samsung Galaxy Z Fold 7, 10-pack. Crystal-clear, responsive coverage with installation kit included. Multi-packs ship together so you always have a spare.",
   "specs": [
     "Fits Samsung Galaxy Z Fold 7",
     "10-Pack",
     "Full cover, crystal clear",
     "Installation kit included",
-    "Price coming soon"
+    "Free shipping included"
   ],
   "pairs": [
     "premium-screen-protector-full-cover",
