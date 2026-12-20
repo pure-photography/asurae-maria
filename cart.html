@@ -73,7 +73,9 @@
         <fieldset class="promo-code" aria-label="Shipping speed" style="border:0;padding:0;margin:1rem 0">
           <legend><strong>Shipping speed</strong></legend>
           <label style="display:block;margin:.5rem 0"><input type="radio" name="shipping-speed" value="standard" checked> Standard shipping — <strong>FREE</strong> (already included in every price). Made to order; most US orders arrive in about 5–10 business days.</label>
-          <label style="display:block;margin:.5rem 0"><input type="radio" name="shipping-speed" value="express"> Express shipping — <strong>+$12.99 per order</strong>, where the maker offers it. This is express, not overnight: phone accessories typically 3–4 business days to the USA &amp; Canada, 1–3 business days in Europe, 2–5 business days to the rest of the world; eligible US tees 2–3 business days including production. If express isn't available for an item or address in your order, we'll contact you and refund the $12.99 upgrade.</label>
+          <label style="display:block;margin:.5rem 0"><input type="radio" name="shipping-speed" value="express"> Express shipping — <strong>+$12.99 per order</strong>, where the maker offers it. This is express, not overnight: phone accessories typically 3–4 business days to the USA &amp; Canada, 1–3 business days in Europe, 2–5 business days to the rest of the world; eligible US tees 2–3 business days including production. We're sorry, express shipping for this item is currently unavailable. In that case the $12.99 is not charged.</label>
+          <p class="pay-note" id="express-message" role="alert" hidden></p>
+          <label style="display:block;margin:.5rem 0">Shipping country <select id="ship-country"><option value="US">United States</option><option value="CA">Canada</option><option value="EU">Europe</option><option value="ROW">Rest of the world</option></select></label>
           <p class="pay-note">Choosing express? Please also write <strong>EXPRESS</strong> with your order number in the payment note.</p>
         </fieldset>
         <!-- PayPal cart-upload checkout: the hidden fields are injected by
@@ -90,7 +92,7 @@
         <p class="pay-note">PayPal payments go to Mary's PayPal account (a small PayPal fee applies); she transfers the funds to her Cash App or bank herself afterward. Your total is charged exactly as shown — nothing less.</p>
 
         <div class="pay-buttons">
-          <a class="btn btn-pink" href="https://cash.app/$maryrobinson1998" target="_blank" rel="noopener">Pay with Cash App</a>
+          <a class="btn btn-pink" id="cashapp-pay-btn" href="https://cash.app/$maryrobinson1998" target="_blank" rel="noopener">Pay with Cash App</a>
           <p class="pay-note">Tap above to open Cash App and send exactly <strong id="cashapp-order-total"></strong> to <strong>$maryrobinson1998</strong>. Please put your order number in the payment note so we can match it.</p>
         </div>
       </div>

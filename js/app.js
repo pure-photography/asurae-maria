@@ -118,7 +118,9 @@ function promoUnitPrice(price) {
  * Europe 1-3, rest of world 2-5. Printify Express: only Bella+Canvas 3001
  * / Gildan 5000 front-print tees, mainland US, 2-3 business days incl.
  * production ($7.99 + $2.40/additional to us); Priority is per-provider.
- * If express is unavailable for an item/address, the upgrade is refunded.
+ * If express is unavailable for an item/address, checkout BLOCKS the
+ * $12.99 charge and shows the unavailable message (Mary, Dec 20 2026).
+ * No refund-after route.
  * Promo codes never discount the shipping upgrade. */
 const SHIPPING_KEY = "bedazzled_shipping_v1";
 const EXPRESS_FEE = 12.99;
@@ -126,7 +128,33 @@ function getShippingSpeed() {
   try { return localStorage.getItem(SHIPPING_KEY) === "express" ? "express" : "standard"; }
   catch (e) { return "standard"; }
 }
-function shippingFee() { return getShippingSpeed() === "express" && getCart().length ? EXPRESS_FEE : 0; }
+const EXPRESS_UNAVAILABLE_MSG = "We're sorry, express shipping for this item is currently unavailable.";
+const SHIP_COUNTRY_KEY = "bedazzled_ship_country_v1";
+function getShipCountry() {
+  try { return localStorage.getItem(SHIP_COUNTRY_KEY) || "US"; } catch (e) { return "US"; }
+}
+/* Eligibility: phone-range (supplier-verified) items ship express
+ * worldwide. Printify items only when flagged expressEligible (the
+ * Bella+Canvas 3001 / Gildan 5000 front-print tees) AND shipping to
+ * the mainland US. Everything else is blocked. */
+function expressEligibleProduct(p) {
+  if (!p) return false;
+  if (p.supplierVerified) return true;
+  if (p.expressEligible && getShipCountry() === "US") return true;
+  return false;
+}
+function expressEligibleCart() {
+  const cart = getCart();
+  if (!cart.length) return false;
+  return cart.every(function (i) {
+    const p = getLine(i.id);
+    if (!p) return false;
+    if (p.isBundle) return p.bundle.items.map(getProduct).every(expressEligibleProduct);
+    return expressEligibleProduct(p);
+  });
+}
+function expressBlocked() { return getShippingSpeed() === "express" && !expressEligibleCart(); }
+function shippingFee() { return getShippingSpeed() === "express" && expressEligibleCart() ? EXPRESS_FEE : 0; }
 function payableTotal() {
   return getCart().reduce((sum, i) => {
     const p = getLine(i.id);
@@ -338,7 +366,7 @@ function buildPaypalCartForm() {
     if (!paypalEmailConfigured()) {
       console.warn("Bedazzled Shop: PAYPAL_BUSINESS_EMAIL is still the placeholder — set it to Mary's PayPal email before launch.");
     }
-    payBtn.disabled = !paypalEmailConfigured();
+    payBtn.disabled = !paypalEmailConfigured() || expressBlocked();
     payBtn.title = paypalEmailConfigured()
       ? "Pay " + money(payableTotal()) + " with PayPal"
       : "PayPal checkout will activate once Mary's PayPal email is configured";
@@ -417,6 +445,31 @@ function renderCartPage() {
   renderPromo();
   const shipEl = document.getElementById("shipping-amount");
   if (shipEl) shipEl.textContent = shippingFee() ? "Express " + money(EXPRESS_FEE) : "Free shipping";
+  const expressMsg = document.getElementById("express-message");
+  if (expressMsg) {
+    expressMsg.hidden = !expressBlocked();
+    expressMsg.textContent = expressBlocked() ? EXPRESS_UNAVAILABLE_MSG : "";
+  }
+  const cashBtn = document.getElementById("cashapp-pay-btn");
+  if (cashBtn) {
+    const blocked = expressBlocked();
+    cashBtn.setAttribute("aria-disabled", blocked ? "true" : "false");
+    cashBtn.style.pointerEvents = blocked ? "none" : "";
+    cashBtn.style.opacity = blocked ? "0.5" : "";
+    cashBtn.tabIndex = blocked ? -1 : 0;
+  }
+  const countryEl = document.getElementById("ship-country");
+  if (countryEl) {
+    countryEl.value = getShipCountry();
+    if (!countryEl.dataset.wired) {
+      countryEl.dataset.wired = "1";
+      countryEl.addEventListener("change", function () {
+        try { localStorage.setItem(SHIP_COUNTRY_KEY, countryEl.value); } catch (e) {}
+        renderCartPage();
+        if (expressBlocked()) announce(EXPRESS_UNAVAILABLE_MSG);
+      });
+    }
+  }
   document.querySelectorAll('input[name="shipping-speed"]').forEach(function (r) {
     r.checked = r.value === getShippingSpeed();
     if (!r.dataset.wired) {
@@ -424,7 +477,8 @@ function renderCartPage() {
       r.addEventListener("change", function () {
         try { localStorage.setItem(SHIPPING_KEY, r.value); } catch (e) {}
         renderCartPage();
-        announce(r.value === "express"
+        announce(expressBlocked() ? EXPRESS_UNAVAILABLE_MSG
+          : r.value === "express"
           ? "Express shipping selected, plus " + money(EXPRESS_FEE) + ". Order total: " + money(payableTotal()) + "."
           : "Standard free shipping selected. Order total: " + money(payableTotal()) + ".");
       });

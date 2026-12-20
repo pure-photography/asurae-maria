@@ -134997,7 +134997,7 @@ const PRODUCTS = [
     description: "A faux-leather Apple Watch band printed all over with Mary's Solid Yellow pattern. Stainless steel buckle in a Black, Silver, Gold, or Rose Gold matte finish. Fits Apple Watch 38 to 41mm and 42 to 45mm. Made to order, one at a time \u2014 no stock, no minimum.",
     specs: ["Faux leather strap with all-over print \u2014 Solid Yellow pattern", "Stainless steel buckle \u2014 Black, Silver, Gold, or Rose Gold matte finish", "Fits Apple Watch 38\u201341mm and 42\u201345mm", "Made to order \u2014 no stock, no minimum", "Price: $35"],
     pairs: []
-  },,
+  },
   {
     id: "apple-watch-band-5-pack",
     name: "Apple Watch Band \u2013 5-Pack",
